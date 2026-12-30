@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Kayıplar ve faili meçhuller</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fbf9f6;--zemin:#f4f1ec;--ton:#e9e4dc;--yazi:#1c1917;--ikincil:#57504a;--cizgi:#cfc7bb;--vurgu:#9b1c1c;--deniz:#cdd0cd;--baslik:'Cormorant Garamond',serif;--baslikKalin:700}
+h1,h2,h3,.buyuk,.zaman output{font-variant-numeric:lining-nums tabular-nums}.kimlik h1{font-size:clamp(40px,3.5vw,54px);line-height:1;letter-spacing:-.01em}.ayrinti h2{font-size:34px;line-height:1.05}.ayrinti h3,.alt h3{font-size:24px}.alt h2{font-size:clamp(36px,3.8vw,54px)}.buyuk{font-size:62px}.zaman output{font-size:32px;min-width:2.1em}.urunsec{width:100%;height:46px;padding:2px 12px 0;border:1.5px solid var(--cizgi);border-radius:8px;background:var(--panel);font-size:16px}.not.iki{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}#ba .not h3 a{text-decoration-thickness:1px}#sa td,#sa th{vertical-align:baseline}#sa th{font-weight:700}#sa td:first-child{font-weight:600}.durum{font-weight:700;margin:12px 0 6px}.hepyil{min-height:44px;border:0;background:none;text-decoration:underline;text-underline-offset:3px;padding:0 4px;font-size:15.5px;flex:none}@media(max-width:700px){#t th:nth-child(2),#t td:nth-child(2),#t th:nth-child(4),#t td:nth-child(4){display:none}#t td.n{padding-right:14px}#t th.n{padding-right:14px}#grup{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-18px;padding-right:18px}#grup button{flex:none}.buyuk{font-size:54px}#sa tr{display:grid;grid-template-columns:minmax(0,1fr) auto;border-bottom:1px solid var(--cizgi);padding:10px 0}#sa thead{display:none}#sa td{border:0;padding:1px 0}#sa td:nth-child(1){grid-area:1/1}#sa td:nth-child(2){grid-area:2/1}#sa td:nth-child(3){grid-area:3/1;color:var(--ikincil)}#sa td:nth-child(4){grid-area:1/2/3/3;font-size:20px;font-weight:700;padding-left:14px}}i[style*="#1f3d5c"]{border-radius:0!important}i[style*="#7a4b00"]{border-radius:0!important;transform:rotate(45deg) scale(.86)}i[style*="#4a4540"]{border-radius:0!important;clip-path:polygon(50% 0,100% 100%,0 100%)}i[style*="#2f6b4a"]{background:#fff!important;border:3px solid #2f6b4a}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Kayıplar ve faili meçhuller</h1><p>1980’den bugüne zorla kaybetmeler ve aydınlatılmamış siyasi cinayetler: sayılar, mahkeme kararları, kazılar ve hafıza yerleri.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Tür"></div><select id="dizi" class="urunsec" aria-label="İllerin rengi hangi sayıya göre?"></select></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>Yıl yıl</h2><p id="yyAlt"></p><div id="yy"></div></section>
+<section class="alt ton" id="sayilar"><h2>Kim, neyi saydı?</h2><p id="saAlt"></p><div id="sa"></div></section>
+<section class="alt" id="basvuru"><h2>Başvurulabilecek kurumlar</h2><p id="baAlt"></p><div id="ba"></div></section>
+<section class="alt ton" id="hep"><h2>Bütün kayıtlar</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="kayip.js"></script></body></html>

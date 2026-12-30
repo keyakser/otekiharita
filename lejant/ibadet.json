@@ -1,0 +1,12 @@
+{
+ "cip": ["Yapının bugünkü durumu", "The building today"],
+ "grup": [
+  {"b": ["Biçim", "Shape"], "o": [
+    ["<svg width=\"16\" height=\"20\" viewBox=\"0 0 16 20\"><path d=\"M2.5 18V8A5.5 5.5 0 0 1 8.9 2.6L7 9L10.5 11.5L13.5 14V18Z\" fill=\"#c79be0\" stroke=\"#0e1e3c\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/></svg>", "", ["Kırık kemer: yıkıntı", "Broken arch: ruin"]],
+    ["<svg width=\"16\" height=\"20\" viewBox=\"0 0 16 20\"><path d=\"M2.5 18V8A5.5 5.5 0 0 1 13.5 8V18Z\" fill=\"#14274d\" stroke=\"#ff8b8b\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>", "", ["İçi boş: yıkılmış", "Hollow: destroyed"]]
+  ]},
+  {"b": ["İldeki yapı", "Per province"], "o": [
+    ["<svg width=\"80\" height=\"14\" viewBox=\"0 0 80 14\"><rect x=\"1\" y=\"1\" width=\"13\" height=\"12\" fill=\"#203b6d\"/><rect x=\"14\" y=\"1\" width=\"13\" height=\"12\" fill=\"#26437a\"/><rect x=\"27\" y=\"1\" width=\"13\" height=\"12\" fill=\"#2e4f8c\"/><rect x=\"40\" y=\"1\" width=\"13\" height=\"12\" fill=\"#385c9e\"/><rect x=\"53\" y=\"1\" width=\"13\" height=\"12\" fill=\"#4269af\"/><rect x=\"66\" y=\"1\" width=\"13\" height=\"12\" fill=\"#4e77bf\"/><rect x=\"1\" y=\"1\" width=\"78\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\".32\"/></svg>", "", ["0, 1, 10, 25, 50, 80 ve üstü", "0, 1, 10, 25, 50, 80 or more"]]
+  ]}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ad": "Shake the ballot box",
+ "baslik": "Shake the ballot box",
+ "kisa": "Ballot box",
+ "aciklama": "Shake the ballot box and seats rain down on Turkey’s provinces. Change the threshold: the same votes give another parliament.",
+ "metin": "In 2002, 45.3 percent of valid votes in Turkey fell below the threshold. Shake the box, change the rule and see another parliament.",
+ "seo_baslik": "Turkish election threshold simulator",
+ "seo_aciklama": "Change the threshold and alliance rule and see which parliament the same votes would produce.",
+ "cevap": "In the 14 May 2023 election 4.5% of valid votes went to parties below the 7% threshold; without it they would have won 2 seats. Source: TurkStat results.",
+ "sorular": [
+  [
+   "What if there had been no threshold in 2023?",
+   "By this calculation the parties below it would have won 2 seats."
+  ],
+  [
+   "In which province did a seat take the most votes?",
+   "İzmir, with 112,288 votes per seat."
+  ]
+ ],
+ "veri_donemi": "election of 14 May 2023"
+}

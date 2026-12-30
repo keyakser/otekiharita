@@ -1,0 +1,10 @@
+{
+ "cip": ["Yemeğin türü", "Type of food"],
+ "grup": [
+  {"b": ["Coğrafi işaret", "Geographical indication"], "o": [
+    ["daire", "#6b625a", ["Tescilli", "Registered"]],
+    ["halka", "#6b625a", ["Başvurusu sürüyor", "Application pending"]],
+    ["yok", "", ["Noktanın yeri yaklaşık", "Dot position is approximate"]]
+  ]}
+ ]
+}

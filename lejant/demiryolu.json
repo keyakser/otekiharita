@@ -1,0 +1,62 @@
+{
+ "cip": 0,
+ "grup": [
+  {
+   "o": [
+    [
+     "daire",
+     "#5b0f0a",
+     [
+      "Hikâyesi yazılı istasyon",
+      "Station with a story"
+     ]
+    ],
+    [
+     "daire",
+     "#fff6ec",
+     [
+      "Öteki istasyon, yakınlaşınca",
+      "Other station, when zoomed in"
+     ],
+     "#5b0f0a"
+    ],
+    [
+     "daire",
+     "#b9ab9c",
+     [
+      "Kapalı istasyon",
+      "Closed station"
+     ]
+    ],
+    [
+     "carpi",
+     "#14100f",
+     [
+      "Tren kazası",
+      "Train accident"
+     ]
+    ]
+   ]
+  },
+  {
+   "o": [
+    [
+     "kesik",
+     "#8f8478",
+     [
+      "Kesikli: kapalı hat",
+      "Dashed: closed line"
+     ]
+    ],
+    [
+     "<svg width=\"28\" height=\"14\" viewBox=\"0 0 28 14\"><path d=\"M2 7H12\" stroke=\"#24557f\" stroke-width=\"2.600\"/><path d=\"M13 7H26\" stroke=\"#24557f\" stroke-width=\"5.200\"/></svg>",
+     "",
+     [
+      "Eski yıllarda kalın: yeni açılan",
+      "Thick in past years: newly opened"
+     ]
+    ]
+   ]
+  }
+ ]
+}

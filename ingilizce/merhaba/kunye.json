@@ -1,0 +1,21 @@
+{
+ "ad": "Merhaba",
+ "baslik": "Merhaba: hello in 18 languages",
+ "kisa": "Hello",
+ "aciklama": "The languages spoken in Turkey say hello. Tap someone on the map: they turn, wave and greet you in their own language. 18 languages, all real voices.",
+ "metin": "372 people stand on the map. Tap one and they turn and greet you in their own language: merhaba, rojbaş, გამარჯობა, ܫܠܡܐ. Eighteen languages, all recordings of real people.",
+ "seo_baslik": "Languages spoken in Turkey: hear 18 greetings",
+ "seo_aciklama": "Which languages are spoken in Turkey? Hear greetings in 18 languages from real voices and see where censuses counted them.",
+ "cevap": "Here you can hear greetings in 18 languages spoken in Turkey, recorded by real people. Province figures come from the 1965 and earlier censuses: in 1965 Turkish was recorded in 67 provinces, Kurdish in 57, Circassian in 34 and Arabic in 26.",
+ "sorular": [
+  [
+   "How do you say hello in Kurdish?",
+   "The Kurdish greeting on this page is “rojbaş”."
+  ],
+  [
+   "In how many provinces was Kurdish recorded in 1965?",
+   "In 57 provinces. Turkish was recorded in 67, Circassian in 34 and Arabic in 26."
+  ]
+ ],
+ "veri_donemi": "1965 and earlier censuses"
+}

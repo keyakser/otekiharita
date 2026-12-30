@@ -1,0 +1,17 @@
+{
+ "canli": ".anh",
+ "cip": 0,
+ "leg": ["Çizgiler", "Lines"],
+ "grup": [
+  {"b": ["Harita", "Map"], "o": [
+    ["<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 3L13 13M13 3L3 13\" stroke=\"#f1ede5\" stroke-width=\"2.400\"/></svg>", "", ["Deprem noktası", "Earthquake point"]],
+    ["kutu", "#f1ede5", ["Seçtiğiniz il", "Your province"]],
+    ["<svg width=\"44\" height=\"20\" viewBox=\"0 0 44 20\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"#f1ede5\" stroke-width=\"1.500\"><circle cx=\"5\" cy=\"10\" r=\"3\"/><circle cx=\"17\" cy=\"10\" r=\"5\"/><circle cx=\"34\" cy=\"10\" r=\"8\"/></g></svg>", "", ["Büyük halka, büyük deprem", "Larger ring, stronger earthquake"]]
+  ]},
+  {"o": [
+    ["<svg width=\"30\" height=\"14\" viewBox=\"0 0 30 14\" aria-hidden=\"true\"><path d=\"M2 7H28\" stroke=\"#f2b85c\" stroke-width=\"1.500\" stroke-dasharray=\"4 3\"/></svg>", "", ["S dalgası, 30 saniyede bir", "S wave, every 30 seconds"]],
+    ["yok", "", ["Kabaran çizgi: sarsıntı, abartılı", "Raised lines: shaking, exaggerated"]],
+    ["<svg width=\"30\" height=\"14\" viewBox=\"0 0 30 14\" aria-hidden=\"true\"><path d=\"M2 7H28\" stroke=\"#b9b6ae\" stroke-width=\"1.500\" stroke-dasharray=\"3 3\"/></svg>", "", ["Kesitte yer kabuğunun altı", "Base of the crust in the section"]]
+  ]}
+ ]
+}

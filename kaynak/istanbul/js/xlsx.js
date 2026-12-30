@@ -1,0 +1,35 @@
+/* Küçük, bağımlılıksız .xlsx yazıcı: sıkıştırmasız zip + CRC32.
+   xlsxYap([{ad, kol:[genişlik..], baslik:başlık satırı (0 tabanlı) ya da null, sat:[[hücre..]..]}]) → Uint8Array
+   hücre: null | sayı | metin | {v, f:'#,##0.0', b:1 kalın, w:1 kaydır} */
+'use strict';
+const xlsxYap=(()=>{
+  const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+  const crc=u=>{let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=CRC[(c^u[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0};
+  const X=s=>String(s).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const sut=n=>{let s='';for(n++;n;n=(n-1)/26|0)s=String.fromCharCode(65+(n-1)%26)+s;return s};
+  function zip(D_){
+    const en=new TextEncoder(),t=new Date(),dz=((t.getFullYear()-1980)<<9)|((t.getMonth()+1)<<5)|t.getDate(),sz=(t.getHours()<<11)|(t.getMinutes()<<5)|(t.getSeconds()>>1);
+    const L=[],M_=[];let of=0;
+    for(const[ad,ic]of D_){const a=en.encode(ad),b=en.encode(ic),c=crc(b);
+      const ort=v=>{v.setUint16(0,20,1);v.setUint16(2,0x800,1);v.setUint16(4,0,1);v.setUint16(6,sz,1);v.setUint16(8,dz,1);v.setUint32(10,c,1);v.setUint32(14,b.length,1);v.setUint32(18,b.length,1);v.setUint16(22,a.length,1);v.setUint16(24,0,1)};
+      const y=new Uint8Array(30);new DataView(y.buffer).setUint32(0,0x04034b50,1);ort(new DataView(y.buffer,4));
+      const m=new Uint8Array(46),mv=new DataView(m.buffer);mv.setUint32(0,0x02014b50,1);mv.setUint16(4,20,1);ort(new DataView(m.buffer,6));mv.setUint32(42,of,1);
+      L.push(y,a,b);M_.push(m,a);of+=30+a.length+b.length}
+    const ms=M_.reduce((s,u)=>s+u.length,0),s=new Uint8Array(22),v=new DataView(s.buffer);v.setUint32(0,0x06054b50,1);v.setUint16(8,D_.length,1);v.setUint16(10,D_.length,1);v.setUint32(12,ms,1);v.setUint32(16,of,1);
+    const H=[...L,...M_,s],o=new Uint8Array(H.reduce((q,u)=>q+u.length,0));let p=0;for(const u of H){o.set(u,p);p+=u.length}return o}
+  return sayfalar=>{
+    const fm=['General'],xf=['0|0|0'];const bic=(f,b,w)=>{let i=fm.indexOf(f||'General');if(i<0)i=fm.push(f)-1;const k=i+'|'+b+'|'+(w||0);let j=xf.indexOf(k);if(j<0)j=xf.push(k)-1;return j};
+    const kul=new Set(),ad=s=>{let a=String(s).replace(/[\[\]:*?\/\\]/g,' ').slice(0,31).trim()||'Sayfa',n=2,b=a;while(kul.has(b.toLowerCase()))b=a.slice(0,28)+' '+n++;kul.add(b.toLowerCase());return b};
+    const S=sayfalar.map(s=>{const bs=s.baslik??null,en=Math.max(1,...s.sat.map(r=>r.length));
+      const g=s.sat.map((r,i)=>`<row r="${i+1}"${i===bs?' ht="32" customHeight="1"':''}>`+r.map((c,k)=>{if(c==null||c==='')return'';const o=typeof c==='object'?c:{v:c};if(o.v==null||o.v==='')return'';const h=i===bs?2:o.b?1:0,st=bic(typeof o.v==='number'?o.f:null,h,o.w),ref=sut(k)+(i+1);
+        return typeof o.v==='number'&&isFinite(o.v)?`<c r="${ref}" s="${st}"><v>${o.v}</v></c>`:`<c r="${ref}" s="${st}" t="inlineStr"><is><t xml:space="preserve">${X(o.v)}</t></is></c>`}).join('')+'</row>').join('');
+      return{ad:ad(s.ad),x:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"${bs==null?' showGridLines="0"':''}>${bs==null?'':`<pane ySplit="${bs+1}" topLeftCell="A${bs+2}" activePane="bottomLeft" state="frozen"/><selection pane="bottomLeft"/>`}</sheetView></sheetViews><sheetFormatPr defaultRowHeight="15"/><cols>${Array.from({length:en},(_,k)=>`<col min="${k+1}" max="${k+1}" width="${s.kol?.[k]||14}" customWidth="1"/>`).join('')}</cols><sheetData>${g}</sheetData>${bs!=null&&s.sat.length>bs+1?`<autoFilter ref="A${bs+1}:${sut(s.sat[bs].length-1)}${s.sat.length}"/>`:''}<pageSetup orientation="landscape" paperSize="9" fitToHeight="0"/></worksheet>`}});
+    const stil=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="${fm.length}">${fm.map((f,i)=>`<numFmt numFmtId="${164+i}" formatCode="${X(f)}"/>`).join('')}</numFmts><fonts count="3"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF14233A"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="${xf.length}">${xf.map(k=>{const[f,b,w]=k.split('|').map(Number);return`<xf numFmtId="${f?164+f:0}" fontId="${b}" fillId="${b===2?2:0}" borderId="0" xfId="0" applyFont="1" applyFill="1"${f?' applyNumberFormat="1"':''}${w||b===2?` applyAlignment="1"><alignment wrapText="1" vertical="${b===2?'center':'top'}"/></xf>`:'/>'}`}).join('')}</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
+    const NS='http://schemas.openxmlformats.org/';
+    return zip([
+      ['[Content_Types].xml',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="${NS}package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${S.map((_,i)=>`<Override PartName="/xl/worksheets/sheet${i+1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`],
+      ['_rels/.rels',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="${NS}package/2006/relationships"><Relationship Id="rId1" Type="${NS}officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+      ['xl/workbook.xml',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="${NS}spreadsheetml/2006/main" xmlns:r="${NS}officeDocument/2006/relationships"><sheets>${S.map((s,i)=>`<sheet name="${X(s.ad)}" sheetId="${i+1}" r:id="rId${i+1}"/>`).join('')}</sheets></workbook>`],
+      ['xl/_rels/workbook.xml.rels',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="${NS}package/2006/relationships">${S.map((_,i)=>`<Relationship Id="rId${i+1}" Type="${NS}officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i+1}.xml"/>`).join('')}<Relationship Id="rId${S.length+1}" Type="${NS}officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
+      ['xl/styles.xml',stil],...S.map((s,i)=>[`xl/worksheets/sheet${i+1}.xml`,s.x])])}
+})();

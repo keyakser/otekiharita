@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Orman yangınları</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#2c1912;--zemin:#170d09;--ton:#20120c;--yazi:#fdf1ea;--ikincil:#d3ae9d;--cizgi:#543125;--vurgu:#ff7d24;--vurguYazi:#2a0f00;--deniz:#0c0706;--baslik:"Barlow Condensed",sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(44px,4.4vw,68px);letter-spacing:-.01em}.ayrinti h2{font-size:34px}.alt h2{font-size:clamp(36px,3.8vw,56px)}.buyuk{font-size:62px}.zaman output{font-size:32px}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Orman yangınları</h1><p>Yıl yıl nereler yandı? Yılı ilerletin, bir yangına basın.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Görünüm"><button data-v="yil" aria-pressed="true">O yıl</button><button data-v="hepsi" aria-pressed="false">Bütün yıllar</button><button data-v="buyuk" aria-pressed="false">Büyük yangınlar</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>1937’den bugüne</h2><p id="yiAlt"></p><div id="yi"></div></section>
+<section class="alt ton" id="neden"><h2>Neden çıkıyor?</h2><p id="neAlt"></p><div id="ne"></div></section>
+<section class="alt" id="buyuk"><h2>Büyük yangınlar</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="yangin.js"></script></body></html>

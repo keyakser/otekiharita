@@ -1,0 +1,21 @@
+{
+ "ad": "Flowers that grow only here",
+ "baslik": "Flowers that grow only here",
+ "kisa": "Flowers",
+ "aciklama": "991 plants that grow nowhere else in the world: in which province and which month were they recorded? Pick a month and see them on the map.",
+ "metin": "991 plants that grow nowhere else in the world. In which province and which month were they recorded?",
+ "seo_baslik": "Endemic plants of Turkey: flower map",
+ "seo_aciklama": "991 plants that grow only in Turkey: where and in which month were they recorded?",
+ "cevap": "Kew’s June 2026 list counts 3,515 plant species that grow only in Turkey; this map shows 991 of them. June has the most species on record, 693. Locations are deliberately approximate so that plants are not dug up and sold.",
+ "sorular": [
+  [
+   "How many endemic plants does Turkey have?",
+   "Kew’s June 2026 list has 3,515 species that grow only in Turkey. The map shows 991 of them."
+  ],
+  [
+   "In which month are most endemic plants recorded?",
+   "June, with 693 species. July has 689."
+  ]
+ ],
+ "veri_donemi": "Kew list, June 2026"
+}

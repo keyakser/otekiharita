@@ -1,0 +1,34 @@
+import{$,$$,al,say,cubuklar,cizgi,kacis,zaman,kaynakBagi,tablo}from'../ortak/harita.js';
+import{noktaHaritasi,kv,yukari}from'../ortak/nokta.js';
+const D=await al('veri.json'),ILK=1862,SON=2026,YI=Object.fromEntries(D.yil.map(q=>[q[0],q])),OS=Object.fromEntries(D.osm);let yil=SON,S0=null;
+const T={grev:{a:'Grev',c:'#ffffff'},yasak:{a:'Ertelenen grev',c:'#1b0405'},isgal:{a:'İşyeri işgali',c:'#ffd23f'},direnis:{a:'Direniş',c:'#ffb39a'},genel:{a:'Genel eylem, yürüyüş',c:'#8fd8ff'}};
+const yeni=p=>yil===SON||yil-p.yl<=2;
+// Pankart: sopa üstünde levha. Ertelenen grevde levha kara ve çaprazlı, işgalde baca, direnişte çadır, yürüyüşte flama.
+const simge=(c,x,y,r,p,s)=>{const f=T[p.g].c;if(!yeni(p)&&!s){c.beginPath();c.arc(x,y,Math.max(1.8,r*.32),0,7);c.fillStyle=p.g==='yasak'?'#1b0405':'#ffc9bd';c.fill();return}
+  c.lineJoin='round';c.lineCap='round';c.strokeStyle='#5e060a';c.fillStyle=f;c.lineWidth=1.5;const k=r*1.05;
+  if(p.g==='direnis'){c.beginPath();c.moveTo(x-k,y+k*.75);c.lineTo(x,y-k*.85);c.lineTo(x+k,y+k*.75);c.closePath();c.fill();c.stroke();c.beginPath();c.moveTo(x-k*.28,y+k*.75);c.lineTo(x,y);c.lineTo(x+k*.28,y+k*.75);c.fillStyle='#5e060a';c.fill();return}
+  if(p.g==='isgal'){c.beginPath();c.moveTo(x-k,y+k*.8);c.lineTo(x-k,y-k*.05);c.lineTo(x-k*.3,y-k*.5);c.lineTo(x-k*.3,y-k*.05);c.lineTo(x+k*.4,y-k*.5);c.lineTo(x+k*.4,y-k);c.lineTo(x+k,y-k);c.lineTo(x+k,y+k*.8);c.closePath();c.fill();c.stroke();return}
+  if(p.g==='genel'){c.beginPath();c.moveTo(x-k*.7,y+k*1.1);c.lineTo(x-k*.7,y-k);c.lineWidth=2.4;c.stroke();c.lineWidth=1.5;c.beginPath();c.moveTo(x-k*.7,y-k);c.lineTo(x+k,y-k*.45);c.lineTo(x-k*.7,y+k*.1);c.closePath();c.fill();c.stroke();return}
+  c.beginPath();c.moveTo(x,y+k*1.15);c.lineTo(x,y);c.lineWidth=Math.max(2,r*.26);c.stroke();c.lineWidth=1.5;c.beginPath();c.rect(x-k,y-k*.8,k*2,k*1.15);c.fill();if(p.g==='yasak'){c.strokeStyle='#ffffff';c.stroke();c.beginPath();c.moveTo(x-k*.5,y-k*.55);c.lineTo(x+k*.5,y+k*.1);c.moveTo(x+k*.5,y-k*.55);c.lineTo(x-k*.5,y+k*.1);c.lineWidth=Math.max(1.3,r*.18);c.stroke()}
+  else{c.stroke();c.beginPath();c.moveTo(x-k*.6,y-k*.42);c.lineTo(x+k*.6,y-k*.42);c.moveTo(x-k*.6,y-k*.05);c.lineTo(x+k*.2,y-k*.05);c.strokeStyle='#d81f26';c.lineWidth=Math.max(1,r*.15);c.stroke()}};
+const resmi=y=>{const q=YI[y];if(q)return`<p class="buyuk">${say(q[1])}</p><p>grev resmî kayıtta, ${y}.${q[2]?` ${say(q[2])} işçi katıldı.`:''}${q[3]?` Toplam ${say(q[3])} işgünü grevde geçti.`:''}</p>`;
+  if(OS[y])return`<p class="buyuk">${OS[y]}</p><p>grev sayıldı, ${y}. Osmanlı dönemi, akademik derleme.</p>`;
+  return`<p class="buyuk">${y}</p><p>${y>=1936&&y<1963?'Bu yıllarda grev yasaktı. Yasak 1963’te kalktı.':y>1980&&y<1984?'12 Eylül 1980 darbesinden sonra grev yoktu.':'Bu yıl için resmî sayı yok.'}</p>`};
+const ozet=(L,S)=>{S0=S;const s=(a,b)=>b.yl-a.yl||(b.n||0)-(a.n||0);
+  if(S.grup)return`<p class="buyuk">${say(L.length)}</p><p>${{grev:'grev',yasak:'ertelenen grev',isgal:'işyeri işgali',direnis:'direniş',genel:'genel eylem ve yürüyüş'}[S.grup]}${yil<SON?`, ${yil} yılına kadar`:''}.</p>${S.liste(L.slice().sort(s),12)}`;
+  if(yil<SON){const G=L.filter(p=>p.yl===yil);return resmi(yil)+(G.length?`<h3>${yil} yılından ${G.length} kayıt</h3>${S.liste(G.sort((a,b)=>(b.n||0)-(a.n||0)))}`:`<p>Haritada ${yil} yılından kayıt yok.</p>`)}
+  const b=L.filter(p=>p.n&&!p.gen).sort((a,b)=>b.n-a.n);return`<p class="buyuk">${say(L.length)}</p><p>grev, direniş ve işyeri işgali. En eskisi 1862’den, en yenisi bu aydan.</p><h3>2026’dan</h3>${S.liste(L.filter(p=>p.yl===2026).sort((a,b)=>(b.n||0)-(a.n||0)),6)}<h3>En kalabalıklar</h3>${S.liste(b.slice(0,6))}`};
+const kart=p=>`${p.son?`<p class="ne ${p.sk||'yasak'}">${p.son}</p>`:''}${kv([['Tarih',p.tarih],['İşçi',p.n?say(p.n):null],['İşyeri',p.isyeri],['İş kolu',p.kol],['Sendika',p.sen],['İstem',p.istem],['Can kaybı',p.olen]])}<p class="metin">${kacis(p.metin)}</p>${p.gen?'<p class="alt1">Birçok ilde sürdü. Nokta, merkezin bulunduğu ili gösterir.</p>':''}${p.not?`<p class="uyari">${kacis(p.not)}</p>`:''}`;
+const ilKart=(k,L)=>{if(!L.length)return'';const K={};for(const p of L)K[p.kol]=(K[p.kol]||0)+1;const M=Object.entries(K).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([a,v])=>({a,v}));return M.length>1?`<h3>İş kolları</h3>${cubuklar(M)}`:''};
+const S=await noktaHaritasi({D,noktalar:D.noktalar,grup:T,simge,boy:p=>!yeni(p)?4:(S0&&S0.H.g.s<2.4?1.35:1)*(p.n?Math.max(7,Math.min(15,4+Math.log10(p.n)*2.4)):7.4),yay:19,adEsik:4.6,adet:'kayıt',yer:'Grev, işyeri, sendika ya da il ara',ozet,kart,ilKart,suz:p=>p.yl<=yil,
+  acarken:p=>{if(p.yl>yil)Z?.kur(SON)},
+  harita:{ad:'Grevler ve direnişler haritası. Kayıt seçmek için soldaki aramayı kullanabilirsiniz.',renk:{deniz:'#7d0b10',komsu:'#a3151b',kara:'#d81f26',sinir:'#ffffff66',ilce:'#ffffff1f',kabartma:.34,yazi:'#ffffff',hale:'#8f0d12e6',vurgu:'#ffffff'}},
+  tablo:()=>({sutun:[{b:'Ad',v:p=>p.ad,y:p=>kacis(p.ad)},{b:'Yer',v:p=>p.alt,y:p=>kacis(p.alt)},{b:'Yıl',v:p=>p.yl,sayi:1},{b:'İş kolu',v:p=>p.kol,y:p=>kacis(p.kol)},{b:'İşçi',v:p=>p.n??null,y:p=>p.n?say(p.n):'–',sayi:1},{b:'Sonuç',v:p=>p.son||'',y:p=>p.son?kacis(p.son):'–'}],sira:2,yon:-1,ilk:15})});
+var Z=zaman($('#z'),{bas:ILK,son:SON,hiz:260,isaret:innerWidth>700?[1862,1908,1936,1963,1980,2000,2026]:[1862,1908,1963,2026],degis:y=>{yil=y;if(S.sec)S.hazirla();else if(S.il)S.ilAc(S.il);else S.ozet()}});
+$('#leg').innerHTML='Büyük işaret, kalabalık eylem';
+const dz=(i,a,b)=>{const L=[];for(let y=a;y<=b;y++)L.push([y,YI[y]?.[i]??null]);return L};
+$('#yi').innerHTML=`<div class="uc"><div><h3>Grev sayısı</h3>${cizgi(dz(1,1963,2025),{ad:'Grev sayısı',w:560,h:210})}</div><div><h3>Greve katılan işçi</h3>${cizgi(dz(2,1984,2025),{ad:'Greve katılan işçi',w:560,h:210})}</div><div><h3>Grevde geçen işgünü</h3>${cizgi(dz(3,1963,2025),{ad:'Grevde geçen işgünü',w:560,h:210})}</div><div class="yz"><p>En çok grev ${say(458)} ile 1990’da yapıldı. En kalabalık yıl 1995 oldu, ${say(199867)} işçi greve çıktı.</p><p>2010’dan sonra yasal grev sayısı yılda 8 ile 45 arasında kaldı.</p>${kaynakBagi(D.yilU)}</div></div>`;
+$('#yiAlt').textContent='Bakanlığın yasal grev kayıtları. Çizginin koptuğu yıllarda sayı yok. 2023’ten sonraki sayılar önceki yıldan süren grevleri de içerir.';
+$('#ya').innerHTML='<div id="yt"></div>';tablo($('#yt'),{veri:()=>D.yasak,sutun:[{b:'Tarih',v:q=>q.tarih,y:q=>`<a href="${kacis(q.u[0])}" target="_blank" rel="noopener">${kacis(q.ta)}</a>`},{b:'İşyeri',v:q=>q.isyeri,y:q=>kacis(q.isyeri)},{b:'Sendika',v:q=>q.sendika||'',y:q=>kacis(q.sendika||'–')},{b:'İşçi',v:q=>q.isci??null,y:q=>q.isci?say(q.isci):'–',sayi:1},{b:'Gerekçe',v:q=>q.gerekce,y:q=>kacis(q.gerekce)}],sira:0,yon:-1,ilk:14});
+$('#yaAlt').textContent='1989’dan bugüne Bakanlar Kurulu ve Cumhurbaşkanı kararıyla ertelenen grevler. Ertelenen grev, 60 gün sonra Yüksek Hakem Kurulu’na gidiyor ve yeniden başlayamıyor.';
+$('#tAlt').textContent=`${say(D.noktalar.length)} kayıt. Birine basınca haritada açılır.`;

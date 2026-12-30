@@ -1,0 +1,18 @@
+{
+ "Bu sayılar nasıl bulundu?": "How were these numbers found?",
+ "“Isındı” ne demek?": "What does “warmed” mean?",
+ "Başka kaynaklar ne diyor?": "What do other sources say?",
+ "Sıcak gün, sıcak gece, don günü": "Hot day, hot night, frost day",
+ "2026 nerede?": "Where is 2026?",
+ "Yağış": "Precipitation",
+ "Sıcaklıklar ERA5’ten geliyor: dünyanın dört bir yanındaki ölçümleri hava tahmini modeliyle birleştirip geçmişi yeniden kuran veri. Türkiye yaklaşık 25 kilometrelik karelere bölünüyor. Bir ilin sayısı, ilin içindeki karelerin alana göre ortalamasıdır; dağı da ovayı da içerir. Bu yüzden şehir merkezindeki termometreden farklıdır, dağlık illerde birkaç derece düşüktür.": "The temperatures come from ERA5: a dataset that reconstructs the past by combining measurements from around the world with a weather forecasting model. Turkey is divided into squares of about 25 kilometers. A province’s figure is the area-weighted average of the squares within it; it includes both mountain and plain. So it differs from the thermometer in the city center, and is a few degrees lower in mountainous provinces.",
+ "Son on yılın (2016–2025) ortalamasından 1961–1990 ortalaması çıkarıldı. Tek bir yıl çok sıcak ya da soğuk geçebilir; on yılın ortalaması daha güvenilirdir.": "The 1961–1990 average was subtracted from the average of the last ten years (2016–2025). A single year can be very warm or cold; a ten-year average is more reliable.",
+ "Berkeley Earth’e göre 2010–2019, 1961–1990’dan 1,3 derece sıcaktı; bu veride 1,4.": "According to Berkeley Earth, 2010–2019 was 1.3 degrees warmer than 1961–1990; in this dataset it is 1.4.",
+ "Sıcak gün: en yüksek sıcaklığın 35 derece ve üstüne çıktığı gün. Sıcak gece: en düşük sıcaklığın 20 derecenin altına inmediği gün. Don günü: sıcaklığın sıfırın altına indiği gün. Hepsi modelden, il ortalaması olarak sayıldı. Dar bir vadideki ya da şehir merkezindeki sıcak günler bu ortalamada kaybolabilir.": "Hot day: a day when the highest temperature reaches 35 degrees or more. Hot night: a night when the lowest temperature does not fall below 20 degrees. Frost day: a day when the temperature drops below zero. All were counted from the model, as province averages. Hot days in a narrow valley or a city center can disappear in this average.",
+ "2026 bitmediği için haritada yok.": "2026 is not on the map because it is not over.",
+ "Yağış modelden geliyor ve sıcaklığa göre çok daha belirsiz. Özellikle Doğu Karadeniz’de ölçülenle arasında büyük fark olabilir. Yıldan yıla da çok oynar; bu yüzden yalnız on yıllık ortalamalar karşılaştırıldı.": "Precipitation comes from the model and is far more uncertain than temperature. It can differ greatly from what was measured, especially in the Eastern Black Sea region. It also varies a lot from year to year, so only ten-year averages were compared.",
+ "ERA5, Dünya Bankası İklim Bilgi Portalı": "ERA5, World Bank Climate Change Knowledge Portal",
+ "Yıllık sıcaklık, sıcak gün, sıcak gece, don günü, yağış; 1950–2025, 0,25 derece. Asıl veri: Copernicus/ECMWF ERA5 (CC BY 4.0). İl ortalamaları bu site için hesaplandı.": "Annual temperature, hot days, hot nights, frost days, precipitation; 1950–2025, 0.25 degrees. Underlying data: Copernicus/ECMWF ERA5 (CC BY 4.0). Province averages were calculated for this site.",
+ "Berkeley Earth, Türkiye": "Berkeley Earth, Turkey",
+ "Karşılaştırma, 1950–2020 (CC BY-NC 4.0; yalnız denetim için)": "Comparison, 1950–2020 (CC BY-NC 4.0; used only as a check)"
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>How many children, how many elderly?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff7f9;--zemin:#ffd9e3;--ton:#ffc5d4;--yazi:#3b0a1f;--ikincil:#7a3a55;--cizgi:#f0a3b8;--vurgu:#7a2f8f;--deniz:#ffb3c7;--baslik:Fredoka,sans-serif;--baslikKalin:700}
+.kimlik h1{font-size:clamp(36px,3.1vw,48px);letter-spacing:-.01em;line-height:1}.ayrinti h2{font-size:32px}.ayrinti h3{font-size:20px}.buyuk{font-size:46px}.yuzk{display:block;width:100%;height:auto;margin:14px 0 6px}.yuza{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15.5px}.yuza i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:7px;vertical-align:-1px}.uclu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:26px 56px}.uclu h3{margin-top:0}.ylg{list-style:none;margin:0;padding:0}.ylg li{display:grid;grid-template-columns:78px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--cizgi)}.ylg b{font:700 24px/1.2 var(--baslik)}.ylg button{border:0;background:none;padding:4px 0;margin-right:16px;text-decoration:underline;text-underline-offset:3px;min-height:34px;font-weight:600}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>How many children, how many elderly?</h1><p>Which provinces have many children, and which have many older people? Go year by year and tap a province.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="View"><button data-v="oran" aria-pressed="true">Young or old?</button><button data-v="cocuk" aria-pressed="false">Share of children</button><button data-v="yasli" aria-pressed="false">Share of elderly</button><button data-v="ortanca" aria-pressed="false">Median age</button><button data-v="tdh" aria-pressed="false">Children per woman</button><button data-v="artis" aria-pressed="false">Births minus deaths</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="gecen"><h2>Provinces where the elderly outnumber children</h2><p id="geAlt"></p><div id="ge"></div></section>
+<section class="alt ton" id="dogum"><h2>Fewer births</h2><p id="duAlt"></p><div id="du"></div></section>
+<section class="alt" id="eksi"><h2>Provinces where deaths outnumber births</h2><p id="ekAlt"></p><div id="ek"></div></section>
+<section class="alt ton" id="hep"><h2>All provinces</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="yas.js"></script></body></html>

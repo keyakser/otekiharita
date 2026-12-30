@@ -1,0 +1,3614 @@
+{
+ "marka": {
+  "ad": "Öteki Harita",
+  "soz": "Aynı ülkenin öteki haritaları"
+ },
+ "gruplar": [
+  {
+   "ad": "Adlar ve diller",
+   "h": [
+    "eski-adi",
+    "ana-dil",
+    "bebek",
+    "tabela",
+    "merhaba"
+   ]
+  },
+  {
+   "ad": "Gelenler, gidenler",
+   "h": [
+    "giden",
+    "gelenler",
+    "avrupa",
+    "goc",
+    "kalabalik",
+    "mevsimlik"
+   ]
+  },
+  {
+   "ad": "Kaybolan yerler",
+   "h": [
+    "koyler",
+    "sular",
+    "deprem"
+   ]
+  },
+  {
+   "ad": "Tarih",
+   "h": [
+    "eserler",
+    "ibadet",
+    "kazi",
+    "demiryolu",
+    "koyenstitu",
+    "kurek",
+    "karatren",
+    "yol"
+   ]
+  },
+  {
+   "ad": "Anlatılanlar",
+   "h": [
+    "turku",
+    "efsane",
+    "film"
+   ]
+  },
+  {
+   "ad": "Doğa ve hava",
+   "h": [
+    "goller",
+    "yesil",
+    "hava",
+    "isinma",
+    "yangin",
+    "hayvan",
+    "cicek",
+    "kus",
+    "kapak",
+    "dalga",
+    "damla",
+    "leylek"
+   ]
+  },
+  {
+   "ad": "Bağ ve sofra",
+   "h": [
+    "yemek",
+    "tarim",
+    "peynir",
+    "uzum",
+    "sarap",
+    "pazar"
+   ]
+  },
+  {
+   "ad": "Hayat",
+   "h": [
+    "nufus",
+    "yas",
+    "doktor",
+    "ilce",
+    "kira",
+    "apartman",
+    "maas",
+    "dogum"
+   ]
+  },
+  {
+   "ad": "Eşitsizlik",
+   "h": [
+    "pasta",
+    "merdiven",
+    "aysonu",
+    "ekmek",
+    "ikibebek",
+    "oda",
+    "sinav",
+    "cuzdan",
+    "ucurum",
+    "isik",
+    "mahalle",
+    "katlar",
+    "veren",
+    "yardim",
+    "kayitdisi"
+   ]
+  },
+  {
+   "ad": "Emek ve para",
+   "h": [
+    "emek",
+    "sanayi",
+    "fabrika",
+    "grev",
+    "isci",
+    "maden",
+    "santral",
+    "borc"
+   ]
+  },
+  {
+   "ad": "Siyaset",
+   "h": [
+    "secim",
+    "kayyum",
+    "sandik"
+   ]
+  },
+  {
+   "ad": "Şiddet ve adalet",
+   "h": [
+    "kadin",
+    "evlilik",
+    "kayip",
+    "cezaevi"
+   ]
+  },
+  {
+   "ad": "Bir şehir",
+   "h": [
+    "istanbul"
+   ]
+  }
+ ],
+ "haritalar": {
+  "eski-adi": {
+   "ad": "Eski Adı",
+   "baslik": "Eski Adı",
+   "kisa": "Eski Adı",
+   "aciklama": "Türkiye’de adı değişen 19.501 yerin haritası: köyler, kentler, dağlar, akarsular ve adalar. Eski ad, yeni ad, dil ve kaynak.",
+   "metin": "Köyünüzün eski adı neydi? Türkiye’de adı değişen 19.501 köy, kent, dağ, akarsu ve ada, eski adının diliyle birlikte.",
+   "ek": "<a href=\"eski-adi/iller/\">Köyünüzü ilinden bulun</a>",
+   "renk": {
+    "z": "#07262a",
+    "y": "#f4ecda",
+    "s": "#b9c8bf",
+    "d": "#d9301d",
+    "dy": "#fff"
+   },
+   "sinif": "eski",
+   "gonderi": [
+    "Köyünüzün eski adı neydi?",
+    "Türkiye’de adı değişen 19.501 yer, eski adının diliyle birlikte."
+   ],
+   "seo_baslik": "Türkiye’de adı değişen köyler ve yerler haritası",
+   "seo_aciklama": "Türkiye’de adı değişen 19.501 köy, kent, dağ ve akarsu haritada: eski ad, yeni ad, eski adın dili ve kaynak.",
+   "cevap": "Haritada Türkiye’de adı değişen 19.501 yer kayıtlı: köyler, kentler, dağlar, akarsular. 3.204 yerde eski adın dilini kaynak bildiriyor; öbürlerinde dil, bir yapay zekâ dil modelinin tahminidir. Kaynaklar arasında Vikipedi (Aralık 2026 dökümleri), OpenStreetMap, GeoNames ve “Köylerimiz” resmî köy listeleri (1968, 1981) var.",
+   "sorular": [
+    [
+     "Türkiye’de kaç yerin adı değişti?",
+     "Haritada 19.501 kayıt var ama liste tam değildir. Akademik çalışmalar yaklaşık 12.200 köyün, dağ, dere ve sokakla birlikte 28.000 kadar adın değiştiğini söylüyor."
+    ],
+    [
+     "Eski adlar en çok hangi dillerde?",
+     "Haritadaki kayıtlarda 7.641 Türkçe, 4.097 Kürtçe, 3.125 Ermenice ve 2.687 Rumca ad var. Dillerin çoğu tahmindir; bir dilbilimci denetlemedi."
+    ],
+    [
+     "Köyümün eski adını nasıl bulurum?",
+     "Haritadaki arama kutusuna köyün bugünkü ya da eski adını yazın. İl il listelerde de arayabilirsiniz."
+    ]
+   ],
+   "veri_donemi": "Vikipedi dökümleri Aralık 2026",
+   "ilgi": [
+    "tabela",
+    "ana-dil",
+    "merhaba",
+    "koyler"
+   ]
+  },
+  "ana-dil": {
+   "ad": "Ana dil haritası",
+   "baslik": "Ana dil",
+   "kisa": "Ana dil",
+   "aciklama": "Türkiye’de hangi ilde hangi diller konuşuluyordu? 1927–1965 nüfus sayımlarının ana dil sonuçları, il il.",
+   "metin": "Nüfus sayımlarının ana dil sonuçları 1965’ten sonra yayımlanmadı. Yayımlanan yedi sayımda hangi ilde hangi diller konuşuluyordu?",
+   "renk": {
+    "z": "#eef3ef",
+    "y": "#1b2326",
+    "s": "#57625f",
+    "d": "#1b2326",
+    "dy": "#fff"
+   },
+   "sinif": "dil",
+   "gonderi": [
+    "Evlerde hangi diller konuşuluyordu?",
+    "1927’den 1965’e yedi nüfus sayımının ana dil sonuçları, il il."
+   ],
+   "seo_baslik": "Türkiye ana dil haritası: 1927–1965 sayımları",
+   "seo_aciklama": "İl il hangi dil konuşuluyordu? 1927–1965 nüfus sayımlarında Türkçe, Kürtçe, Arapça, Zazaca ve öteki ana diller.",
+   "cevap": "1965 nüfus sayımında 31.391.421 kişiden 28.289.680’i ana dilini Türkçe, 2.219.589’u Kürtçe, 365.340’ı Arapça, 150.644’ü Zazaca olarak bildirdi. Ana dil sonuçları 1965’ten sonra yayımlanmadı. Kaynak: genel nüfus sayımları.",
+   "sorular": [
+    [
+     "1965 sayımında en çok hangi ana diller bildirildi?",
+     "İlk dört sırada Türkçe (28.289.680), Kürtçe (2.219.589), Arapça (365.340) ve Zazaca (150.644) var."
+    ],
+    [
+     "Bugün Türkiye’de kaç kişi Kürtçe konuşuyor?",
+     "Bu haritadan bilinemez. Ana dil sonuçları 1965’ten sonra yayımlanmadı."
+    ]
+   ],
+   "veri_donemi": "1927–1965 nüfus sayımları",
+   "veri_iso": "1927/1965",
+   "ilgi": [
+    "merhaba",
+    "eski-adi",
+    "goc",
+    "nufus"
+   ]
+  },
+  "goc": {
+   "ad": "Göç haritası",
+   "baslik": "Göç",
+   "kisa": "Göç",
+   "aciklama": "Kim nereli, nerede yaşıyor? 81 il arasındaki nüfus akışı, TÜİK 2025 verileriyle.",
+   "metin": "Türkiye’de her 100 kişiden 45’i kütüğünün bulunduğu ilin dışında yaşıyor. Memleketinizi seçin, kim nereye gitmiş görün.",
+   "renk": {
+    "z": "#c92a62",
+    "y": "#fff",
+    "s": "#ffe0ea",
+    "d": "#fff",
+    "dy": "#8f1743"
+   },
+   "sinif": "goc",
+   "gonderi": [
+    "100 kişiden 45’i",
+    "kütüğünün bulunduğu ilin dışında yaşıyor. Memleketinizi seçin, kim nereye gitmiş görün."
+   ],
+   "seo_baslik": "Türkiye iç göç haritası: kim nereli, nerede yaşıyor?",
+   "seo_aciklama": "Hangi ilin insanı nerede yaşıyor? 37,6 milyon kişi kütüğünün bulunduğu ilin dışında. İl il göç yolları, TÜİK 2025.",
+   "cevap": "TÜİK 2025 verisine göre 37,6 milyon kişi nüfus kütüğünün bulunduğu ilin dışında yaşıyor; bu her 100 kişiden 45’i demek. Oran Ardahan’da %86, Bayburt’ta %78. En kalabalık yol Sivas’tan İstanbul’a: 758.939 kişi.",
+   "sorular": [
+    [
+     "İstanbul’da en çok nereli var?",
+     "Kütüğü başka ilde olanlar içinde en kalabalık grup Sivaslılar: 758.939 kişi."
+    ],
+    [
+     "Hangi ilin insanı en çok başka illerde yaşıyor?",
+     "Oran olarak Ardahan. Kütüğü Ardahan’da olanların %86’sı başka bir ilde yaşıyor."
+    ]
+   ],
+   "veri_donemi": "2025",
+   "veri_iso": "2025",
+   "ilgi": [
+    "kalabalik",
+    "giden",
+    "gelenler",
+    "nufus"
+   ]
+  },
+  "avrupa": {
+   "ad": "Avrupa’daki Türkiyeliler",
+   "baslik": "Avrupa’daki Türkiyeliler",
+   "kisa": "Avrupa",
+   "aciklama": "Türkiye’den gidenler hangi Avrupa ülkelerinde yaşıyor, hangi yıllarda gittiler? 1961’den bugüne.",
+   "metin": "Türkiye’de doğan 2,7 milyon kişi Avrupa’da yaşıyor. Hangi ülkeye, hangi yıllarda gittiler?",
+   "renk": {
+    "z": "#bdd4e8",
+    "y": "#0f2538",
+    "s": "#2b4560",
+    "d": "#0f2538",
+    "dy": "#fff"
+   },
+   "sinif": "avr",
+   "gonderi": [
+    "2,7 milyon kişi",
+    "Türkiye’de doğdu, Avrupa’da yaşıyor. Hangi ülkeye, hangi yıllarda gittiler?"
+   ],
+   "seo_baslik": "Avrupa’daki Türkiyeliler: ülke ülke sayılar",
+   "seo_aciklama": "2024’te Avrupa’da 2,7 milyon Türkiye doğumlu yaşıyor; 1,5 milyonu Almanya’da. 1961’den bugüne göç haritası.",
+   "cevap": "2024’te Avrupa’da Türkiye doğumlu 2,7 milyon kişi yaşıyor; bunların 1.504.743’ü Almanya’da, 260.167’si Fransa’da, 217.388’i Hollanda’da. Avrupa’da doğan çocuk ve torunlar bu sayıda yok. Kaynak: BM International Migrant Stock 2024.",
+   "sorular": [
+    [
+     "Almanya’da kaç Türkiye doğumlu yaşıyor?",
+     "2024’te 1.504.743 kişi. Orada doğan çocuk ve torunlarla birlikte 2,6 milyon kişinin kökeni Türkiye."
+    ],
+    [
+     "Fransa ve Hollanda’da kaç Türkiye doğumlu var?",
+     "2024’te Fransa’da 260.167, Hollanda’da 217.388 kişi."
+    ]
+   ],
+   "veri_donemi": "1961–2024",
+   "veri_iso": "1961/2024",
+   "ilgi": [
+    "giden",
+    "gelenler",
+    "goc"
+   ]
+  },
+  "gelenler": {
+   "ad": "Türkiye’ye gelenler",
+   "baslik": "Türkiye’ye gelenler",
+   "kisa": "Gelenler",
+   "aciklama": "1923’ten bugüne Türkiye hangi ülkelerden göç aldı, bu insanlar hangi yıllarda geldi?",
+   "metin": "Mübadeleden Suriye savaşına: Türkiye 1923’ten beri hangi ülkelerden göç aldı, insanlar ne zaman geldi?",
+   "renk": {
+    "z": "#2a1526",
+    "y": "#fdeee6",
+    "s": "#e3c4c2",
+    "d": "#ff9e6d",
+    "dy": "#2a1526"
+   },
+   "sinif": "gln",
+   "gonderi": [
+    "Türkiye’ye kimler geldi?",
+    "Mübadeleden Suriye savaşına, 1923’ten bugüne gelenler. Hangi ülkeden, hangi yıl?"
+   ],
+   "seo_baslik": "Türkiye’ye göç haritası: kim, ne zaman geldi?",
+   "seo_aciklama": "1923’ten bugüne Türkiye’ye Suriye, Bulgaristan, Yunanistan ve öteki ülkelerden kim, hangi yıllarda geldi?",
+   "cevap": "1923–1933 arasında mübadeleyle Yunanistan’dan 384.000 kişi geldi. Sonraki büyük dalgalar arasında 1989’da Bulgaristan’dan 346 bin, 1991’de Irak’tan 467 bin ve 2014’te Suriye’den 972 bin kişi var. Kaynaklar arasında Göç İdaresi ve Cevat Geray’ın çalışması bulunuyor.",
+   "sorular": [
+    [
+     "Mübadelede Türkiye’ye kaç kişi geldi?",
+     "Haritada 1923–1933 için Yunanistan’dan 384.000 kişi yazıyor. Başka çalışmalar 456.720 ve 499.239 diyor."
+    ],
+    [
+     "Suriye’den en çok hangi yıl gelindi?",
+     "En yoğun yıl 2014’tü: 972 bin kişi."
+    ]
+   ],
+   "veri_donemi": "1923–2024",
+   "veri_iso": "1923/2024",
+   "ilgi": [
+    "giden",
+    "avrupa",
+    "goc",
+    "nufus"
+   ]
+  },
+  "koyler": {
+   "ad": "Boşalan köyler",
+   "baslik": "Boşalan köyler",
+   "kisa": "Boşalan köyler",
+   "aciklama": "35 bin köyün nüfusu 1965’ten bugüne nasıl değişti? Her ışık bir köy.",
+   "metin": "35 bin köyün nüfusu, 1965’ten bugüne. Karşılaştırılabilen 29.614 köyün 16.334’ü nüfusunun yarısını ya da daha fazlasını kaybetti. Köyünüzü arayın.",
+   "renk": {
+    "z": "#0a1020",
+    "y": "#eef1f8",
+    "s": "#a7b2cc",
+    "d": "#ffd27a",
+    "dy": "#241700"
+   },
+   "sinif": "koy",
+   "gonderi": [
+    "16.334 köy",
+    "1965’ten beri nüfusunun yarısını ya da daha fazlasını kaybetti. Her ışık bir köy."
+   ],
+   "seo_baslik": "Türkiye’de boşalan köyler haritası: il il nüfus",
+   "seo_aciklama": "1965–2025 arasında 16.334 köy nüfusunun yarısını ya da fazlasını kaybetti. İl il, köy köy harita, TÜİK verisi.",
+   "cevap": "1965 ile 2025 arasında karşılaştırılabilen 29.614 köyün 24.517’si küçüldü; 16.334’ü nüfusunun yarısını ya da fazlasını kaybetti. Köyleri en çok küçülen iller Tunceli (%75,2), Kırşehir (%74,6) ve Sivas (%74,0). Kaynak: TÜİK nüfus verileri.",
+   "sorular": [
+    [
+     "Köyleri en çok boşalan il hangisi?",
+     "Tunceli. Köylerinin nüfusu 1965’ten 2025’e %75,2 azaldı."
+    ],
+    [
+     "Kaç köy nüfusunun yarısını kaybetti?",
+     "Karşılaştırılabilen 29.614 köyden 16.334’ü nüfusunun yarısını ya da fazlasını kaybetti."
+    ]
+   ],
+   "veri_donemi": "1965–2025",
+   "veri_iso": "1965/2025",
+   "ilgi": [
+    "sular",
+    "eski-adi",
+    "nufus",
+    "goc"
+   ]
+  },
+  "sular": {
+   "ad": "Sular altında kalan yerler",
+   "baslik": "Sular altında kalan yerler",
+   "kisa": "Sular altında",
+   "aciklama": "Baraj göllerinin altında kalan köyler, kasabalar ve tarihî yerler; hangi baraj, hangi yıl, nereye taşındı.",
+   "metin": "Baraj göllerinin altında kalan köyler, kasabalar ve höyükler. Yılı ilerletin, Keban’dan Ilısu’ya göllerin nasıl dolduğunu izleyin.",
+   "renk": {
+    "z": "#0b3b4c",
+    "y": "#eef8f8",
+    "s": "#a9cdd3",
+    "d": "#ffc46b",
+    "dy": "#3b2400"
+   },
+   "sinif": "su",
+   "gonderi": [
+    "Gölün altında köy var",
+    "Baraj göllerinin altında kalan köyler, kasabalar ve höyükler. Yıl yıl."
+   ],
+   "seo_baslik": "Türkiye’de baraj altında kalan köyler haritası",
+   "seo_aciklama": "Hangi köy hangi barajın altında kaldı? Kaynağı bulunan yerler, baraj ve yıl: Ilısu, Atatürk, Keban, Karakaya.",
+   "cevap": "Haritada kaynağı bulunabilen 359 yer tümüyle ya da kısmen su altında kaldı. Etkilendiği yazılan 151 yer daha var; bunların ne kadarının su altında kaldığı bilinmiyor. En çok yer Ilısu (82), Atatürk (79) ve Keban (65) göllerinde. Resmî bir liste yok.",
+   "sorular": [
+    [
+     "Ilısu Barajı kaç yeri etkiledi?",
+     "Haritada Ilısu gölü için 82 yer kayıtlı. Baraj 2019’da su tutmaya başladı."
+    ],
+    [
+     "Baraj altında kalan köylerin resmî bir listesi var mı?",
+     "Açık bir resmî liste bulunamadı. Harita yalnız kaynağı bulunan yerleri gösteriyor."
+    ]
+   ],
+   "ilgi": [
+    "kapak",
+    "koyler",
+    "goller",
+    "deprem"
+   ]
+  },
+  "deprem": {
+   "ad": "Türkiye deprem haritası",
+   "baslik": "Deprem",
+   "kisa": "Deprem",
+   "aciklama": "1903’ten bugüne depremler, diri faylar ve can kayıpları. Bir ile basın, 100 km çevresinde neler olduğunu görün.",
+   "metin": "1903’ten bugüne 4,5 ve üzeri 2.154 deprem, diri faylar ve can kayıpları. İlinize basın, 100 kilometre çevresinde neler olmuş görün.",
+   "renk": {
+    "z": "#dfe3d3",
+    "y": "#1c1e18",
+    "s": "#4c5142",
+    "d": "#c4161c",
+    "dy": "#fff"
+   },
+   "sinif": "dep",
+   "gonderi": [
+    "2.154 deprem",
+    "1903’ten bugüne, 4,5 ve üzeri. İlinize basın, 100 kilometre çevresinde neler olmuş görün."
+   ],
+   "seo_baslik": "Türkiye deprem haritası: fay hatları, il il depremler",
+   "seo_aciklama": "1903’ten bugüne depremler, diri faylar ve can kayıpları. İlinize basın, 100 km çevresindeki depremleri görün.",
+   "cevap": "1903’ten bugüne Türkiye ve yakın çevresinde büyüklüğü 5 ve üzeri 1.023 deprem kaydedildi. En çok can kaybı 6 Şubat 2023 Pazarcık ve Elbistan depremlerinde oldu: 53.537. Kaynaklar: USGS, Kandilli Rasathanesi; faylar GEM veritabanından.",
+   "sorular": [
+    [
+     "Türkiye’de en çok can kaybı olan deprem hangisi?",
+     "Bu kayıtlarda 6 Şubat 2023 Pazarcık ve Elbistan depremleri: 53.537 ölüm."
+    ],
+    [
+     "1939 Erzincan depremi kaç büyüklüğündeydi?",
+     "7,8 büyüklüğündeydi ve 32.968 kişi öldü."
+    ],
+    [
+     "Bu harita deprem tahmini yapar mı?",
+     "Hayır. Yalnız geçmiş depremleri ve bilinen fayları gösterir."
+    ]
+   ],
+   "veri_donemi": "1903–2026",
+   "veri_iso": "1903/2026",
+   "ilgi": [
+    "dalga",
+    "sular",
+    "ilce"
+   ]
+  },
+  "emek": {
+   "ad": "Türkiye emek haritası",
+   "baslik": "Türkiye emek haritası",
+   "kisa": "Emek",
+   "aciklama": "100 ve üzeri çalışanı olan 1.847 fabrika ve sanayi firması. Santraller, barajlar, madenler ve illerin geliri.",
+   "metin": "100 ve üzeri çalışanı olan 1.847 fabrika ve sanayi firması: ne üretiyor, kaç kişi çalışıyor, kimin. Santraller, barajlar ve madenler ayrı katmanlarda.",
+   "renk": {
+    "z": "#1240e0",
+    "y": "#fff",
+    "s": "#d5defd",
+    "d": "#fff",
+    "dy": "#1240e0"
+   },
+   "sinif": "emek",
+   "gonderi": [
+    "1.847 fabrika",
+    "100 ve üzeri çalışanı olan sanayi firmaları: ne üretiyor, kaç kişi çalışıyor, kimin?"
+   ],
+   "seo_baslik": "Türkiye’nin büyük fabrikaları: emek haritası",
+   "seo_aciklama": "100 ve üzeri çalışanı olan 1.847 fabrika ve sanayi firması; santraller, barajlar, madenler ve illerin geliri.",
+   "cevap": "Haritada adı ve yeri bilinen, 100 ve üzeri çalışanı olan 1.847 fabrika ve sanayi firması var; en kalabalık sektörler giyim (405), gıda (340) ve tekstil (213). Liste tam değil: SGK’ya göre 2025’te Türkiye’de 100 ve üzeri çalışanı olan 6.321 imalat işyeri vardı.",
+   "sorular": [
+    [
+     "Türkiye’de 100’den çok çalışanı olan kaç fabrika var?",
+     "SGK’ya göre 2025’te 6.321 imalat işyeri. Haritada bunların adı açık kaynaklarda geçen 1.847 kaydı var."
+    ],
+    [
+     "Haritadaki fabrikalar en çok hangi sektörde?",
+     "Giyim: 405. Onu gıda (340) ve tekstil (213) izliyor."
+    ]
+   ],
+   "veri_donemi": "çalışan sayıları 2013–2025",
+   "veri_iso": "2013/2025",
+   "ilgi": [
+    "sanayi",
+    "fabrika",
+    "maden",
+    "santral"
+   ]
+  },
+  "isci": {
+   "ad": "İş cinayetleri haritası",
+   "baslik": "İş cinayetleri",
+   "kisa": "İş cinayetleri",
+   "aciklama": "Türkiye’de çalışırken ölen işçiler, il il ve yıl yıl. İSİG Meclisi ve SGK verileri yan yana.",
+   "metin": "2025’te en az 2.105 işçi çalışırken öldü. İl il, yıl yıl ve iş koluna göre.",
+   "renk": {
+    "z": "#ffd02b",
+    "y": "#15140f",
+    "s": "#4a431f",
+    "d": "#15140f",
+    "dy": "#ffd02b"
+   },
+   "sinif": "isci",
+   "gonderi": [
+    "En az 2.105 işçi",
+    "2025’te çalışırken öldü. İl il, yıl yıl ve iş koluna göre."
+   ],
+   "seo_baslik": "Türkiye iş cinayetleri haritası 2025: il il",
+   "seo_aciklama": "2025’te en az 2.105 işçi çalışırken öldü. İl, iş kolu ve nedene göre; İSİG Meclisi ve SGK verileri.",
+   "cevap": "İSİG Meclisi’ne göre 2025’te en az 2.105 işçi çalışırken öldü: günde 5,8 işçi. En çok ölüm İstanbul (277), İzmir (75) ve Antalya’da (71); iş kolunda inşaat ve yol (493) ilk sırada.",
+   "sorular": [
+    [
+     "2025’te kaç işçi çalışırken öldü?",
+     "En az 2.105 işçi. Bu, İSİG Meclisi’nin saptayabildiği en az sayı."
+    ],
+    [
+     "İşçiler en çok neden ölüyor?",
+     "2025’te ilk sırada trafik ve servis kazaları (466), sonra ezilme ve göçük (374) var."
+    ]
+   ],
+   "veri_donemi": "2025",
+   "veri_iso": "2025",
+   "ilgi": [
+    "grev",
+    "mevsimlik",
+    "maden",
+    "sanayi"
+   ]
+  },
+  "borc": {
+   "ad": "Türkiye borç haritası",
+   "baslik": "Türkiye borç haritası",
+   "kisa": "Borç",
+   "aciklama": "81 ilde takipteki bireysel kredi borcu, 2007’den 2026’ya. İcra dosyaları ve açıklanan vergi borçlusu şirketler.",
+   "metin": "Takipteki bireysel kredinin payı, kredi kartı hariç, Eylül 2026’da %4,8. Bu, 2007’den beri en yüksek oran. Mardin’de %13,8.",
+   "renk": {
+    "z": "#4fb3e8",
+    "y": "#0b1c31",
+    "s": "#0f2c49",
+    "d": "#0b1c31",
+    "dy": "#fff"
+   },
+   "sinif": "borc",
+   "gonderi": [
+    "Mardin’de %13,8",
+    "Bireysel kredilerin bu kadarı takipte. Türkiye ortalaması %4,8. Sizin ilinizde kaç?"
+   ],
+   "seo_baslik": "Türkiye borç haritası: il il takipteki krediler",
+   "seo_aciklama": "Bireysel kredide takip oranı Eylül 2026’da %4,8; en yüksek Mardin. İl il borç, icra ve vergi borçlusu verileri.",
+   "cevap": "Eylül 2026’da bankaların bireysel kredi alacağının (kredi kartı hariç) %4,8’i takipteydi; oran Mardin’de %13,8, Şırnak’ta %12,8, Diyarbakır’da %12,4. Bireysel kredi ya da kart borcu yasal takipte olan 4,54 milyon kişi var. Kaynak: BDDK ve TBB Risk Merkezi.",
+   "sorular": [
+    [
+     "Takipteki kredi oranı en yüksek il hangisi?",
+     "Mardin: Eylül 2026’da %13,8."
+    ],
+    [
+     "Kaç icra dosyası bekliyor?",
+     "2025 sonunda icra dairelerinde 24,1 milyon dosya bekliyordu. Bir kişinin birden çok dosyası olabilir."
+    ]
+   ],
+   "veri_donemi": "2007–Eylül 2026",
+   "veri_iso": "2007/2026-09",
+   "ilgi": [
+    "kira",
+    "maas",
+    "ilce"
+   ]
+  },
+  "kayyum": {
+   "ad": "Kayyum haritası",
+   "baslik": "Kayyum",
+   "kisa": "Kayyum",
+   "aciklama": "2016’dan bugüne kayyum atanan belediyeler: nerede, ne zaman, hangi gerekçeyle, sonra ne oldu.",
+   "metin": "2016’dan beri 115 belediyeye 165 kez kayyum atandı. Hangi belediyeye, ne zaman, kimin yerine?",
+   "renk": {
+    "z": "#6a2c9c",
+    "y": "#fff",
+    "s": "#e3d3f0",
+    "d": "#fff",
+    "dy": "#4a1a72"
+   },
+   "sinif": "kym",
+   "gonderi": [
+    "115 belediye, 165 kayyum",
+    "2016’dan bugüne. Hangi belediyeye, ne zaman, kimin yerine?"
+   ],
+   "seo_baslik": "Türkiye kayyum haritası: hangi belediyeye atandı?",
+   "seo_aciklama": "2016’dan bugüne 115 belediyeye 165 kez kayyum atandı. İl il liste: tarih, gerekçe ve sonrası.",
+   "cevap": "2016’dan bugüne 115 ayrı belediyeye 165 kez kayyum atandı; en çok Diyarbakır (24), Van (21) ve Mardin’de (16). Listedeki en yeni kayyum ataması 23 Mart 2025 tarihli (Şişli); liste 24 Aralık 2026 durumunu gösteriyor. Kaynaklar İçişleri Bakanlığı açıklamaları ve haberler.",
+   "sorular": [
+    [
+     "Türkiye’de kaç belediyeye kayyum atandı?",
+     "2016’dan 24 Aralık 2026’ya 115 belediyeye toplam 165 kez."
+    ],
+    [
+     "Listedeki son kayyum ataması ne zaman?",
+     "23 Mart 2025, İstanbul Şişli."
+    ],
+    [
+     "En çok hangi ilde kayyum atandı?",
+     "Diyarbakır’da: 24 atama."
+    ]
+   ],
+   "veri_donemi": "2016’dan 24 Aralık 2026’ya",
+   "veri_iso": "2016/2026",
+   "ilgi": [
+    "secim",
+    "sandik",
+    "grev"
+   ]
+  },
+  "istanbul": {
+   "ad": "Altıgen İstanbul",
+   "baslik": "Altıgen İstanbul",
+   "kisa": "İstanbul",
+   "aciklama": "İstanbul’un 39 ilçesi ve 961 mahallesi, gerçek verilerle strateji oyunu gibi bir haritada: nüfus, kira, eğitim, seçim, deprem.",
+   "metin": "39 ilçe, 961 mahalle, 57 bin altıgen. Nüfus, kira, eğitim, seçim ve deprem verileri strateji oyunu görünümünde bir haritada.",
+   "ek": "Türkçe, Kürtçe ve İngilizce",
+   "renk": {
+    "z": "#0f1a2c",
+    "y": "#f3ead4",
+    "s": "#b8c2d3",
+    "d": "#e2bd74",
+    "dy": "#241a08"
+   },
+   "sinif": "ist",
+   "gonderi": [
+    "İstanbul, 57 bin altıgen",
+    "39 ilçe, 961 mahalle: nüfus, kira, eğitim, seçim ve deprem verileri tek haritada."
+   ],
+   "seo_baslik": "İstanbul ilçe ve mahalle haritası: nüfus, kira",
+   "seo_aciklama": "39 ilçe ve 961 mahalle: nüfus, kira, eğitim, memleket, seçim ve deprem verileri tek haritada.",
+   "cevap": "Haritada İstanbul’un 39 ilçesi ve 961 mahallesi için nüfus, eğitim, memleket, seçim, kira ve deprem göstergeleri var. Kaynaklar: TÜİK, YSK ve İBB açık veri portalları, OpenStreetMap, Vikipedi. Anket kaynaklı sayılar tahmindir.",
+   "sorular": [
+    [
+     "İstanbul’da kaç ilçe ve mahalle var?",
+     "Haritada 39 ilçe ve 961 mahalle var."
+    ],
+    [
+     "İstanbul’un en az nüfuslu ilçesi hangisi?",
+     "Adalar: 2025’te 17.489 kişi."
+    ]
+   ],
+   "veri_donemi": "nüfus 2007–2025",
+   "veri_iso": "2007/2025",
+   "ilgi": [
+    "secim",
+    "kira",
+    "deprem",
+    "goc"
+   ]
+  },
+  "peynir": {
+   "ad": "Peynir haritası",
+   "baslik": "Peynir",
+   "kisa": "Peynir",
+   "aciklama": "Türkiye’nin 265 yöresel peyniri: nerede, hangi sütten, nasıl yapılıyor? Kaynaklarıyla.",
+   "metin": "265 yöresel peynir, 72 ilde. Çömlekte toprağa gömüleni de var, kuyuda bekletileni de. Yörenizinkini bulun.",
+   "renk": {
+    "z": "#b9dfa9",
+    "y": "#17301a",
+    "s": "#3b5a3b",
+    "d": "#17301a",
+    "dy": "#fff"
+   },
+   "sinif": "pey",
+   "gonderi": [
+    "265 peynir",
+    "72 ilin yöresel peynirleri: hangi sütten, nasıl yapılıyor? Bir peynire basın, bilgisi açılsın."
+   ],
+   "seo_baslik": "Türkiye peynir haritası: 265 yöresel peynir",
+   "seo_aciklama": "Hangi yörede hangi peynir? 265 yöresel peynirin sütü, yapılışı ve kaynağı; 47’si coğrafi işaretli.",
+   "cevap": "Haritada Türkiye’nin 265 yöresel peyniri var; 47’si coğrafi işaretli. En çok kayıt Balıkesir (42), Kars (21), Trabzon (18) ve Artvin’de (16). Coğrafi işaret bilgisi Türk Patent ve Marka Kurumu sicilinden.",
+   "sorular": [
+    [
+     "En çok peynir çeşidi hangi ilde?",
+     "Haritadaki kayıtlarda Balıkesir’de: 42 peynir."
+    ],
+    [
+     "Kaç yöresel peynir coğrafi işaretli?",
+     "Haritadaki 265 peynirin 47’si."
+    ]
+   ],
+   "ilgi": [
+    "yemek",
+    "uzum",
+    "tarim"
+   ]
+  },
+  "uzum": {
+   "ad": "Üzüm bağları haritası",
+   "baslik": "Üzüm bağları",
+   "kisa": "Üzüm bağları",
+   "aciklama": "Türkiye’nin bağları ilçe ilçe, 2004’ten 2025’e; 150 yerel üzüm ve bilgisi.",
+   "metin": "2004’te 5,2 milyon dekar bağ vardı, 2025’te 3,65 milyon kaldı. Hangi ilde ne kadar bağ var, hangi yerel üzüm yetişiyor?",
+   "renk": {
+    "z": "#143021",
+    "y": "#f1f8e8",
+    "s": "#aecaa9",
+    "d": "#c6e34a",
+    "dy": "#14240a"
+   },
+   "sinif": "uzm",
+   "gonderi": [
+    "1,5 milyon dekar bağ",
+    "2004’ten beri kayboldu. Kalan bağlar ilçe ilçe, 150 yerel üzümle birlikte."
+   ],
+   "seo_baslik": "Türkiye üzüm haritası: bağlar ve çeşitler",
+   "seo_aciklama": "İl il bağ alanı ve 150 yerel üzüm çeşidi. En geniş bağlar Manisa’da. 2004–2025 TÜİK verisi.",
+   "cevap": "2025’te Türkiye’de 3,65 milyon dekar bağ vardı; 2004’ten beri %30 azaldı. En geniş bağlar Manisa (867.639 dekar), Mardin (347.767) ve Denizli’de (293.517). Kaynak: TÜİK.",
+   "sorular": [
+    [
+     "Üzüm bağı en çok hangi ilde?",
+     "Manisa’da: 2025’te 867.639 dekar."
+    ],
+    [
+     "Türkiye’de bağlar azalıyor mu?",
+     "Evet. 1972’de 8,5 milyon dekardı, 2025’te 3,7 milyon dekar kaldı."
+    ]
+   ],
+   "veri_donemi": "2004–2025",
+   "veri_iso": "2004/2025",
+   "ilgi": [
+    "tarim",
+    "sarap",
+    "yemek"
+   ]
+  },
+  "yangin": {
+   "ad": "Orman yangınları haritası",
+   "baslik": "Orman yangınları",
+   "kisa": "Orman yangınları",
+   "aciklama": "Türkiye’de yanan yerler, yıl yıl: 2000’den beri uydu kayıtları, 1937’den beri resmî sayılar, 102 büyük yangın.",
+   "metin": "2021’de 139.503 hektar orman yandı, 1945’ten beri en çoğu. Yılı ilerletin, nereler yanmış görün.",
+   "renk": {
+    "z": "#1c0f0a",
+    "y": "#fdf1ea",
+    "s": "#d3ae9d",
+    "d": "#ff7d24",
+    "dy": "#2a0f00"
+   },
+   "sinif": "yng",
+   "gonderi": [
+    "139.503 hektar",
+    "orman 2021’de yandı, 1945’ten beri en çoğu. 2000’den bugüne yanan yerler, yıl yıl."
+   ],
+   "seo_baslik": "Türkiye orman yangınları haritası (2000–2025)",
+   "seo_aciklama": "2025’te 81.473 hektar orman yandı. Yıl yıl yanan alanlar, büyük yangınlar ve nedenleri; OGM ve uydu verisi.",
+   "cevap": "Orman Genel Müdürlüğü’ne göre 2025’te 3.224 orman yangını çıktı ve 81.473 hektar orman yandı. Uydu, tarla ve otlaklarla birlikte 162.188 hektar yanık alan gördü. Haritada 2000’den beri uydu kayıtları ve 102 büyük yangın var.",
+   "sorular": [
+    [
+     "2025’te kaç orman yangını çıktı?",
+     "3.224 yangın çıktı ve 81.473 hektar orman yandı (Orman Genel Müdürlüğü)."
+    ],
+    [
+     "2025’in en büyük yangını hangisiydi?",
+     "Haritadaki kayıtlarda İzmir’deki Seferihisar-Menderes yangını: 9.979 hektar."
+    ]
+   ],
+   "veri_donemi": "2000–2025; resmî kayıt 1937’den",
+   "veri_iso": "1937/2025",
+   "ilgi": [
+    "yesil",
+    "isinma",
+    "hava"
+   ]
+  },
+  "secim": {
+   "ad": "Seçim haritası",
+   "baslik": "Seçimler",
+   "kisa": "Seçimler",
+   "aciklama": "1950’den bugüne milletvekili, cumhurbaşkanı, belediye seçimleri ve halk oylamaları, il il; son yıllar ilçe ilçe.",
+   "metin": "1950’den bugüne 50 seçim ve halk oylaması. İlinizde kim birinci oldu, kaç kişi sandığa gitti?",
+   "renk": {
+    "z": "#ffffff",
+    "y": "#101c2b",
+    "s": "#4c5b6b",
+    "d": "#1c5fae",
+    "dy": "#ffffff"
+   },
+   "sinif": "scm",
+   "gonderi": [
+    "74 yıl, 50 seçim",
+    "1950’den 2024’e, il il sonuçlar. İlinizde kimler birinci oldu?"
+   ],
+   "seo_baslik": "Türkiye seçim haritası: il il sonuçlar",
+   "seo_aciklama": "1950’den bugüne milletvekili, cumhurbaşkanlığı, yerel seçim ve referandum sonuçları il il; son yıllar ilçe ilçe.",
+   "cevap": "14 Mayıs 2023 milletvekili seçiminde AK Parti %35,6 oyla 268, CHP %25,4 ile 169, MHP %10,1 ile 50 vekil aldı; katılım %88,9 oldu. Harita 1950’den bugüne sonuçları gösterir. Ana kaynak: TÜİK Seçim Dağıtım Sistemi.",
+   "sorular": [
+    [
+     "2023 milletvekili seçiminde hangi parti kaç ilde birinci oldu?",
+     "AK Parti 58, Yeşil Sol Parti 13, CHP 10 ilde birinci oldu."
+    ],
+    [
+     "2023 seçiminde katılım kaçtı?",
+     "14 Mayıs 2023’te %88,9: 53.994.049 kişi oy verdi."
+    ]
+   ],
+   "veri_donemi": "1950–2024",
+   "veri_iso": "1950/2024",
+   "ilgi": [
+    "sandik",
+    "kayyum",
+    "istanbul"
+   ]
+  },
+  "sarap": {
+   "ad": "Şarabın tarihi",
+   "baslik": "Şarabın tarihi",
+   "kisa": "Şarabın tarihi",
+   "aciklama": "Bu topraklarda şarap nerede, ne zaman yapıldı? Kazılardan çıkan işlikler, Osmanlı bağları, Tekel fabrikaları.",
+   "metin": "Hititler de şarap yapıyordu. Kazılardan çıkan işlikler, Osmanlı bağları, Tekel fabrikaları: 44 yer, kaynaklarıyla.",
+   "renk": {
+    "z": "#35131f",
+    "y": "#fbeef0",
+    "s": "#d3adb7",
+    "d": "#ff97a8",
+    "dy": "#2a0a14"
+   },
+   "sinif": "srp",
+   "gonderi": [
+    "Hititler de şarap yapıyordu",
+    "Eski çağ işliklerinden Tekel fabrikalarına, şarabın bu topraklardaki tarihi."
+   ],
+   "seo_baslik": "Anadolu’da şarabın tarihi haritası",
+   "seo_aciklama": "Bu topraklarda şarap nerede, ne zaman yapıldı? Kazılardaki işlikler, Osmanlı bağları, Tekel fabrikaları.",
+   "cevap": "Haritada Anadolu’da şarap üretiminin tarihine ait 44 yer var: kazılardan çıkan işlikler, Osmanlı dönemi bağları ve Tekel fabrikaları. En eskisi Diyarbakır’daki Körtik Tepe, MÖ 10.400–9250. Bilgiler kazı yayınlarından ve akademik makalelerden derlendi.",
+   "sorular": [
+    [
+     "Haritada hangi eski çağ yerleri var?",
+     "Troya, Hattuşa, Kültepe ve Gordion bunlardan bazıları."
+    ],
+    [
+     "Kültepe’deki kayıt ne zamandan?",
+     "MÖ 1975–1723 dolayından."
+    ]
+   ],
+   "ilgi": [
+    "uzum",
+    "kazi",
+    "yemek"
+   ],
+   "ek": null,
+   "x": "Hititler de şarap yapıyordu. Kazılardan çıkan işlikler, Osmanlı bağları ve Tekel fabrikaları: şarabın bu topraklardaki tarihi 44 yerle haritada.",
+   "kaynakSatiri": "Kaynak: kazı yayınları, DergiPark makaleleri, Hacettepe, TTK"
+  },
+  "maden": {
+   "ad": "Maden sahaları haritası",
+   "baslik": "Maden sahaları",
+   "kisa": "Madenler",
+   "aciklama": "Altın, kömür, bakır, bor: maden sahaları, bilinen yataklar, illerin ne kadarının ruhsatlı olduğu ve maden faciaları.",
+   "metin": "İlinizin ne kadarı maden ruhsatlı? Hangi maden nerede, kim işletiyor? Kazılmış alanlar ve facialar da haritada.",
+   "renk": {
+    "z": "#0b7866",
+    "y": "#ffffff",
+    "s": "#cfe9e2",
+    "d": "#ffd45c",
+    "dy": "#10231f"
+   },
+   "sinif": "mdn",
+   "gonderi": [
+    "İlinizin ne kadarı maden ruhsatlı?",
+    "81 il, 1.141 saha ve yatak, kazılmış alanlar ve maden faciaları."
+   ],
+   "seo_baslik": "Türkiye maden haritası: altın, kömür, bor",
+   "seo_aciklama": "1.141 maden sahası ve yatak, il il ruhsatlı alan oranları ve maden faciaları. Hangi maden nerede çıkar?",
+   "cevap": "Haritada 1.141 maden sahası ve bilinen yatak var; 74’ü işletiliyor olarak kayıtlı. İllerin yüzölçümünün ortalama %15 kadarı ruhsatlı; en yüksek oran Zonguldak’ta, %80. Ruhsatlı alan kazılan alan demek değildir. Oranlar MAPEG’den, 1 Aralık 2026.",
+   "sorular": [
+    [
+     "Maden ruhsatı oranı en yüksek il hangisi?",
+     "Zonguldak: yüzölçümünün %80’i ruhsatlı. Ardından Kütahya (%49,7) geliyor."
+    ],
+    [
+     "Ruhsatlı alanın hepsi kazılıyor mu?",
+     "Hayır. Kazılan yer, ruhsatlı alanın çok küçük bir bölümü."
+    ]
+   ],
+   "veri_donemi": "ruhsatlar 1 Aralık 2026",
+   "ilgi": [
+    "santral",
+    "isci",
+    "fabrika",
+    "emek"
+   ]
+  },
+  "giden": {
+   "ad": "Gitmek zorunda kalanlar",
+   "baslik": "Gitmek zorunda kalanlar",
+   "kisa": "Gidenler",
+   "aciklama": "1913’ten bugüne sürgünler, mübadele, boşaltmalar ve sığınma: kimler, nereden nereye gitti, geride ne kaldı?",
+   "metin": "1913’ten bugüne sürgünler, mübadele ve boşaltmalar. Kimler gitti, nereye vardı, hangi köyler geride kaldı?",
+   "renk": {
+    "z": "#f7c9b4",
+    "y": "#2a1526",
+    "s": "#6b4152",
+    "d": "#a62f49",
+    "dy": "#ffffff"
+   },
+   "sinif": "gdn",
+   "gonderi": [
+    "Kimler gitmek zorunda kaldı?",
+    "1913’ten bugüne göç ve sürgünler: nereden, nereye, kaç kişi, kimin sayısıyla."
+   ],
+   "seo_baslik": "Sürgün, mübadele ve tehcir haritası, 1913’ten bugüne",
+   "seo_aciklama": "1913’ten bugüne bu topraklardan kimler, nereden nereye gitmek zorunda kaldı? 29 göç, sürgün ve tehcir, kaynaklarıyla.",
+   "cevap": "Haritada 1913’ten bugüne 29 göç, sürgün ve tehcir olayı var. Örneğin 1922–1926 mübadelesiyle giden Rum Ortodoksların sayısı 1.221.489–1.221.849 olarak veriliyor. Tahminler kaynaklara göre değiştiği için sayılar aralık hâlinde yazılır.",
+   "sorular": [
+    [
+     "Mübadelede Türkiye’den kaç Rum Ortodoks gitti?",
+     "Haritada 1922–1926 için 1.221.489–1.221.849 kişi yazıyor."
+    ],
+    [
+     "1915–1916 Ermeni tehciri ve soykırımı için hangi sayılar veriliyor?",
+     "Haritada 438.758–1.396.350 kişilik bir aralık yazıyor. Kaynaklar farklı sayılar verdiği için tek bir sayı seçilmedi."
+    ]
+   ],
+   "veri_donemi": "1913–2026",
+   "veri_iso": "1913/2026",
+   "ilgi": [
+    "gelenler",
+    "avrupa",
+    "goc",
+    "ibadet"
+   ]
+  },
+  "cezaevi": {
+   "ad": "Cezaevleri haritası",
+   "baslik": "Cezaevleri",
+   "kisa": "Cezaevleri",
+   "aciklama": "Türkiye’deki 402 cezaevi: nerede, hangi tür, ne zaman açıldı, kaç kişilik? Kapanan cezaevleri ve mahpus sayıları da haritada.",
+   "metin": "402 cezaevinde 442 bin kişi. İlinizde kaç cezaevi var, ne zaman açıldı, kaç kişilik? Kapananlar da haritada.",
+   "renk": {
+    "z": "#c9ced1",
+    "y": "#191d1f",
+    "s": "#47535a",
+    "d": "#b93a0a",
+    "dy": "#ffffff"
+   },
+   "sinif": "czv",
+   "gonderi": [
+    "442.327 mahpus",
+    "402 cezaevi, 304.304 kişilik yer. İlinizde kaç cezaevi var, ne zaman açıldı?"
+   ],
+   "seo_baslik": "Türkiye’deki cezaevleri haritası: il il doluluk",
+   "seo_aciklama": "Türkiye’de 402 cezaevi ve 442.327 mahpus (1 Aralık 2026). İl il cezaevleri, türü, açılış yılı, kapasitesi.",
+   "cevap": "1 Aralık 2026’da cezaevlerinde 442.327 kişi vardı; 402 cezaevinin kapasitesi 304.304, yani her 100 yere 145 mahpus. En çok cezaevi İstanbul (24), Adana (20) ve İzmir’de (20). Kaynak: Ceza ve Tevkifevleri Genel Müdürlüğü.",
+   "sorular": [
+    [
+     "Türkiye’de kaç cezaevi var?",
+     "402 cezaevi var. En çok İstanbul (24), Adana (20) ve İzmir’de (20)."
+    ],
+    [
+     "Cezaevlerinde kaç kişi var?",
+     "1 Aralık 2026’da 442.327 kişi; kapasite 304.304 kişilik."
+    ]
+   ],
+   "veri_donemi": "1 Aralık 2026",
+   "veri_iso": "2026-12-01",
+   "ilgi": [
+    "kayip",
+    "kadin",
+    "kayyum"
+   ]
+  },
+  "tarim": {
+   "ad": "Tarım haritası",
+   "baslik": "Tarım haritası",
+   "kisa": "Tarım",
+   "aciklama": "Hangi şehirde, hangi ilçede ne yetişiyor? 81 il, 973 ilçe, her ürünün ülke üretimindeki payı.",
+   "metin": "Kayısının %43’ü Malatya’dan, incirin %57’si Aydın’dan. 81 ilin ve 973 ilçenin neyle öne çıktığı, ne ektiği, ülke üretimindeki payı.",
+   "renk": {
+    "z": "#ffd84a",
+    "y": "#1d2b12",
+    "s": "#4b5423",
+    "d": "#1c6b38",
+    "dy": "#ffffff"
+   },
+   "sinif": "trm",
+   "gonderi": [
+    "Sizin ilçede ne yetişiyor?",
+    "81 il, 973 ilçe. Her birinin öne çıkan ürünü ve ülke üretimindeki payı."
+   ],
+   "seo_baslik": "Türkiye tarım haritası: hangi ilde ne yetişir?",
+   "seo_aciklama": "81 il ve 973 ilçede ne yetişiyor? Ürünlerin ülke üretimindeki payı: çay Rize, incir Aydın, kayısı Malatya.",
+   "cevap": "Türkiye’de bazı ürünlerin çoğu tek ilden gelir: kekiğin %88’i Denizli’den, yağ gülünün %86’sı Isparta’dan, çayın %65’i Rize’den, incirin %57’si Aydın’dan. Paylar 2021–2025 ortalamasıdır. Kaynak: TÜİK bitkisel üretim istatistikleri.",
+   "sorular": [
+    [
+     "Kayısı en çok hangi ilde yetişir?",
+     "Malatya’da. 2021–2025 ortalamasında ülke üretiminin %43’ü oradan geldi."
+    ],
+    [
+     "Antep fıstığı en çok nerede yetişir?",
+     "Şanlıurfa’da: 2021–2025 ortalamasında ülke üretiminin %41’i."
+    ]
+   ],
+   "veri_donemi": "2004–2025; paylar 2021–2025 ortalaması",
+   "veri_iso": "2004/2025",
+   "ilgi": [
+    "pazar",
+    "uzum",
+    "yemek",
+    "mevsimlik"
+   ]
+  },
+  "yemek": {
+   "ad": "Yemek haritası",
+   "baslik": "Yemek haritası",
+   "kisa": "Yemekler",
+   "aciklama": "Her yörenin yemeği, tatlısı, ekmeği: 81 ilden 1.653 kayıt. Malzemeye göre de bakabilirsiniz.",
+   "metin": "Bulgur nerede pişiyor, balık nerede? 81 ilden 1.653 yemek, tatlı, ekmek; malzemesiyle, belgesiyle.",
+   "renk": {
+    "z": "#ff7a3c",
+    "y": "#2a0f04",
+    "s": "#5e2409",
+    "d": "#2a0f04",
+    "dy": "#ffffff"
+   },
+   "sinif": "yem",
+   "gonderi": [
+    "Sizin orada ne pişer?",
+    "81 ilden 1.650 yemek, tatlı, ekmek. Malzeme seçin, haritada görün."
+   ],
+   "x": "Bulgur nerede pişiyor, balık nerede? Yemek haritasında 81 ilden 1.650 yemek, tatlı ve ekmek var. Bir malzeme seçin, hangi illerde piştiğini görün. Sizin orada ne pişer?",
+   "kaynakSatiri": "Kaynak: Türk Patent coğrafi işaret sicili",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye yöresel yemekler haritası: il il",
+   "seo_aciklama": "81 ilin yöresel yemekleri, tatlıları ve ekmekleri: 1.653 kayıt, 1.209’u coğrafi işaretle tescilli.",
+   "cevap": "Haritada 1.653 yöresel yemek ve yiyecek var; 1.209’u coğrafi işaretle tescilli, kalanı başvuru aşamasında. En çok kayıt Antalya (118), Gaziantep (103), Konya (79) ve Hatay’da (75). Kaynak: Türk Patent ve Marka Kurumu. Çok kayıt, zengin mutfak demek değildir; başvuru sayısını gösterir.",
+   "sorular": [
+    [
+     "En çok coğrafi işaretli yemek kaydı hangi ilde?",
+     "Antalya’da: tescilli ve başvurulu 118 kayıt. Ardından Gaziantep (103) geliyor."
+    ],
+    [
+     "Kaç yöresel yiyecek tescilli?",
+     "Haritadaki 1.653 kaydın 1.209’u tescilli."
+    ]
+   ],
+   "veri_donemi": "coğrafi işaret sicili, Aralık 2026",
+   "ilgi": [
+    "peynir",
+    "tarim",
+    "uzum",
+    "pazar"
+   ]
+  },
+  "hava": {
+   "ad": "Soluduğumuz hava",
+   "baslik": "Soluduğumuz hava",
+   "kisa": "Hava",
+   "aciklama": "Hangi şehrin havası ne kadar kirli? 332 ölçüm istasyonu, 2010’dan bugüne yıl yıl.",
+   "metin": "2025’te ölçüm yapan 282 istasyonun yalnız 3’ünde hava, Dünya Sağlık Örgütünün önerdiği düzeydeydi. Şehrinize bakın.",
+   "renk": {
+    "z": "#c9b594",
+    "y": "#22190f",
+    "s": "#4f3f28",
+    "d": "#22190f",
+    "dy": "#ffffff"
+   },
+   "sinif": "hav",
+   "gonderi": [
+    "Bugün ne soluduk?",
+    "332 ölçüm istasyonu, 2010’dan bugüne. Şehrinizin havası ne kadar kirli?"
+   ],
+   "x": "2025’te ölçüm yapan 282 istasyonun yalnız 3’ünde hava, Dünya Sağlık Örgütünün önerdiği düzeydeydi. Şehrinizin havası nasıl? 332 istasyon, 2010’dan bugüne yıl yıl haritada.",
+   "kaynakSatiri": "Kaynak: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ölçümleri",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye hava kirliliği haritası: il il PM10",
+   "seo_aciklama": "En kirli hava hangi ilde? 2025’te Iğdır, Malatya ve Osmaniye. 332 istasyonun 2010’dan bugüne ölçümleri.",
+   "cevap": "2025’te PM10 ölçülen 282 istasyonun yalnız 3’ünde yıllık ortalama, Dünya Sağlık Örgütü’nün önerdiği düzeydeydi (15 µg/m³). İl ortalaması en yüksek olanlar Iğdır (118), Malatya (112) ve Osmaniye (111). Ölçümler Çevre, Şehircilik ve İklim Değişikliği Bakanlığı istasyonlarından.",
+   "sorular": [
+    [
+     "Türkiye’de havası en kirli il hangisi?",
+     "2025 PM10 ortalamasında Iğdır: metreküpte 118 mikrogram."
+    ],
+    [
+     "Havası en temiz iller hangileri?",
+     "2025’te en düşük PM10 ortalaması Kırklareli (23) ve Artvin’de (24)."
+    ]
+   ],
+   "veri_donemi": "2010–2026",
+   "veri_iso": "2010/2026",
+   "ilgi": [
+    "isinma",
+    "santral",
+    "yesil",
+    "yangin"
+   ]
+  },
+  "goller": {
+   "ad": "Kuruyan göller",
+   "baslik": "Kuruyan göller",
+   "kisa": "Göller",
+   "aciklama": "Türkiye’nin 40 gölü, 1984’ten bugüne uydudan yıl yıl: hangisi kurudu, hangisi küçülüyor?",
+   "metin": "Akşehir Gölü 1984’te 294 kilometrekareydi, 2024 yazında hiç su kalmadı. 40 göl, 43 yıl, uydudan.",
+   "renk": {
+    "z": "#f0a094",
+    "y": "#2b1512",
+    "s": "#5f2c24",
+    "d": "#0f4f6b",
+    "dy": "#ffffff"
+   },
+   "sinif": "gol",
+   "gonderi": [
+    "Göller nereye gitti?",
+    "40 göl, 1984’ten bugüne uydudan yıl yıl. Zamanı oynatın, suyun çekilişini görün."
+   ],
+   "x": "Akşehir Gölü 1984’te 294 kilometrekareydi. 2024 yazında hiç su kalmadı. 40 gölü 1984’ten bugüne uydu görüntülerinden yıl yıl ölçtük. Zamanı oynatın, suyun çekilişini izleyin.",
+   "kaynakSatiri": "Kaynak: Landsat uyduları (USGS/NASA), kendi ölçümümüz",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye’nin kuruyan gölleri: uydu haritası",
+   "seo_aciklama": "Tuz, Akşehir, Burdur: Türkiye’nin 40 gölü 1984’ten bugüne uydudan. Hangisi kurudu, hangisi küçüldü? Göl göl su alanı.",
+   "cevap": "Uydu ölçümüne göre 40 göl, ilk beş yıl ile son beş yıl arasında 1.201 km² su yüzeyi kaybetti; 13 göl neredeyse bütünüyle kurudu. En büyük kayıp Tuz Gölü’nde (445 km²) ve Akşehir Gölü’nde (287 km²). Kaynak: Landsat (USGS/NASA), 1984–2026, yaz sonu ölçümleri.",
+   "sorular": [
+    [
+     "Akşehir Gölü kurudu mu?",
+     "Evet, yaz sonu uydu ölçümlerinde kurumuş görünüyor. 287 km² su yüzeyi kaybetti."
+    ],
+    [
+     "Tuz Gölü ne kadar küçüldü?",
+     "Yaz sonu su yüzeyi 445 km² azaldı; bu, yaklaşık %87 demek."
+    ]
+   ],
+   "veri_donemi": "1984–2026",
+   "veri_iso": "1984/2026",
+   "ilgi": [
+    "yesil",
+    "sular",
+    "damla",
+    "kus"
+   ]
+  },
+  "demiryolu": {
+   "ad": "Demiryolları",
+   "baslik": "Demiryolları",
+   "kisa": "Demiryolu",
+   "aciklama": "1858’den bugüne Türkiye’de açılan demiryolu hatları, istasyonlar, kapanan duraklar ve büyük kazalar, yıl yıl.",
+   "metin": "İzmir’den çıkan ilk tren 1858’de yürüdü. Yılı oynatın, hatların Anadolu’ya nasıl yayıldığını izleyin. 22 ile hâlâ tren gitmiyor.",
+   "renk": {
+    "z": "#8c1c13",
+    "y": "#fff2e6",
+    "s": "#f0bfae",
+    "d": "#ffb347",
+    "dy": "#3d0a06"
+   },
+   "sinif": "dmr",
+   "gonderi": [
+    "Tren nerelere gitti?",
+    "1858’den bugüne hat hat, istasyon istasyon demiryolu haritası."
+   ],
+   "x": "Türkiye’de 22 ilin demiryolu yok. İlk hat 1858’de İzmir’den başladı. Hangi hat hangi yıl açıldı, hangi istasyon kapandı? Yılı oynatın, haritada izleyin.",
+   "kaynakSatiri": "Kaynak: TCDD, OpenStreetMap katkıcıları",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye demiryolu haritası: hatlar ve YHT",
+   "seo_aciklama": "Güncel demiryolu haritası: 9.534 km hat, 1.240 km hızlı tren. 1858’den bugüne hangi hat ne zaman açıldı?",
+   "cevap": "2026’da Türkiye’nin bugünkü sınırları içinde 9.534 km demiryolu var; bunun 1.240 km’si hızlı tren hattı. İlk hat 1858’de İzmir’de açıldı. Uzunluk haritadaki hatlardan ölçüldü; 1938’den sonra resmî sayılarla farkı yüzde 2,5’i geçmiyor.",
+   "sorular": [
+    [
+     "Türkiye’de kaç km demiryolu var?",
+     "2026’da 9.534 km. Çift hatlar bir kez sayıldı."
+    ],
+    [
+     "Kaç km hızlı tren hattı var?",
+     "2026’da 1.240 km."
+    ]
+   ],
+   "veri_donemi": "1858–2026",
+   "veri_iso": "1858/2026",
+   "ilgi": [
+    "karatren",
+    "yol",
+    "sanayi"
+   ]
+  },
+  "kadin": {
+   "ad": "Kadın cinayetleri",
+   "baslik": "Kadın cinayetleri",
+   "kisa": "Kadın cinayetleri",
+   "aciklama": "Eşi, eski eşi, sevgilisi ya da nişanlısı tarafından öldürülen kadınlar, il il ve yıl yıl. Yasalar, davalar ve yardım numaraları.",
+   "metin": "2016–2025 arasında en az 1.844 kadın eşi, eski eşi, sevgilisi ya da nişanlısı tarafından öldürüldü. Devlet il il sayı yayımlamıyor.",
+   "renk": {
+    "z": "#2d1b3d",
+    "y": "#f7f1fc",
+    "s": "#cdb9de",
+    "d": "#c9a2ff",
+    "dy": "#21102f"
+   },
+   "sinif": "kdn",
+   "gonderi": [
+    "Kadın cinayetleri",
+    "2016–2025, il il. Gerçek sayı daha yüksek."
+   ],
+   "x": "2016–2025 arasında en az 1.844 kadın eşi, eski eşi, sevgilisi ya da nişanlısı tarafından öldürüldü. Devlet il il sayı yayımlamıyor. Yardım için: 112 ve 183.",
+   "kaynakSatiri": "Kaynak: Dogan 2026 (Laws), Koytak 2026 (Zenodo), CC BY 4.0",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye’de kadın cinayetleri haritası: il il",
+   "seo_aciklama": "2016–2025 arasında en az 1.844 kadın eşi, eski eşi, sevgilisi ya da nişanlısı tarafından öldürüldü. İl il sayılar, yardım hatları.",
+   "cevap": "2016–2025 arasında en az 1.844 kadın eşi, eski eşi, sevgilisi ya da nişanlısı tarafından öldürüldü; en çok İstanbul (297), İzmir (127) ve Ankara’da (107). Akrabanın, tanıdığın ya da yabancının öldürdüğü kadınlar bu sayıda yok; gerçek sayı daha yüksek. Kaynak: Dogan 2026, Laws dergisi.",
+   "sorular": [
+    [
+     "2016–2025 arasında kaç kadın eşi ya da sevgilisi tarafından öldürüldü?",
+     "En az 1.844 kadın; eski eşler ve nişanlılar da bu sayının içinde. Gerçek sayı daha yüksek."
+    ],
+    [
+     "Şiddet gördüğümde nereyi aramalıyım?",
+     "Tehlike anında 112’yi, danışma ve yönlendirme için Alo 183’ü arayın. KADES uygulaması da kolluğa yardım çağrısı gönderir."
+    ]
+   ],
+   "veri_donemi": "2016–2025",
+   "veri_iso": "2016/2025",
+   "ilgi": [
+    "evlilik",
+    "kayip",
+    "cezaevi"
+   ]
+  },
+  "eserler": {
+   "ad": "Götürülen eserler",
+   "baslik": "Götürülen eserler",
+   "kisa": "Eserler",
+   "aciklama": "Bu topraklardan dünyanın müzelerine giden 199 eser: nereden, ne zaman, nasıl götürüldü, hangileri geri geldi?",
+   "metin": "Zeus Sunağı Berlin’de, Halikarnas Mozolesi’nin heykelleri Londra’da. 199 eserin yolu, 50’si geri geldi.",
+   "renk": {
+    "z": "#d99a3d",
+    "y": "#2b1b06",
+    "s": "#5a3a0c",
+    "d": "#2b1b06",
+    "dy": "#ffe9c2"
+   },
+   "sinif": "esr",
+   "gonderi": [
+    "Buradan nereye gitti?",
+    "199 eser: nereden, ne zaman götürüldü, şimdi hangi müzede?"
+   ],
+   "x": "Zeus Sunağı Berlin’de, Knidos Aslanı Londra’da, San Marco’nun tunç atları Venedik’te. 199 eserin yolunu haritaya koyduk: nereden gitti, nasıl gitti, geri geldi mi? 50 tanesi döndü.",
+   "kaynakSatiri": "Kaynak: müzelerin koleksiyon kayıtları, Kültür ve Turizm Bakanlığı",
+   "gorselJS": "document.querySelector('#kip [data-v=muze]').click()",
+   "seo_baslik": "Türkiye’den götürülen tarihî eserler, müze müze",
+   "seo_aciklama": "Hangi eser nereden, ne zaman gitti, şimdi hangi müzede, geri geldi mi? Louvre, British Museum, Pergamon: 199 eserin kaydı.",
+   "cevap": "Bu haritada Türkiye topraklarından götürülen 199 eser kayıtlı; 50’si geri geldi. Haritadaki kayıtlarda en çok eser Paris’teki Louvre Müzesi’nde (42), sonra Londra’daki British Museum’da (19) ve Berlin’deki Pergamon Müzesi’nin Ön Asya bölümünde (15). Müzelerin elinde bundan çok daha fazla eser var.",
+   "sorular": [
+    [
+     "Türkiye’den götürülen eserlerin kaçı geri geldi?",
+     "Haritada kayıtlı 199 eserden 50’si geri geldi."
+    ],
+    [
+     "Priamos’un Hazinesi nerede?",
+     "Çanakkale’den 1873’te götürüldü, bugün Moskova’daki Puşkin Müzesi’nde ve geri isteniyor."
+    ]
+   ],
+   "ilgi": [
+    "kazi",
+    "ibadet",
+    "kurek"
+   ]
+  },
+  "turku": {
+   "ad": "Türküler",
+   "baslik": "Türküler",
+   "kisa": "Türküler",
+   "aciklama": "Hangi ilde kaç türkü derlendi? Hikâyesi bilinen 99 ezgi: Türkçe, Kürtçe, Ermenice, Zazaca, Arapça, Rumca, Lazca.",
+   "metin": "Derleyiciler 1937–1955 arasında Konya’dan 307 kayıtla döndü, Adıyaman’dan hiç. Hikâyesi bilinen 99 ezgi, dokuz dilden, haritada.",
+   "renk": {
+    "z": "#5f7316",
+    "y": "#fffbe6",
+    "s": "#e2e6b8",
+    "d": "#ffe27a",
+    "dy": "#2a330a"
+   },
+   "sinif": "trk",
+   "gonderi": [
+    "Bu türkü nereden?",
+    "Hikâyesi bilinen 99 ezgi: ağıtlar, aşklar, gurbet, eşkıya türküleri."
+   ],
+   "x": "Ankara Devlet Konservatuvarı 1937–1955’te illeri dolaştı, 6.203 kayıt fişe geçti: Konya’dan 307, Adıyaman’dan hiç. Orada türkü söylenmediğinden değil, derleyiciler her yere eşit gitmedi. Hikâyesi bilinen 99 ezgi dokuz dilden, haritada.",
+   "kaynakSatiri": "Kaynak: Kaya 2014 (İTÜ), Güven 2005 (Atatürk Üniversitesi), akademik yayınlar",
+   "gorselJS": "",
+   "seo_baslik": "Türkü haritası: hangi türkü hangi yöreye ait?",
+   "seo_aciklama": "İl il türküler: 6.203 derleme kaydı (1937–1955) ve hikâyesi bilinen 99 ezgi; hangi türkü nereli, kim derledi?",
+   "cevap": "Ankara Devlet Konservatuvarı’nın 1937–1955 derleme gezilerinden 6.203 kayıt haritada. En çok kayıt Konya (307), Çorum (238) ve Ankara’da (199). Az kayıt, o ilde az türkü söylendiği anlamına gelmez.",
+   "sorular": [
+    [
+     "En çok türkü hangi ilden derlendi?",
+     "Bu kayıtlarda Konya’dan: 307 kayıt. Az kayıt, o ilde az türkü söylendiği anlamına gelmez."
+    ],
+    [
+     "Acem Kızı türküsü nereli?",
+     "Haritada Kırşehir’de gösteriliyor."
+    ]
+   ],
+   "veri_donemi": "1937–1955 derlemeleri",
+   "veri_iso": "1937/1955",
+   "ilgi": [
+    "efsane",
+    "film",
+    "ana-dil"
+   ]
+  },
+  "bebek": {
+   "ad": "Bebek adları",
+   "baslik": "Bebek adları",
+   "kisa": "Bebek adları",
+   "aciklama": "81 ilde en çok konan kız ve erkek bebek adları, 2018’den 2025’e. Bir ada basın, hangi ilde kaçıncı olduğunu görün.",
+   "metin": "Zeynep 2018’de 68 ilde birinciydi, 2025’te 5 ilde. Şimdi Alya ile Gökçe önde. İlinizde en çok hangi ad konuyor?",
+   "renk": {
+    "z": "#bfe9ff",
+    "y": "#06302e",
+    "s": "#3d6664",
+    "d": "#e0357a",
+    "dy": "#ffffff"
+   },
+   "sinif": "beb",
+   "gonderi": [
+    "Bebek adları",
+    "İlinizde en çok hangi ad konuyor? 2025’te 32 ilde Alya, 31 ilde Alparslan birinci."
+   ],
+   "x": "2025’te en çok konan kız adı Alya, erkek adı Alparslan. Alya 32, Gökçe 31 ilde birinci. Zeynep 2018’de 68 ilde birinciydi, şimdi 5 ilde. Erkeklerde Alparslan 31, Göktuğ 28 ilde önde. İlinizde hangi ad birinci?",
+   "kaynakSatiri": "Kaynak: TÜİK, 2018–2025",
+   "gorselJS": "",
+   "seo_baslik": "En çok konan bebek adları 2025: il il Türkiye",
+   "seo_aciklama": "2025’te en çok konan kız adı Alya: 8.739 bebek, 32 ilde birinci. 2018’den 2025’e il il kız ve erkek bebek adları, TÜİK verisi.",
+   "cevap": "2025’te Türkiye’de en çok konan kız bebek adı Alya oldu: 8.739 bebek, 32 ilde birinci. Onu Defne (7.716), Gökçe (7.582) ve Zeynep (6.228) izliyor. Kaynak: TÜİK.",
+   "sorular": [
+    [
+     "2025’te en çok konan kız adı hangisi?",
+     "Alya. 8.739 bebeğe verildi ve 32 ilde birinci oldu."
+    ],
+    [
+     "2025’te en çok konan erkek adı hangisi?",
+     "Alparslan birinci, Göktuğ ikinci. Alparslan 31 ilde, Göktuğ 28 ilde ilk sırada."
+    ]
+   ],
+   "veri_donemi": "2018–2025",
+   "veri_iso": "2018/2025",
+   "ilgi": [
+    "yas",
+    "nufus",
+    "ana-dil",
+    "evlilik"
+   ]
+  },
+  "doktor": {
+   "ad": "Kaç kişiye bir doktor?",
+   "baslik": "Kaç kişiye bir doktor?",
+   "kisa": "Doktor",
+   "aciklama": "81 ilde bir doktora, hemşireye, diş hekimine kaç kişi düşüyor? Hastane ve yoğun bakım yatakları, 2007’den 2024’e yıl yıl.",
+   "metin": "Ankara’da bir doktora 219 kişi düşüyor, Şırnak’ta 833. İlinize basın, 2007’den bugüne nasıl değiştiğini görün.",
+   "renk": {
+    "z": "#f2fbfd",
+    "y": "#0b3440",
+    "s": "#3f626c",
+    "d": "#e5383b",
+    "dy": "#ffffff"
+   },
+   "sinif": "dok",
+   "gonderi": [
+    "Kaç kişiye bir doktor?",
+    "Ankara’da 219, Şırnak’ta 833. 81 ilin doktor, hemşire ve yatak haritası."
+   ],
+   "x": "Bir doktora Ankara’da 219, Edirne’de 285, İzmir’de 286 kişi düşüyor. Ağrı’da 821, Şırnak’ta 833. 2007’de Türkiye ortalaması 651 kişiydi, 2024’te 387. İlinizde durum ne? Haritada bakın.",
+   "kaynakSatiri": "Kaynak: TÜİK, Sağlık Bakanlığı, 2024",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye’de doktor başına düşen kişi: il il",
+   "seo_aciklama": "2024’te bir doktora 387 kişi: Ankara’da 219, Şırnak’ta 833. Hemşire, diş hekimi ve yatak verileri, 2007–2024.",
+   "cevap": "2024’te Türkiye’de bir doktora 387 kişi düşüyordu; Ankara’da 219, Şırnak’ta 833. Doktor sayısı 2007’de 108.402’den 2025’te 232.315’e çıktı. Kaynak: TÜİK ve Sağlık Bakanlığı.",
+   "sorular": [
+    [
+     "Doktor başına en çok kişi hangi ilde?",
+     "Şırnak’ta: 2024’te bir doktora 833 kişi."
+    ],
+    [
+     "Türkiye’de kaç doktor var?",
+     "2025’te 232.315. 2007’de 108.402 doktor vardı."
+    ]
+   ],
+   "veri_donemi": "2007–2025; il sayıları 2024",
+   "veri_iso": "2007/2025",
+   "ilgi": [
+    "ilce",
+    "yas",
+    "nufus"
+   ]
+  },
+  "evlilik": {
+   "ad": "Çocuk yaşta evlilik",
+   "baslik": "Çocuk yaşta evlilik",
+   "kisa": "Çocuk evliliği",
+   "aciklama": "16 ve 17 yaşında resmî nikâhla evlendirilen çocuklar, 81 ilde 2002’den 2025’e. Çocuk yaşta doğum sayıları ve yasalar.",
+   "metin": "2002’den 2025’e 770.555 kız çocuk 16 ya da 17 yaşında resmî nikâhla evlendirildi. Yalnız dinî nikâhla evlendirilenler bu sayıda yok.",
+   "renk": {
+    "z": "#4a1030",
+    "y": "#ffeef5",
+    "s": "#e6b9cb",
+    "d": "#ffb8d2",
+    "dy": "#4a1030"
+   },
+   "sinif": "evl",
+   "gonderi": [
+    "Çocuk yaşta evlilik",
+    "2025’te 8.068 kız çocuk resmî nikâhla evlendirildi. Gerçek sayı daha yüksek."
+   ],
+   "x": "2025’te 8.068 kız, 574 erkek çocuk 16 ya da 17 yaşında resmî nikâhla evlendirildi. 16 yaşından küçükler ve yalnız dinî nikâhla evlendirilenler bu sayıda yok. İl il, 2002’den bugüne. Destek için: Alo 183.",
+   "kaynakSatiri": "Kaynak: TÜİK, 2002–2025",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye’de çocuk yaşta evlilik haritası: il il",
+   "seo_aciklama": "2025’te 16–17 yaşında 8.068 kız resmî nikâhla evlendirildi. En yüksek pay Kilis’te. TÜİK, 2002–2025.",
+   "cevap": "2025’te 8.068 kız çocuk 16 ya da 17 yaşında resmî nikâhla evlendirildi. Evlenmeler içindeki payı en yüksek iller Kilis (%6,2), Muş (%5,3) ve Gaziantep (%5,2). Dinî nikâhlar bu sayıda yok. Kaynak: TÜİK.",
+   "sorular": [
+    [
+     "Çocuk yaşta evlilik en çok hangi ilde?",
+     "2025’te evlenmeler içindeki payı en yüksek il Kilis: %6,2. Yalnız resmî nikâhlar sayılıyor."
+    ],
+    [
+     "2002’den beri kaç kız çocuk evlendirildi?",
+     "2002’den 2025’e 770.555 kız çocuk 16 ya da 17 yaşında resmî nikâhla evlendirildi."
+    ]
+   ],
+   "veri_donemi": "2002–2025",
+   "veri_iso": "2002/2025",
+   "ilgi": [
+    "kadin",
+    "bebek",
+    "yas"
+   ]
+  },
+  "grev": {
+   "ad": "Grevler ve direnişler",
+   "baslik": "Grevler ve direnişler",
+   "kisa": "Grevler",
+   "aciklama": "1862’den 2026’ya Türkiye’de 370 grev, direniş ve işyeri işgali: nerede, ne zaman, kaç işçi, hangi istem, nasıl bitti. Ertelenen grevler de var.",
+   "metin": "1862’den bugüne 370 grev, direniş ve işyeri işgali: işçiler nerede iş bıraktı, ne istedi, ne oldu?",
+   "renk": {
+    "z": "#d81f26",
+    "y": "#ffffff",
+    "s": "#ffd9d6",
+    "d": "#ffffff",
+    "dy": "#8f0d12"
+   },
+   "sinif": "grv",
+   "gonderi": [
+    "Nerede grev yapıldı?",
+    "1862’den 2026’ya 370 grev, direniş ve işyeri işgali tek haritada."
+   ],
+   "x": "1995’te 199.867 işçi greve çıktı. 2021’de bu sayı 519’du. 1862’den bugüne 370 grev, direniş ve işyeri işgali, yeri ve yılıyla haritada. Hükümetin ertelediği grevler de ayrı işaretli.",
+   "kaynakSatiri": "Kaynak: ÇSGB, Çalışma ve Toplum dergisi, Emek Çalışmaları Topluluğu, bianet, BirGün",
+   "gorselJS": "NH.ozet()",
+   "seo_baslik": "Türkiye’de grevler haritası: 1862’den bugüne",
+   "seo_aciklama": "370 grev, direniş ve işyeri işgali: nerede, ne zaman, kaç işçi, ne istendi, nasıl bitti?",
+   "cevap": "Haritada 1862’den 2026’ya 370 grev, direniş ve işgal var. En kalabalık eylemlerden 15–16 Haziran 1970’te İstanbul’da 70.000 işçi yer aldı. Bakanlık kayıtlarında en çok grev 1990’da (458), en çok grevci 1995’te (199.867).",
+   "sorular": [
+    [
+     "Türkiye’de en çok grev hangi yıl yapıldı?",
+     "1990’da. Bakanlık kayıtlarında o yıl 458 yasal grev var."
+    ],
+    [
+     "15–16 Haziran 1970’e kaç işçi katıldı?",
+     "Haritadaki kayda göre 122 fabrikadan 70.000 işçi."
+    ]
+   ],
+   "veri_donemi": "1862–2026",
+   "veri_iso": "1862/2026",
+   "ilgi": [
+    "isci",
+    "emek",
+    "sanayi",
+    "kayyum"
+   ]
+  },
+  "hayvan": {
+   "ad": "Kaybolan hayvanlar",
+   "baslik": "Kaybolan hayvanlar",
+   "kisa": "Hayvanlar",
+   "aciklama": "Kaplan, aslan, kunduz ne zaman yok oldu? 75 hayvanın eski ve bugünkü yerleri, il il, yıl yıl, kaynaklarıyla.",
+   "metin": "Kaplan, aslan, kunduz, kelaynak. Hangi hayvan nerede yaşardı, en son nerede görüldü?",
+   "renk": {
+    "z": "#7a5a34",
+    "y": "#fff7e8",
+    "s": "#ecd9b4",
+    "d": "#ffcf6b",
+    "dy": "#3a2710"
+   },
+   "sinif": "hyv",
+   "gonderi": [
+    "Anadolu’da aslan vardı",
+    "Son kaplan Uludere’de 1970’te. Hangi hayvan nerede, ne zaman kayboldu?"
+   ],
+   "x": "Birecik’te 1870 dolayında bir aslan vuruldu. Uludere’de 1970’te bir kaplan. Ceyhan’da kunduz son kez 1973’te görüldü. Kaybolan ve tutunmaya çalışan 75 hayvanın haritasını yaptık.",
+   "kaynakSatiri": "Kaynak: Kumerloeve 1975, GBIF, IUCN, Doğa Koruma ve Milli Parklar açıklamaları",
+   "gorselJS": "document.querySelector('#tur').value='toy';document.querySelector('#tur').dispatchEvent(new Event('change'))",
+   "seo_baslik": "Türkiye’de nesli tükenen hayvanlar haritası",
+   "seo_aciklama": "Anadolu parsı, Hazar kaplanı, Asya aslanı: 75 hayvanın eski ve bugünkü yerleri. 16’sı Türkiye’de artık yok.",
+   "cevap": "Haritadaki 75 hayvanın 16’sı artık Türkiye’de yok. Hazar kaplanının son kesin kanıtı 1970, kunduzun kaydı 1973 tarihli; Asya aslanı 1870 dolaylarında kayboldu. Her hayvanın kaynağı sayfada yazılı.",
+   "sorular": [
+    [
+     "Türkiye’de kaplan var mıydı?",
+     "Evet, Hazar kaplanı yaşıyordu. Son kesin kanıt 1970 tarihli."
+    ],
+    [
+     "Anadolu’da aslan ne zaman yok oldu?",
+     "Haritadaki kayda göre 1870 dolaylarında."
+    ]
+   ],
+   "ilgi": [
+    "kus",
+    "cicek",
+    "leylek"
+   ]
+  },
+  "ibadet": {
+   "ad": "Kiliseler, manastırlar, sinagoglar",
+   "baslik": "Kiliseler, manastırlar, sinagoglar",
+   "kisa": "Kiliseler",
+   "aciklama": "Türkiye'deki 2.000 kilise, manastır, şapel ve sinagog: hangisi ibadete açık, hangisi cami ya da müze oldu, hangisi yıkıldı?",
+   "metin": "2.000 kilise, manastır ve sinagog tek haritada. Kayseri’de aranan 387 Ermeni ve Rum yapısının 206’sından iz kalmamış.",
+   "renk": {
+    "z": "#1f3b6f",
+    "y": "#f4f0e4",
+    "s": "#bcc8de",
+    "d": "#f2c14e",
+    "dy": "#142a52"
+   },
+   "sinif": "ibd",
+   "gonderi": [
+    "Kiliseden geriye ne kaldı?",
+    "2.000 kilise, manastır ve sinagog: açık olanlar, cami olanlar, yıkılanlar"
+   ],
+   "x": "Kayseri’de eski kaynaklarda geçen 387 Ermeni ve Rum yapısı arandı, 206’sından iz bulunamadı. Türkiye’deki 2.000 kilise, manastır ve sinagogun bugün ne hâlde olduğunu haritada görebilirsiniz.",
+   "kaynakSatiri": "Kaynak: Vikiveri, OpenStreetMap, Vikipedi, Hrant Dink Vakfı",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye’deki kilise, manastır ve sinagog haritası",
+   "seo_aciklama": "2.000 kilise, manastır, şapel ve sinagog: hangisi açık, hangisi cami ya da müze oldu, hangisi yıkıldı?",
+   "cevap": "Haritada Türkiye’deki 2.000 kilise, manastır, şapel ve sinagog var: 185’i ibadete açık, 86’sı cami, 173’ü yıkılmış görünüyor. En çok kayıt İstanbul’da (309). Liste Vikiveri (24 Aralık 2026) ve OpenStreetMap kayıtlarına dayanıyor ve tam değil.",
+   "sorular": [
+    [
+     "Türkiye’de kaç kilise ve sinagog ibadete açık?",
+     "Haritadaki 2.000 yapıdan 185’i ibadete açık görünüyor. Liste tam olmadığı için bu, ülkedeki kesin sayı değildir."
+    ],
+    [
+     "En çok kilise ve sinagog kaydı hangi ilde?",
+     "İstanbul’da: 309 yapı."
+    ]
+   ],
+   "veri_donemi": "Vikiveri kaydı 24 Aralık 2026",
+   "ilgi": [
+    "giden",
+    "kazi",
+    "eserler",
+    "eski-adi"
+   ]
+  },
+  "ilce": {
+   "ad": "Zengin ilçe, yoksul ilçe",
+   "baslik": "Zengin ilçe, yoksul ilçe",
+   "kisa": "İlçeler",
+   "aciklama": "973 ilçenin gelişmişlik sırası. İlçenizi arayın; ilinizin en üst ve en alt ilçesini, illerin yıl yıl gelirini görün.",
+   "metin": "Ankara’da Çankaya 973 ilçe içinde 2., Bala 725. sırada. İlçenizi arayın, aynı ildeki farkı görün.",
+   "renk": {
+    "z": "#efe6cf",
+    "y": "#2a2109",
+    "s": "#6a5a30",
+    "d": "#8a6a12",
+    "dy": "#ffffff"
+   },
+   "sinif": "ilc",
+   "gonderi": [
+    "Zengin ilçe, yoksul ilçe",
+    "973 ilçenin gelişmişlik sırası. En üstte Şişli, en altta Harran."
+   ],
+   "x": "Aynı ilde iki dünya: Ankara’da Çankaya, 973 ilçe içinde 2. sırada, Bala 725. sırada. Erzurum’da Yakutiye 62., Tekman 969. En üstte Şişli, en altta Harran. İlçenizin sırası kaç?",
+   "kaynakSatiri": "Kaynak: Sanayi ve Teknoloji Bakanlığı, SEGE 2022",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye ilçe gelişmişlik sıralaması haritası",
+   "seo_aciklama": "En gelişmiş ilçe Şişli, en az gelişmiş Harran. 973 ilçenin SEGE 2022 sırası; ilçenizi arayın.",
+   "cevap": "Sanayi ve Teknoloji Bakanlığı’nın 2022 araştırmasında (SEGE) 973 ilçenin en gelişmişi Şişli, sonra Çankaya ve Beşiktaş; son sırada Harran var. En alt kademedeki 121 ilçe 36 ile dağılıyor.",
+   "sorular": [
+    [
+     "Türkiye’nin en gelişmiş ilçesi hangisi?",
+     "2022 sıralamasında İstanbul’un Şişli ilçesi."
+    ],
+    [
+     "En az gelişmiş ilçe hangisi?",
+     "2022 sıralamasında 973. sıradaki Harran, Şanlıurfa."
+    ]
+   ],
+   "veri_donemi": "2022",
+   "veri_iso": "2022",
+   "ilgi": [
+    "doktor",
+    "kira",
+    "emek",
+    "nufus"
+   ]
+  },
+  "isinma": {
+   "ad": "Isınan şehirler",
+   "baslik": "Isınan şehirler",
+   "kisa": "Isınma",
+   "aciklama": "81 ilin 1950’den 2025’e yıllık sıcaklığı, ısınma şeritleri, sıcak gün ve sıcak gece sayıları.",
+   "metin": "Türkiye son on yılda 1961–1990 ortalamasından 1,9 derece sıcaktı. En çok ısınan il Elazığ: 2,5 derece.",
+   "renk": {
+    "z": "#ffcfae",
+    "y": "#3b0d06",
+    "s": "#7b3f2e",
+    "d": "#c81e1e",
+    "dy": "#ffffff"
+   },
+   "sinif": "isi",
+   "gonderi": [
+    "Şehriniz kaç derece ısındı?",
+    "81 ilin 76 yılı renk renk: mavi yıllar soğuk, kırmızı yıllar sıcak."
+   ],
+   "x": "Türkiye son on yılda, 1961–1990 ortalamasından 1,9 derece daha sıcaktı. En çok ısınan il Elazığ: 2,5 derece.\n\n81 ilin 76 yılı renk renk haritada.",
+   "kaynakSatiri": "Kaynak: ERA5 (Copernicus/ECMWF, Dünya Bankası)",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye kaç derece ısındı? İl il sıcaklık haritası",
+   "seo_aciklama": "Türkiye son on yılda 1,9 derece daha sıcak. En çok ısınan il Elazığ. 81 ilin 1950–2025 sıcaklık şeritleri.",
+   "cevap": "Türkiye 2016–2025 döneminde 1961–1990 ortalamasından 1,9 derece daha sıcaktı. En çok ısınan iller Elazığ (2,5°), Bayburt (2,4°) ve Kilis (2,4°); en az İstanbul ve Yalova (1,3°). Kaynak: ERA5 (Copernicus, Dünya Bankası).",
+   "sorular": [
+    [
+     "Türkiye kaç derece ısındı?",
+     "2016–2025 ortalaması, 1961–1990 ortalamasından 1,9 derece yüksek."
+    ],
+    [
+     "En çok ısınan il hangisi?",
+     "Elazığ. Aynı karşılaştırmada 2,5 derece ısındı."
+    ]
+   ],
+   "veri_donemi": "1950–2025",
+   "veri_iso": "1950/2025",
+   "ilgi": [
+    "dogum",
+    "hava",
+    "yangin",
+    "goller"
+   ]
+  },
+  "kayip": {
+   "ad": "Kayıplar ve faili meçhuller",
+   "baslik": "Kayıplar ve faili meçhuller",
+   "kisa": "Kayıplar",
+   "aciklama": "1980’den bugüne zorla kaybetmeler ve faili meçhul siyasi cinayetler: il il sayılar, AİHM kararları, davalar, kazılar, hafıza yerleri.",
+   "metin": "Meclis raporu 1994’te 328 kişinin zorla kaybedildiğini yazıyor. Birleşmiş Milletler’in 2025 raporunda 87 kişinin akıbeti hâlâ açıklanmamış.",
+   "renk": {
+    "z": "#e9e4dc",
+    "y": "#1c1917",
+    "s": "#57504a",
+    "d": "#9b1c1c",
+    "dy": "#ffffff"
+   },
+   "sinif": "kyp",
+   "gonderi": [
+    "Kayıplar ve faili meçhuller",
+    "1980’den bugüne sayılar, mahkeme kararları, kazılar ve hafıza yerleri."
+   ],
+   "x": "Meclis’in 2013 raporuna göre yalnız 1994’te 328 kişi zorla kaybedildi. Birleşmiş Milletler’in 2025 raporunda 87 kişinin akıbeti hâlâ açıklanmamış görünüyor. Sayılar, mahkeme kararları ve hafıza yerleri tek haritada.",
+   "kaynakSatiri": "Kaynak: TİHV, TBMM raporları, AİHM kararları, BM",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye’de zorla kaybedilenler ve faili meçhuller",
+   "seo_aciklama": "1980’den bugüne gözaltında kayıplar ve faili meçhul cinayetler: il il sayılar, AİHM kararları, hafıza yerleri.",
+   "cevap": "Türkiye İnsan Hakları Vakfı’na (TİHV) göre 1980–2000 arasında 757 kişi gözaltında kaybedildi; en çok Diyarbakır (228), Mardin (108) ve Şırnak’ta (69). Kesin sayı bilinmiyor; kurumların tanımları ve sayıları farklı.",
+   "sorular": [
+    [
+     "Türkiye’de gözaltında kaç kişi kaybedildi?",
+     "TİHV 1980–2000 için 757 diyor. Hafıza Merkezi 1980 sonrası için 1.353 kişi sayıyor."
+    ],
+    [
+     "Gözaltında kayıplar en çok hangi ilde?",
+     "TİHV sayımına göre Diyarbakır’da: 228 kişi."
+    ]
+   ],
+   "veri_donemi": "1980–2025",
+   "ilgi": [
+    "kadin",
+    "cezaevi",
+    "koyler"
+   ]
+  },
+  "koyenstitu": {
+   "ad": "Köy Enstitüleri",
+   "baslik": "Köy Enstitüleri",
+   "kisa": "Köy Enstitüleri",
+   "aciklama": "21 köy enstitüsü nerede açıldı, hangi illerden öğrenci aldı, hangi yazarlar oradan çıktı, binaları bugün ne durumda?",
+   "metin": "1940’tan 1954’e 21 okuldan 17.341 öğretmen çıktı. Bir okula basın, hangi illerin köy çocuklarını aldığını görün.",
+   "renk": {
+    "z": "#f4efe2",
+    "y": "#1f3a24",
+    "s": "#52624f",
+    "d": "#c23c26",
+    "dy": "#ffffff"
+   },
+   "sinif": "kye",
+   "gonderi": [
+    "Köy Enstitüleri",
+    "21 okul, 17.341 öğretmen: hangi ilin çocuğu nerede okudu?"
+   ],
+   "x": "1937’de iki okulda 286 öğrenci vardı. Yedi yıl sonra 20 köy enstitüsünde 15.561 öğrenci okuyordu. 1954’te hepsi kapatıldı. Hangi ilin köy çocukları nereye gitti, okullar bugün ne durumda: hepsi haritada.",
+   "kaynakSatiri": "Kaynak: Planlama dergisi 2018, TDV İslâm Ansiklopedisi, üniversite tezleri",
+   "gorselJS": "NH.ozet()",
+   "seo_baslik": "Türkiye’de Köy Enstitüleri haritası: 21 okul neredeydi?",
+   "seo_aciklama": "21 köy enstitüsü hangi ilde açıldı, hangi illerden öğrenci aldı? 1940–1954, mezun yazarlar ve bugünkü durum.",
+   "cevap": "Türkiye’de 21 köy enstitüsü köy çocuklarından öğretmen yetiştirdi. Toplam 17.341 öğretmen mezun oldu: 1.398 kadın, 15.943 erkek. Enstitüler 1940’ta çıkan 3803 sayılı kanunla kuruldu.",
+   "sorular": [
+    [
+     "Kaç köy enstitüsü açıldı?",
+     "21 enstitü açıldı. Haritada her birinin yeri ve öğrenci aldığı iller var."
+    ],
+    [
+     "Köy Enstitülerinden kaç öğretmen yetişti?",
+     "17.341 öğretmen yetişti; 1.398’i kadın, 15.943’ü erkek."
+    ]
+   ],
+   "veri_donemi": "1936–1954",
+   "veri_iso": "1936/1954",
+   "ilgi": [
+    "kazi",
+    "grev",
+    "doktor"
+   ]
+  },
+  "nufus": {
+   "ad": "Yüz yılın nüfusu",
+   "baslik": "Yüz yılın nüfusu",
+   "kisa": "Nüfus",
+   "aciklama": "1927’den 2025’e il il nüfus haritası: hangi il büyüdü, hangisi boşaldı, her il en kalabalık yılını ne zaman yaşadı?",
+   "metin": "Tunceli’de 1975’te 164.591 kişi yaşıyordu, bugün 85.083. İliniz en kalabalık yılını ne zaman yaşadı?",
+   "renk": {
+    "z": "#d7f25a",
+    "y": "#1d2600",
+    "s": "#4c5a1c",
+    "d": "#1d2600",
+    "dy": "#ffffff"
+   },
+   "sinif": "nuf",
+   "gonderi": [
+    "Yüz yılın nüfusu",
+    "21 il en kalabalık yılını 2000’de ya da daha önce yaşadı. 1927’den bugüne il il."
+   ],
+   "x": "Türkiye’nin nüfusu 1927’de 13,6 milyondu, 2025’te 86,1 milyon. Ama 21 il en kalabalık yılını 2000’de ya da daha önce yaşadı. Tunceli 1975’te 164.591 kişiydi, şimdi 85.083. İliniz ne zaman en kalabalıktı?",
+   "kaynakSatiri": "Kaynak: TÜİK, 1927–2025",
+   "gorselJS": "NH.kipSec('zirve')",
+   "seo_baslik": "Türkiye il il nüfus haritası, 1927–2025",
+   "seo_aciklama": "Türkiye nüfusu 2025’te 86.092.168. Hangi il büyüdü, hangisi boşaldı? 81 ilin yüz yıllık TÜİK verisi.",
+   "cevap": "2025’te Türkiye’nin nüfusu 86.092.168; en kalabalık il 15,8 milyonla İstanbul, en az nüfuslu il 83 binle Bayburt. 2007–2025 arasında 12 ilin nüfusu azaldı. Kaynak: TÜİK.",
+   "sorular": [
+    [
+     "Türkiye’nin en az nüfuslu ili hangisi?",
+     "Bayburt: 2025’te yaklaşık 83 bin kişi."
+    ],
+    [
+     "2007’den beri en hızlı büyüyen il hangisi?",
+     "Yalova. Nüfusu 2007’den 2025’e %71 arttı."
+    ]
+   ],
+   "veri_donemi": "1927–2025",
+   "veri_iso": "1927/2025",
+   "ilgi": [
+    "yas",
+    "goc",
+    "koyler",
+    "kalabalik"
+   ]
+  },
+  "yas": {
+   "ad": "Kaç çocuk, kaç yaşlı?",
+   "baslik": "Kaç çocuk, kaç yaşlı?",
+   "kisa": "Çocuk ve yaşlı",
+   "aciklama": "81 ilde çocuk ve yaşlı payı, ortanca yaş, kadın başına çocuk, doğum ve ölüm. 1935’ten 2025’e yıl yıl harita.",
+   "metin": "Sinop’ta her 100 çocuğa 148 yaşlı düşüyor, Şanlıurfa’da 12. 2025’te 20 ilde yaşlılar çocuklardan çok.",
+   "renk": {
+    "z": "#ffb3c7",
+    "y": "#3b0a1f",
+    "s": "#7a3a55",
+    "d": "#3b0a1f",
+    "dy": "#ffffff"
+   },
+   "sinif": "yas",
+   "gonderi": [
+    "Kaç çocuk, kaç yaşlı?",
+    "Sinop’ta 100 çocuğa 148 yaşlı, Şanlıurfa’da 12. İl il, 1935’ten bugüne."
+   ],
+   "x": "Sinop’ta 100 çocuğa 148 yaşlı düşüyor, Şanlıurfa’da 12. 2015’te yaşlısı çocuğundan çok tek il Sinop’tu, 2025’te böyle 20 il var. 2025’te 19 ilde ölenlerin sayısı doğanları geçti. İlinizde durum ne?",
+   "kaynakSatiri": "Kaynak: TÜİK, 2025",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye yaşlı ve çocuk nüfus haritası: il il",
+   "seo_aciklama": "En yaşlı il Sinop, çocuk payı en yüksek iller Şırnak ve Şanlıurfa. Ortanca yaş, doğum ve ölüm, 1935–2025.",
+   "cevap": "2025’te Türkiye’de her 100 çocuğa 55 yaşlı düşüyor; 20 ilde yaşlılar çocuklardan çok. Oran Sinop’ta 148, Şırnak ve Şanlıurfa’da 12. Doğum sayısı 2014’teki 1.351.088’den 2025’te 895.374’e indi. Kaynak: TÜİK.",
+   "sorular": [
+    [
+     "Türkiye’nin en yaşlı ili hangisi?",
+     "Sinop. 2025’te her 100 çocuğa 148 yaşlı düşüyor."
+    ],
+    [
+     "Türkiye’de doğum sayısı ne kadar azaldı?",
+     "2014’te 1.351.088 bebek doğdu, 2025’te 895.374. Azalma %34."
+    ]
+   ],
+   "veri_donemi": "1935–2025",
+   "veri_iso": "1935/2025",
+   "ilgi": [
+    "nufus",
+    "bebek",
+    "doktor",
+    "evlilik"
+   ]
+  },
+  "kira": {
+   "ad": "Kira ve ev fiyatları",
+   "baslik": "Kira ve ev fiyatları",
+   "kisa": "Kira",
+   "aciklama": "100 metrekare ev kaç yıllık asgari ücret? İl il ev fiyatı, kira, kiracı oranı ve ev satışları, 2010’dan 2026’ya.",
+   "metin": "100 metrekare ev İstanbul’da 27, Ağrı’da 6,5 yıllık asgari ücret. İlinize basın, yıl yıl görün.",
+   "renk": {
+    "z": "#ffefb8",
+    "y": "#3a2300",
+    "s": "#75501c",
+    "d": "#b5400b",
+    "dy": "#ffffff"
+   },
+   "sinif": "kir",
+   "gonderi": [
+    "Ev kaç yıllık asgari ücret?",
+    "100 metrekare ev İstanbul’da 27, Muğla’da 25, Ağrı’da 6,5 yıllık asgari ücret."
+   ],
+   "x": "100 metrekare ev kaç yıllık asgari ücret? İstanbul’da 27, Muğla’da 25, Ankara’da 15, Van’da 11, Ağrı’da 6,5. Kira da ağır: İstanbul’da 100 metrekarenin kirası net asgari ücretin %169’u. Sizin ilinizde?",
+   "kaynakSatiri": "Kaynak: Merkez Bankası, TÜİK, Çalışma Bakanlığı, 2026",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye kira ve ev fiyatları haritası 2026",
+   "seo_aciklama": "100 m² ev Türkiye’de 16, İstanbul’da 27 yıllık asgari ücret ediyor. İl il kira, ev fiyatı ve satışlar, Merkez Bankası verisi.",
+   "cevap": "2026’nın temmuz–eylül döneminde 100 m² bir ev Türkiye genelinde 16 yıllık net asgari ücrete denk geliyordu (5,4 milyon lira; asgari ücret 28.076 lira). İstanbul’da 27, Muğla’da 25, Ağrı’da 6,5 yıl. Fiyatlar Merkez Bankası’nın konut verisinden.",
+   "sorular": [
+    [
+     "Asgari ücretle ev almak kaç yıl sürer?",
+     "Ücretin tamamı biriktirilse bile 100 m² ev için Türkiye genelinde 16 yıl."
+    ],
+    [
+     "Ücrete göre evin en ucuz olduğu il hangisi?",
+     "Ağrı: 100 m² ev 6,5 yıllık asgari ücret."
+    ]
+   ],
+   "veri_donemi": "2026, temmuz–eylül",
+   "veri_iso": "2026-07/2026-09",
+   "ilgi": [
+    "maas",
+    "apartman",
+    "ilce",
+    "emek"
+   ]
+  },
+  "santral": {
+   "ad": "Santraller",
+   "baslik": "Santraller",
+   "kisa": "Santraller",
+   "aciklama": "Kömür, gaz, su, rüzgâr, güneş: 3.556 santralin yeri, gücü, sahibi ve açılış yılı. Davalar, satışlar ve vazgeçilen projeler.",
+   "metin": "Elektriğimiz nereden geliyor? 3.556 santralin yeri, gücü, sahibi ve açılış yılı; davalar ve vazgeçilen projeler.",
+   "renk": {
+    "z": "#101820",
+    "y": "#f2f7fb",
+    "s": "#b3c3d0",
+    "d": "#ffe600",
+    "dy": "#101820"
+   },
+   "sinif": "snt",
+   "gonderi": [
+    "Elektrik nereden geliyor?",
+    "3.556 santral haritada: neyle çalışıyor, kimin, ne zaman açıldı?"
+   ],
+   "x": "Türkiye 2025’te 367 milyar kilovatsaat elektrik üretti. Üçte biri kömürden, %22’si doğal gazdan, %16’sı sudan, %12’si güneşten geldi. Haritada 3.556 santral ve vazgeçilen 195 proje var.",
+   "kaynakSatiri": "Kaynak: TEİAŞ, Enerji Bakanlığı, Global Energy Monitor, OpenStreetMap",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye enerji santralleri haritası: güç, sahip",
+   "seo_aciklama": "3.556 santral haritada: kömür, gaz, hidroelektrik, rüzgâr, güneş. Gücü, sahibi, açılış yılı ve davalar.",
+   "cevap": "Haritada toplam 114.293 MW gücünde 3.556 santral var; resmî kurulu güç Kasım 2026’da 129.168 MW’dı, fark çoğunlukla küçük güneş santralleri. En büyük paylar hidroelektrik (28.672 MW) ve doğal gazda (27.989 MW). Kaynaklar arasında Global Energy Monitor (Mart 2026) var.",
+   "sorular": [
+    [
+     "Türkiye’nin kurulu elektrik gücü ne kadar?",
+     "Kasım 2026 sonunda resmî toplam 129.168 MW."
+    ],
+    [
+     "Santral gücü en çok hangi ilde?",
+     "İzmir’de: haritadaki santrallerin toplamı 6.822 MW."
+    ]
+   ],
+   "veri_donemi": "Mart 2026 listesi; resmî güç Kasım 2026",
+   "ilgi": [
+    "maden",
+    "hava",
+    "sular",
+    "emek"
+   ]
+  },
+  "film": {
+   "ad": "Filmler nerede çekildi?",
+   "baslik": "Filmler nerede çekildi?",
+   "kisa": "Filmler",
+   "aciklama": "471 film ve dizinin Türkiye’de çekildiği yerler: köy köy, il il, yıl kaydırıcılı harita. Hikâyesi başka yerde geçenler ayrıca yazılı.",
+   "metin": "Vizontele Hakkâri’de geçer, Van’ın Gevaş ilçesinde çekildi. 471 filmin kamerası nereye kurulmuş, haritada bakın.",
+   "renk": {
+    "z": "#141414",
+    "y": "#f5f1ea",
+    "s": "#c4bdb1",
+    "d": "#ff3b30",
+    "dy": "#141414"
+   },
+   "sinif": "flm",
+   "gonderi": [
+    "Filmler nerede çekildi?",
+    "471 film ve dizi, 78 il: köyünüzde hangi film çekildi?"
+   ],
+   "x": "Tosun Paşa’daki Mısır çölü İstanbul’un Ağaçlı köyüydü. Nefes’teki sınır dağı Antalya’daki Tahtalı. Vizontele’nin Hakkâri’si Van’ın Gevaş ilçesi. 471 filmin ve dizinin çekildiği yerler tek haritada.",
+   "kaynakSatiri": "Kaynak: Vikipedi film maddeleri, Vikiveri, DergiPark, NTV, bianet, Beyazperde",
+   "gorselJS": "NH.ozet()",
+   "seo_baslik": "Filmler nerede çekildi? Türkiye çekim yerleri",
+   "seo_aciklama": "Yeşilçam’dan dizilere 471 film ve dizinin çekim yerleri, il il harita. En çok İstanbul, İzmir, Muğla.",
+   "cevap": "Haritada çekim yeri bir kaynakta yazan 471 film ve dizi var; 78 ile yayılıyorlar. En çok çekim İstanbul (191), İzmir (55), Muğla (29) ve Antalya’da (26). Kaynaklar arasında Vikipedi ve Vikiveri var.",
+   "sorular": [
+    [
+     "Tosun Paşa nerede çekildi?",
+     "Mısır diye gösterilen sahneler İstanbul’da, Eyüpsultan’ın Ağaçlı köyünde çekildi."
+    ],
+    [
+     "Vizontele nerede çekildi?",
+     "Van’ın Gevaş ilçesinde. Hikâye Hakkâri’de geçiyor."
+    ]
+   ],
+   "ilgi": [
+    "turku",
+    "efsane",
+    "istanbul"
+   ]
+  },
+  "kazi": {
+   "ad": "Kazılar ve ören yerleri",
+   "baslik": "Kazılar ve ören yerleri",
+   "kisa": "Kazılar",
+   "aciklama": "Türkiye'deki 1.291 antik kent, höyük ve kazı alanı: kim yaşamış, ne zaman kazılmış, hangisi gezilebiliyor?",
+   "metin": "1.291 antik kent, höyük ve kazı alanı tek haritada. 2024’te 173 Türk, 30 yabancı kazı yapıldı.",
+   "renk": {
+    "z": "#a04f28",
+    "y": "#fff6ec",
+    "s": "#ffe9d6",
+    "d": "#2b120a",
+    "dy": "#fff6ec"
+   },
+   "sinif": "kzi",
+   "gonderi": [
+    "Toprağın altında kim var?",
+    "1.291 antik kent, höyük ve kazı alanı: çağı ilerletin, kimin yaşadığını görün"
+   ],
+   "x": "Müze ve kurtarma kazıları dışında 2006’da 110 kazı vardı, 2024’te 203. Antik kentler, höyükler, kaleler: 1.291 yer tek haritada. Çağı MÖ 10.000’den 1500’e ilerletin, o yıl nerede kimin yaşadığını görün.",
+   "kaynakSatiri": "Kaynak: Kültür ve Turizm Bakanlığı, Vikiveri, Vikipedi, OpenStreetMap",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye antik kentler ve kazı yerleri haritası",
+   "seo_aciklama": "1.291 antik kent, höyük, kale ve kazı alanı: kim yaşamış, ne zaman kazılmış, hangisi gezilebilir?",
+   "cevap": "Haritada Türkiye’deki 1.291 antik kent, höyük, kale ve kazı alanı var. En çok yer Antalya (108), Muğla (107) ve İzmir’de (87). Kazı yılları Kültür ve Turizm Bakanlığı’nın 2006–2024 listelerine dayanıyor.",
+   "sorular": [
+    [
+     "En çok antik kent ve kazı yeri hangi ilde?",
+     "Haritadaki kayıtlarda Antalya (108), sonra Muğla (107) ve İzmir (87)."
+    ],
+    [
+     "Göbeklitepe ne kadar eski?",
+     "Haritadaki kayda göre en eski iz MÖ 9600 yılından."
+    ]
+   ],
+   "veri_donemi": "2006–2024 kazı listeleri",
+   "ilgi": [
+    "kurek",
+    "eserler",
+    "ibadet"
+   ]
+  },
+  "cicek": {
+   "ad": "Yalnız burada yetişen çiçekler",
+   "baslik": "Yalnız burada yetişen çiçekler",
+   "kisa": "Çiçekler",
+   "aciklama": "Dünyada başka yerde yetişmeyen 991 bitki: hangi ilde, hangi ayda kaydedilmiş? Ayı seçin, haritada görün.",
+   "metin": "Dünyada başka yerde yetişmeyen 991 bitki. Hangi ilde, hangi ayda kaydedilmiş?",
+   "renk": {
+    "z": "#c9a7f5",
+    "y": "#24093f",
+    "s": "#24093f",
+    "d": "#24093f",
+    "dy": "#ffffff"
+   },
+   "sinif": "cck",
+   "gonderi": [
+    "Başka yerde yetişmiyorlar",
+    "991 bitki yalnız Türkiye’de yetişiyor. Hangi ilde, hangi ayda kaydedilmiş?"
+   ],
+   "x": "Dünyada yalnız Türkiye’de yetişen 3.515 bitki türü var. 991 tanesini haritaya koyduk: hangi ilde, hangi ayda kaydedilmişler? Yerleri bilerek yaklaşık yazdık; sökülüp satılmasınlar.",
+   "kaynakSatiri": "Kaynak: GBIF, Kew WCVP, Şenkul ve Kaya 2017",
+   "gorselJS": "const r=document.querySelector('#z input');r.value=6;r.dispatchEvent(new Event('input'))",
+   "seo_baslik": "Türkiye’nin endemik bitkileri haritası",
+   "seo_aciklama": "Yalnız Türkiye’de yetişen 991 bitki: hangi ilde, hangi ayda kaydedilmiş? Ayı seçip haritada görün.",
+   "cevap": "Kew’in Haziran 2026 listesine göre yalnız Türkiye’de yetişen 3.515 bitki türü var; bu haritada 991’i yer alıyor. En çok bitki haziran ayında kaydedilmiş: 693 tür. Söküp satılmasınlar diye yerler bilerek yaklaşık yazıldı.",
+   "sorular": [
+    [
+     "Türkiye’de kaç endemik bitki var?",
+     "Kew’in Haziran 2026 listesinde yalnız Türkiye’de yetişen 3.515 tür var. Haritada bunların 991’i gösteriliyor."
+    ],
+    [
+     "Endemik bitkiler en çok hangi ayda görülmüş?",
+     "Haziranda: 693 tür. Temmuzda 689 tür kaydedilmiş."
+    ]
+   ],
+   "veri_donemi": "Kew listesi Haziran 2026",
+   "ilgi": [
+    "hayvan",
+    "kus",
+    "yesil"
+   ]
+  },
+  "fabrika": {
+   "ad": "Satılan fabrikalar",
+   "baslik": "Satılan fabrikalar",
+   "kisa": "Satılan fabrikalar",
+   "aciklama": "Sümerbank, SEKA, TEKEL, şeker fabrikaları, limanlar: satılan ya da kapatılan 495 kamu tesisi. Kim aldı, kaça, bugün yerinde ne var?",
+   "metin": "495 fabrika, maden, liman ve santral. Hepsi kamunundu. Yılı ilerletin, hangisi ne zaman satıldı, hangisi kapandı görün.",
+   "renk": {
+    "z": "#4c5a63",
+    "y": "#ffffff",
+    "s": "#d5dde1",
+    "d": "#ffb000",
+    "dy": "#1d262c"
+   },
+   "sinif": "fab",
+   "gonderi": [
+    "Satılan fabrikalar",
+    "495 kamu tesisi: kim aldı, kaça, bugün yerinde ne var?"
+   ],
+   "x": "Sümerbank, SEKA, TEKEL, şeker fabrikaları, limanlar. Kamunun sattığı ya da kapattığı 495 tesisi haritaya koyduk: kim aldı, kaça, bugün yerinde ne var? Kaydırıcıyı 1925'ten bugüne çekin.",
+   "kaynakSatiri": "Kaynak: Özelleştirme İdaresi Başkanlığı, TMMOB",
+   "gorselJS": "const i=document.querySelector('#z input');i.value=1997;i.dispatchEvent(new Event('input',{bubbles:true}))",
+   "seo_baslik": "Türkiye’de özelleştirilen fabrikalar haritası",
+   "seo_aciklama": "Sümerbank, SEKA, TEKEL, şeker fabrikaları: satılan ya da kapatılan 495 kamu tesisi. Kim aldı, kaça, şimdi ne var?",
+   "cevap": "Haritada kamuya ait olup satılan, devredilen ya da kapatılan 495 tesis var: 253 satış, 131 işletme devri, 99 kapatma, 12 başka kuruma geçiş. 1986–2025 satışlarının toplamı 73,5 milyar dolar. Kaynak: Özelleştirme İdaresi Başkanlığı.",
+   "sorular": [
+    [
+     "Haritada kaç kamu tesisi satıldı ya da kapatıldı?",
+     "495 tesisin 253’ü satıldı, 131’inin işletme hakkı devredildi, 99’u kapatıldı, 12’si başka bir kuruma geçti."
+    ],
+    [
+     "Özelleştirmelerin toplamı kaç dolar?",
+     "1986’dan 2025 sonuna kadar 73,5 milyar dolar. En yüksek yıl 2013’tü."
+    ]
+   ],
+   "veri_donemi": "1986–2025",
+   "veri_iso": "1986/2025",
+   "ilgi": [
+    "sanayi",
+    "emek",
+    "grev",
+    "maden"
+   ]
+  },
+  "kus": {
+   "ad": "Kuşların göç yolu",
+   "baslik": "Kuşların göç yolu",
+   "kisa": "Kuşlar",
+   "aciklama": "Leylekler nereden geçer, turnalar ne zaman gelir? 68 göçmen kuş, 145 kuş alanı, ay ay, kaynaklarıyla.",
+   "metin": "Leylekler nereden geçer, turnalar ne zaman gelir? 68 göçmen kuş, ay ay haritada.",
+   "renk": {
+    "z": "#9fd8ff",
+    "y": "#06283d",
+    "s": "#06283d",
+    "d": "#06283d",
+    "dy": "#ffffff"
+   },
+   "sinif": "kus",
+   "gonderi": [
+    "Leylekler nereden geçiyor?",
+    "Boğaz’dan bir sonbaharda 338.353 leylek geçti. Bir kuş seçin, yolunu görün."
+   ],
+   "x": "1972 sonbaharında İstanbul Boğazı’ndan 338.353 leylek geçti. Hangi kuş nereden, hangi ay geçiyor? 68 göçmen kuşu, 145 kuş alanını ve vericili leyleklerin gerçek yollarını haritaya koyduk.",
+   "kaynakSatiri": "Kaynak: Doğa Derneği, Sandgrouse, GBIF, Movebank",
+   "gorselJS": "const r=document.querySelector('#tur');r.value='leylek';r.dispatchEvent(new Event('change'))",
+   "seo_baslik": "Türkiye kuş göç yolları haritası",
+   "seo_aciklama": "Leylek, turna, yırtıcılar nereden, ne zaman geçer? 68 göçmen kuş, 145 kuş alanı, ay ay.",
+   "cevap": "Haritada 68 göçmen kuşun ay ay takvimi, göç yolları ve 145 kuş alanı var. Eylülde kuşlar İstanbul ve Çanakkale boğazları, Belen ve Doğu Karadeniz üzerinden güneye iniyor. 1972 sonbaharında İstanbul Boğazı’nda 338.353 leylek sayıldı.",
+   "sorular": [
+    [
+     "Leylekler Türkiye’den hangi yoldan geçer?",
+     "Başlıca geçitlerden biri İstanbul Boğazı. Burada güneye göç ağustos–ekim, kuzeye göç mart–mayıs aylarında."
+    ],
+    [
+     "Haritada kaç kuş alanı var?",
+     "145 kuş alanı var; her birinde hangi ay hangi kuşların görüldüğü yazıyor."
+    ]
+   ],
+   "ilgi": [
+    "leylek",
+    "hayvan",
+    "goller"
+   ]
+  },
+  "mevsimlik": {
+   "ad": "Mevsimlik işçilerin yolu",
+   "baslik": "Mevsimlik işçilerin yolu",
+   "kisa": "Mevsimlik işçiler",
+   "aciklama": "Mevsimlik tarım işçileri hangi ilden hangi ile, hangi ayda, hangi ürüne gidiyor? 479 yol, iş takvimi, günlük ücretler ve ölümler.",
+   "metin": "Pancar, soğan, kayısı, fındık, pamuk: tarla işçileri yıl boyunca il il dolaşıyor. Ayı ilerletin, oklar değişsin; bir ile basın, oradan nereye gidildiğini görün.",
+   "renk": {
+    "z": "#f6d7a7",
+    "y": "#3a2208",
+    "s": "#7a3b10",
+    "d": "#7a3b10",
+    "dy": "#ffffff"
+   },
+   "sinif": "mev",
+   "gonderi": [
+    "Tarla işçileri nereye gidiyor?",
+    "Ay ay, il il mevsimlik işçilerin yolu ve topladıkları ürünler."
+   ],
+   "x": "Mayısta pancar çapası, temmuzda kayısı, ağustosta fındık, ekimde pamuk. Mevsimlik tarım işçileri hangi ilden hangi ile gidiyor? 479 yol, ay ay haritada. Yanında günlük ücretler ve tarlada ölenlerin sayısı var.",
+   "kaynakSatiri": "Kaynak: Kalkınma Atölyesi, TBMM tutanakları, Hayata Destek, TÜİK",
+   "gorselJS": "const i=document.querySelector('#z input');i.value=8;i.dispatchEvent(new Event('input',{bubbles:true}))",
+   "seo_baslik": "Türkiye mevsimlik tarım işçileri haritası: yol, ücret",
+   "seo_aciklama": "Mevsimlik işçiler hangi ilden hangi ile, hangi ayda, hangi ürüne gidiyor? 479 yol, iş takvimi, ücretler ve ölümler.",
+   "cevap": "Haritada mevsimlik tarım işçilerinin 479 göç yolu, işçi alan 47 ilin ay ay iş takvimi, günlük ücretler ve ölümler var. Yollar, Kalkınma Atölyesi’nin ağ haritasına ve 2014 tarihli bir soru önergesi yanıtına dayandığı için eskidir. 2025’te ortalama günlük ücret 1.299 liraydı.",
+   "sorular": [
+    [
+     "Mevsimlik işçiler kaç ile çalışmaya gidiyor?",
+     "Bu haritada işçi alan 47 il var."
+    ],
+    [
+     "Mevsimlik tarım işçisi günde kaç lira kazanıyor?",
+     "2025’te ortalama 1.299 lira. Erkekler 1.416, kadınlar 1.193 lira aldı."
+    ]
+   ],
+   "ilgi": [
+    "tarim",
+    "pazar",
+    "isci",
+    "goc"
+   ]
+  },
+  "efsane": {
+   "ad": "Efsaneler",
+   "baslik": "Efsaneler",
+   "kisa": "Efsaneler",
+   "aciklama": "Türkiye’nin 80 ilinden 323 efsane: taş olan gelinler, göller, ermişler, ejderhalar. Her biri yeri ve kaynağıyla haritada.",
+   "metin": "Kapısını yabancıya açmayan köyün göle dönmesi Sivas’ta, Sakarya’da, Düzce’de ayrı ayrı anlatılıyor. 323 efsane, anlatıldığı yerde.",
+   "renk": {
+    "z": "#0e4d3a",
+    "y": "#eafbf1",
+    "s": "#b4d9c6",
+    "d": "#ffd166",
+    "dy": "#1d2a10"
+   },
+   "sinif": "efs",
+   "gonderi": [
+    "Efsaneler",
+    "323 efsane, 80 il: köyünüzdeki kaya kimin hikâyesi?"
+   ],
+   "x": "Akdamar’da Tamara’nın feneri, Elazığ’da bir çıra, Kız Kulesi’nde Hero’nun ışığı. Üçünde de genç ışığa doğru yüzer, bir gece su onu alır. Aynı hikâyenin ayrı yerleri ve 323 efsane tek haritada.",
+   "kaynakSatiri": "Kaynak: THBMER derlemesi, DergiPark makaleleri, Mustafa Ceylan, Vikipedi",
+   "gorselJS": "NH.ac(NH.ID['akdamar-ve-tamara'],1)",
+   "seo_baslik": "Türkiye efsaneleri haritası: il il 323 efsane",
+   "seo_aciklama": "Taş olan gelinler, köy yutan göller, ermişler: 80 ilden 323 efsane, yeri ve kaynağıyla.",
+   "cevap": "Haritada 80 ilden 323 efsane var; her biri belli bir kayaya, göle, köprüye ya da türbeye bağlı. En yaygın konu taş kesilme (134), sonra aşk (73) ve su (71); bir efsane birden çok konuya girebilir. Bunlar halk anlatısıdır, tarih bilgisi değildir.",
+   "sorular": [
+    [
+     "Şahmeran efsanesi nerede anlatılıyor?",
+     "Haritada “Şahmeran ve Cemşab” Mersin’de gösteriliyor."
+    ],
+    [
+     "En çok hangi konuda efsane var?",
+     "Taş kesilme: haritada bu konuda 134 efsane var."
+    ]
+   ],
+   "ilgi": [
+    "turku",
+    "film",
+    "goller"
+   ]
+  },
+  "kalabalik": {
+   "ad": "Kalabalık haritası",
+   "baslik": "Kalabalık",
+   "kisa": "Kalabalık",
+   "aciklama": "Türkiye 8.457 kişi olsaydı kim nerede yaşardı? İlinizi seçin, hemşehrileriniz memleketine yürüsün.",
+   "metin": "Türkiye 8.457 kişi olsaydı 1.531’i İstanbul’da yaşardı. İlinizi seçin, hemşehrileriniz memleketine yürüsün.",
+   "renk": {
+    "z": "#f1e8d8",
+    "y": "#13212c",
+    "s": "#4d5862",
+    "d": "#c4231f",
+    "dy": "#ffffff"
+   },
+   "sinif": "kal",
+   "gonderi": [
+    "Türkiye 8.457 kişi olsaydı",
+    "1.531’i İstanbul’da yaşardı. Yalnız 212’si İstanbul nüfusuna kayıtlı."
+   ],
+   "x": "Türkiye 8.457 kişi olsaydı 1.531’i İstanbul’da yaşardı. Bunların yalnız 212’si İstanbul nüfusuna kayıtlı. İlinizi seçin, hemşehrileriniz memleketine yürüsün.",
+   "kaynakSatiri": "Kaynak: TÜİK, 2025",
+   "gorselJS": "",
+   "seo_baslik": "Türkiye 8.457 kişi olsaydı: memleket haritası",
+   "seo_aciklama": "Her insan 10.000 yurttaş: kim nerede yaşıyor, herkes memleketine dönseydi hangi il kalabalıklaşırdı?",
+   "cevap": "Türkiye 8.457 kişi olsaydı 1.531’i İstanbul’da, 595’i Ankara’da, 461’i İzmir’de yaşardı; burada her insan 10.000 yurttaşı temsil ediyor. 3.747 kişi memleketinin, yani kütüğünün bulunduğu ilin dışında yaşıyor. Kaynak: TÜİK, 2025.",
+   "sorular": [
+    [
+     "Herkes memleketine dönseydi en çok hangi il büyürdü?",
+     "Sivas. Bu temsilî kalabalıkta 60 kişiden 197 kişiye çıkardı."
+    ],
+    [
+     "Bu haritada memleket ne demek?",
+     "Nüfusa kayıtlı olunan il demek; doğum yeri farklı olabilir."
+    ]
+   ],
+   "veri_donemi": "2025",
+   "veri_iso": "2025",
+   "ilgi": [
+    "goc",
+    "nufus",
+    "yas",
+    "apartman"
+   ]
+  },
+  "kurek": {
+   "ad": "Küreği al: toprağın altındaki çağlar",
+   "baslik": "Küreği al",
+   "kisa": "Kazı yap",
+   "aciklama": "Türkiye’de bir yer seçin ve kazın. Derine indikçe Osmanlı, Bizans, Roma, Tunç Çağı ve Taş Çağı’ndan gerçek yerler çıkar.",
+   "metin": "Bir yere basın, küreği toprağa sürün. Roma katmanında 522 yer var; en dipte, Antalya’da, yaklaşık 150.000 yıl önceye inen Karain Mağarası.",
+   "renk": {
+    "z": "#c98f5a",
+    "y": "#2b1608",
+    "s": "#4a2a12",
+    "d": "#2b1608",
+    "dy": "#fff8ec"
+   },
+   "sinif": "krk",
+   "gonderi": [
+    "Küreği alın, zamanda inin",
+    "Osmanlı, Bizans, Roma, Tunç Çağı… Kazdıkça o çağdan gerçek yerler çıkıyor."
+   ],
+   "x": "Haritada bir yere basın, küreği toprağa sürün. Derine indikçe zaman geriye gidiyor. Antalya’da dibe kadar kazarsanız Karain Mağarası’na varıyorsunuz: yaklaşık 150.000 yıl önce.",
+   "kaynakSatiri": "Kaynak: Kültür ve Turizm Bakanlığı, Vikipedi, Vikiveri",
+   "gorselJS": "document.head.insertAdjacentHTML('beforeend','<style>#kesit{display:none!important}</style>');HARITA.yerSec('karain-magarasi',{an:true,dip:true})",
+   "seo_baslik": "Anadolu’nun altında ne var? Kazı oyunu",
+   "seo_aciklama": "Haritada bir yer seçip kazın: Osmanlı, Bizans, Roma ve Taş Çağı’ndan gerçek yerleri katman katman görün.",
+   "cevap": "Bu sayfa bir kazı oyunudur: haritada derine indikçe zaman geriye gider. Çağı yazılı 991 antik kent, höyük, kale ve mağara on çağın katmanlarında duruyor. En kalabalık katman Roma: 63 ilde 522 yer.",
+   "sorular": [
+    [
+     "Türkiye’de Roma döneminden kaç yer var?",
+     "Bu haritada 63 ilde 522 yerde Roma dönemi izi kayıtlı."
+    ],
+    [
+     "Haritada hangi çağlar var?",
+     "Osmanlı’dan Yontma Taş Çağı’na on çağ var. Taş Çağı, Hititlerin yaşadığı Tunç Çağı, Roma ve Bizans bunlar arasında."
+    ]
+   ],
+   "ilgi": [
+    "kazi",
+    "eserler",
+    "ibadet"
+   ],
+   "oyun": true
+  },
+  "pazar": {
+   "ad": "Pazar yeri: hangi ürün nerede yetişiyor?",
+   "baslik": "Pazar yeri",
+   "kisa": "Pazar yeri",
+   "aciklama": "Kasayı kapın, haritanın üstüne boşaltın. Fındık, çay, kayısı, zeytin: 127 ürünün taneleri yetiştiği ile gidip yığılıyor.",
+   "metin": "Bir kasa fındığı haritaya boşaltın, taneler evine gitsin: 349’u Ordu’ya yığılıyor. Çayın %65’i Rize’den.",
+   "renk": {
+    "z": "#ffcf8a",
+    "y": "#2b1608",
+    "s": "#5e4022",
+    "d": "#1f7a3f",
+    "dy": "#ffffff"
+   },
+   "sinif": "pzr",
+   "gonderi": [
+    "Bir kasa fındık döktük",
+    "Taneler evine gitti: 349’u Ordu’ya yığıldı. Her tane 500 ton."
+   ],
+   "x": "Haritanın üstüne bir kasa fındık döktük. Her tane 500 ton. 349 tane Ordu’da, 219 tane Samsun’da, 171 tane Sakarya’da durdu. 127 ürünü siz de dökebilirsiniz.",
+   "kaynakSatiri": "Kaynak: TÜİK, 2021–2025 ortalaması",
+   "gorselJS": "HARITA.sepet('kahvalti');new Promise(r=>setTimeout(r,9000))",
+   "seo_baslik": "Hangi il neyin birincisi? Türkiye tarım ürünleri",
+   "seo_aciklama": "127 üründe birinci il hangisi? Fındık, çay, kayısı, zeytin yetiştiği ile gitsin; 2021–2025 ortalaması.",
+   "cevap": "Bu haritada 127 tarım ürününün her biri için en çok yetiştiren il belli: Antalya 11 üründe, İzmir ve Mersin 9’ar üründe birinci. Ahududunun %90’ı Bursa’dan geliyor. Kaynak: TÜİK, 2021–2025 ortalaması.",
+   "sorular": [
+    [
+     "En çok üründe birinci olan il hangisi?",
+     "Antalya: 11 üründe birinci."
+    ],
+    [
+     "Ahududu en çok nerede yetişir?",
+     "Bursa’da: ülke üretiminin %90’ı."
+    ]
+   ],
+   "veri_donemi": "2021–2025 ortalaması",
+   "veri_iso": "2021/2025",
+   "ilgi": [
+    "tarim",
+    "yemek",
+    "mevsimlik",
+    "uzum"
+   ]
+  },
+  "apartman": {
+   "ad": "100 daireli apartman",
+   "baslik": "100 daireli apartman",
+   "kisa": "Apartman",
+   "aciklama": "Türkiye 100 daireli bir apartman olsaydı kaçı kirada, kaçında çocuk var, kaçı kömür yakıyor? Sorun, pencereler yansın. 81 ilin apartmanı.",
+   "metin": "Türkiye 100 daireli bir apartman olsaydı 42’sinde çocuk olur, 28’i kirada otururdu. Bir soru sorun, pencereden bakın, kendi ilinizin apartmanını açın.",
+   "renk": {
+    "z": "#1d2846",
+    "y": "#fdf3dc",
+    "s": "#b9c3e0",
+    "d": "#ffcf5a",
+    "dy": "#1d2846"
+   },
+   "sinif": "apt",
+   "gonderi": [
+    "Türkiye 100 daire olsaydı",
+    "42’sinde çocuk var. Şanlıurfa Apartmanı’nda 68, Tunceli Apartmanı’nda 27."
+   ],
+   "x": "Türkiye 100 daireli bir apartman olsaydı 42 dairede çocuk olur, 20 dairede tek kişi yaşar, 28 daire kirada olurdu. Şanlıurfa Apartmanı’nda 68 dairede çocuk var, Tunceli Apartmanı’nda 27.",
+   "kaynakSatiri": "Kaynak: TÜİK, 2021–2026",
+   "gorselJS": "NH.sor('cocuk')",
+   "seo_baslik": "Türkiye 100 haneli bir apartman olsaydı",
+   "seo_aciklama": "100 dairenin 28’i kirada, 42’sinde çocuk var, 20’sinde tek kişi yaşıyor. 81 il için TÜİK verileri.",
+   "cevap": "Türkiye’deki 27 milyon hane 100 daireli bir apartman olsaydı 42 dairede çocuk olur, 20 dairede tek kişi yaşar, 28 daire kirada olur, 33 daire kömür ya da odun yakardı. Kaynak: TÜİK; hane tipleri 2025, kiracılık ve yakıt 2021 araştırmasından.",
+   "sorular": [
+    [
+     "Türkiye’de hanelerin kaçı kiracı?",
+     "Her 100 hanenin 28’i kiracı; İstanbul’da 37’si (2021)."
+    ],
+    [
+     "Kaç evde tek kişi yaşıyor?",
+     "Her 100 hanenin 20’sinde."
+    ]
+   ],
+   "veri_donemi": "hane tipleri 2025; kiracılık ve yakıt 2021",
+   "veri_iso": "2021/2025",
+   "ilgi": [
+    "kira",
+    "maas",
+    "yas",
+    "kalabalik"
+   ]
+  },
+  "maas": {
+   "ad": "Maaşın nereye yeter?",
+   "baslik": "Maaşın nereye yeter?",
+   "kisa": "Maaş",
+   "aciklama": "Gelirinizi yazın, su yükselsin: kirası bütçeyi aşan iller batıyor. 74 ilde 50, 75 ve 100 m² ev için gereken aylık gelir.",
+   "metin": "Gelir azaldıkça su yükselir, kirası bütçeyi aşan iller batar. Bir asgari ücretin üçte biri, 100 m² ev için verisi olan 74 ilin hiçbirinde yetmiyor.",
+   "renk": {
+    "z": "#9fd3cf",
+    "y": "#0f3338",
+    "s": "#2b5359",
+    "d": "#0f3338",
+    "dy": "#ffffff"
+   },
+   "sinif": "mas",
+   "gonderi": [
+    "Asgari ücret nereye yeter?",
+    "Kira gelirin üçte birini aşmasın dersek 100 m² ev için hiçbir ile."
+   ],
+   "x": "Kira gelirin üçte birini aşmasın dersek, bir asgari ücret 100 m² ev için verisi olan 74 ilin hiçbirinde yetmiyor. Eve iki asgari ücret girince 44 il su üstünde kalıyor. 2021’de bu sayı 68 ilde 64’tü.",
+   "kaynakSatiri": "Kaynak: Merkez Bankası, 2026",
+   "gorselJS": "NH.gelirKur(44000)",
+   "seo_baslik": "Türkiye’de hangi ilde ev kiralayabilirsiniz?",
+   "seo_aciklama": "Gelirinizi yazın: kirası bütçenizi aşan iller sular altında kalsın. 74 ilde 50, 75, 100 m² için gereken gelir.",
+   "cevap": "Kira gelirin üçte birini aşmasın diye 100 m² ev için İstanbul’da ayda 142.600, Muğla’da 115.100, Ağrı’da 33.400 lira gelir gerekiyor. İki asgari ücretle, yani 56.151 lirayla 74 ilin 44’ünde böyle bir ev tutulabiliyor. Kiralar Merkez Bankası’nın 2026 temmuz–eylül verisinden.",
+   "sorular": [
+    [
+     "İstanbul’da 100 m² ev tutmak için kaç lira gelir gerekir?",
+     "Kiranın gelirin üçte birini aşmaması için ayda 142.600 lira."
+    ],
+    [
+     "Kira için en az gelir isteyen il hangisi?",
+     "Ağrı: 100 m² ev için ayda 33.400 lira."
+    ]
+   ],
+   "veri_donemi": "2026, temmuz–eylül kiraları",
+   "veri_iso": "2026-07/2026-09",
+   "ilgi": [
+    "kira",
+    "apartman",
+    "dogum"
+   ]
+  },
+  "karatren": {
+   "ad": "Kara tren",
+   "baslik": "Kara tren",
+   "kisa": "Kara tren",
+   "aciklama": "Kolu çevirin, raylar açılış yıllarıyla döşensin. İstediğiniz yılda bir istasyondan trene binin, o yılın ağında yolculuk edin.",
+   "metin": "1950’de Van’a hâlâ tren yoktu. Raylar oraya 1971’de vardı, yolun son parçasını da tren feribotla geçti.",
+   "renk": {
+    "z": "#c9694a",
+    "y": "#1b1310",
+    "s": "#fff1e3",
+    "d": "#2f1710",
+    "dy": "#fff1e3"
+   },
+   "sinif": "ktr",
+   "gonderi": [
+    "Kara trene binin",
+    "Kolu çevirin, 170 yılın rayları döşensin. Sonra bir istasyondan trene binin."
+   ],
+   "x": "Kolu çevirdikçe Türkiye’nin rayları gerçek açılış yıllarıyla döşeniyor. 1923’te 4.171 km ray vardı, bugün 9.534 km. İstediğiniz yılda durup trene binebilirsiniz; düdük sizde.",
+   "kaynakSatiri": "Kaynak: Vikipedi, Trains of Turkey, OpenStreetMap, TCDD",
+   "gorselJS": "HARITA.ciftSec(HARITA.adrY('haydarpasa'),HARITA.adrY('ankara'),1939);new Promise(r=>setTimeout(()=>{HARITA.bin();setTimeout(()=>{HARITA.atla(.6);setTimeout(r,3000)},100)},1500))",
+   "seo_baslik": "Türkiye’de tren hangi ile ne zaman geldi? Maket harita",
+   "seo_aciklama": "Kolu çevirin, raylar yıl yıl döşensin: İzmir 1858, Ankara 1892. Türkiye’de her ile ilk trenin geldiği yıl.",
+   "cevap": "Bugünkü Türkiye topraklarında ilk ray 1858’de İzmir’den Gaziemir’e uzandı. Tren Manisa’ya 1865’te, İstanbul’a 1871’de, Ankara’ya 1892’de geldi. Açılış yılları hat sayfalarındaki kaynaklardan alındı.",
+   "sorular": [
+    [
+     "Türkiye’de ilk demiryolu nerede açıldı?",
+     "1858’de İzmir ile Gaziemir arasında açıldı."
+    ],
+    [
+     "Ankara’ya tren ne zaman geldi?",
+     "1892’de, Haydarpaşa–Ankara hattıyla."
+    ]
+   ],
+   "veri_donemi": "1858–2026",
+   "veri_iso": "1858/2026",
+   "ilgi": [
+    "demiryolu",
+    "yol"
+   ],
+   "oyun": true
+  },
+  "tabela": {
+   "ad": "Tabelayı kazı",
+   "baslik": "Tabelayı kazı",
+   "kisa": "Tabela",
+   "aciklama": "Köyünüzün yol tabelasını kazıyın, boyanın altından eski adı çıksın. Eski adı bilinen 19.352 köy, belde, dağ ve dere; dili, yılı ve kaynağıyla.",
+   "metin": "Köyünüzü bulun, tabelasını kazıyın, altından eski adı çıksın: Mustafapaşa’nın altında Sinasos, Güroymak’ın altında Norşin var. 19.352 tabela sizi bekliyor.",
+   "renk": {
+    "z": "#dbe8ef",
+    "y": "#14232e",
+    "s": "#435560",
+    "d": "#1f5fa8",
+    "dy": "#ffffff"
+   },
+   "sinif": "tbl",
+   "gonderi": [
+    "Tabelayı kazı",
+    "Boyanın altından köyünüzün eski adı çıkıyor. 19.352 tabela."
+   ],
+   "x": "Köyünüzün tabelasını kazıyın, altından eski adı çıksın. Mustafapaşa’nın altında Sinasos, Güroymak’ın altında Norşin, Uzungöl’ün altında Şerah var. 19.352 yerin eski adı, dili ve kaynağıyla haritada.",
+   "kaynakSatiri": "Kaynak: Türkçe Vikipedi, OpenStreetMap, GeoNames ve il çalışmaları",
+   "gorselJS": "HARITA.yari(56)",
+   "seo_baslik": "Köy tabelasını kazıyın: altından eski adı çıksın",
+   "seo_aciklama": "Köyünüzü arayın, tabelanın boyasını kazıyın, eski adı çıksın. Eski adı bilinen 19.352 yer; dili, yılı ve kaynağıyla.",
+   "cevap": "Bu sayfada eski adı bilinen 19.352 köy, belde, dağ ve derenin tabelasını kazıyıp eski adını görebilirsiniz. Tabelalar temsilîdir, gerçek tabelaların altında eski ad yazmaz; adlar ve kaynaklar gerçektir.",
+   "sorular": [
+    [
+     "Köyümün eski adını nasıl bulurum?",
+     "Köyünüzün adını arama kutusuna yazın ya da haritada bir yere dokunun, sonra tabelayı kazıyın."
+    ],
+    [
+     "Gerçek tabelaların altında eski ad yazar mı?",
+     "Hayır. Buradaki tabela temsilîdir; yalnız adlar ve kaynakları gerçektir."
+    ]
+   ],
+   "ilgi": [
+    "eski-adi",
+    "ana-dil",
+    "merhaba"
+   ],
+   "oyun": true
+  },
+  "sandik": {
+   "ad": "Sandığı salla",
+   "baslik": "Sandığı salla",
+   "kisa": "Sandık",
+   "aciklama": "Oy sandığını sallayın, vekiller illere yağsın. Barajı ve ittifak kuralını değiştirin; aynı oylardan başka bir Meclis çıksın.",
+   "metin": "2002’de geçerli oyların yüzde 45,3’ü baraj altında kaldı. Sandığı sallayın, barajı değiştirin; aynı oylardan başka bir Meclis çıksın.",
+   "renk": {
+    "z": "#f2dfb8",
+    "y": "#23211c",
+    "s": "#5a5546",
+    "d": "#37414a",
+    "dy": "#ffffff"
+   },
+   "sinif": "snd",
+   "gonderi": [
+    "Baraj olmasaydı",
+    "2002’de 168 sandalye el değiştirirdi. Oylar aynı, kural başka."
+   ],
+   "x": "2002 seçiminde geçerli oyların yüzde 45,3’ü yüzde 10 barajının altında kaldı. Baraj olmasaydı, aynı oylarla 168 sandalye el değiştirirdi. Sandığı sallayın, kuralı siz seçin.",
+   "kaynakSatiri": "Kaynak: TÜİK, YSK, DİE",
+   "gorselJS": "HARITA.yilSec('2002',true)",
+   "seo_baslik": "Seçim barajı ve vekil dağılımı: Türkiye 2023",
+   "seo_aciklama": "Barajı ve ittifak kuralını değiştirin, aynı oylardan nasıl bir Meclis çıkacağını görün. D’Hondt oyunu.",
+   "cevap": "14 Mayıs 2023 seçiminde %7 barajın altında kalan partilerin oyu geçerli oyların %4,5’i idi; baraj olmasaydı bu partilere 2 sandalye düşerdi. Sayfada kuralı değiştirip dağılımı yeniden hesaplayabilirsiniz. Kaynak: TÜİK seçim sonuçları.",
+   "sorular": [
+    [
+     "Seçim barajı olmasaydı 2023’te ne değişirdi?",
+     "Bu hesaba göre barajın altında kalan partilere 2 sandalye düşerdi."
+    ],
+    [
+     "Bir vekil için en çok oy hangi ilde gerekti?",
+     "İzmir’de: vekil başına 112.288 oy."
+    ]
+   ],
+   "veri_donemi": "14 Mayıs 2023 seçimi",
+   "veri_iso": "2023",
+   "ilgi": [
+    "secim",
+    "kayyum"
+   ],
+   "oyun": true
+  },
+  "dogum": {
+   "ad": "Doğduğundan beri",
+   "baslik": "Doğduğundan beri",
+   "kisa": "Doğum yılın",
+   "aciklama": "Doğum yılınızı çevirin, memleketinizi seçin. O günden beri ne kadar ısındıysa Türkiye maketi o kadar eriyor.",
+   "metin": "1984’te doğduysanız Türkiye o zamandan beri 2,1 derece ısındı. Doğum yılınızı çevirin, memleketiniz erisin.",
+   "renk": {
+    "z": "#f6c9b0",
+    "y": "#2a1a17",
+    "s": "#6b3a2a",
+    "d": "#a83a22",
+    "dy": "#ffffff"
+   },
+   "sinif": "dgm",
+   "gonderi": [
+    "Doğduğundan beri",
+    "1984’te doğduysanız Türkiye o zamandan beri 2,1 derece ısındı."
+   ],
+   "x": "1984’te doğduysanız Türkiye o zamandan beri 2,1 derece ısındı. Çocukluğunuzda yılda 100 don günü vardı, şimdi 75. Doğum yılınızı çevirin, memleketiniz ne kadar ısındıysa o kadar erisin.",
+   "kaynakSatiri": "Kaynak: ERA5, 1950–2025",
+   "gorselJS": "",
+   "seo_baslik": "Doğduğunuzdan beri Türkiye kaç derece ısındı?",
+   "seo_aciklama": "Doğum yılınızı ve ilinizi seçin, o günden bugüne ısınmayı görün. 81 il, ERA5 verisi.",
+   "cevap": "1984’te doğanlar için: ilk on yılları (1984–1993) ile son on yıl (2016–2025) arasında Türkiye 2,1 derece ısındı. En çok fark Bayburt (2,9°) ve Şırnak’ta (2,8°). Kaynak: ERA5 (Copernicus, Dünya Bankası).",
+   "sorular": [
+    [
+     "1984’ten beri en çok ısınan il hangisi?",
+     "Bayburt: 1984–1993 ortalamasından 2016–2025 ortalamasına 2,9 derece."
+    ],
+    [
+     "Hesap nasıl yapılıyor?",
+     "Doğum yılınızla başlayan ilk on yılın ortalaması, 2016–2025 ortalamasıyla karşılaştırılıyor."
+    ]
+   ],
+   "veri_donemi": "1950–2025",
+   "veri_iso": "1950/2025",
+   "ilgi": [
+    "isinma",
+    "hava",
+    "maas"
+   ]
+  },
+  "kapak": {
+   "ad": "Baraj kapağı",
+   "baslik": "Baraj kapağı",
+   "kisa": "Baraj kapağı",
+   "aciklama": "Kolu çevirip kapağı kapatın: vadi dolsun, köyler tek tek göl altında kalsın. Açın, geri gelsinler.",
+   "metin": "Ilısu Barajı 2019’da su tutmaya başladı. Kolu çevirip kapağı kapatın, sonra suyun altına inip kaybolan köylerde gezin.",
+   "renk": {
+    "z": "#7fa39a",
+    "y": "#0c2023",
+    "s": "#17353a",
+    "d": "#12262a",
+    "dy": "#ffffff"
+   },
+   "sinif": "kpk",
+   "gonderi": [
+    "Kapağı siz kapatın",
+    "Su yükselsin, köyler tek tek göl altında kalsın. Sonra suyun altına inin."
+   ],
+   "x": "Ilısu Barajı 2019’da su tutmaya başladı. Bu göl için kaynağıyla bulduğumuz 82 yer var: 71 yerleşim, 11 tarihî yer. Kolu çevirip kapağı kapatın, sonra suyun altına inin.",
+   "kaynakSatiri": "Kaynak: OpenStreetMap, SRTM, Vikipedi, TAY Projesi",
+   "gorselJS": "HARITA.kapat(.85);new Promise(r=>setTimeout(r,9000))",
+   "seo_baslik": "Baraj kapağı: köyler sular altında nasıl kaldı?",
+   "seo_aciklama": "Kapağı kapatın, vadi dolsun: Ilısu, Yusufeli, Atatürk, Keban ve öteki barajlarda göl altında kalan yerler.",
+   "cevap": "Ilısu Barajı 2019’da su tutmaya başladı. 2008 tarihli uzman komitesi raporu 199 yerleşimin etkileneceğini (83 tamamen, 116 kısmen) ve 54–55 bin kişinin yerinden edileceğini öngörüyordu. Bu maket haritada kapağı kapatıp Ilısu, Yusufeli, Atatürk, Keban ve başka barajlarda köylerin batış sırasını görebilirsiniz.",
+   "sorular": [
+    [
+     "Ilısu Barajı kaç köyü etkiledi?",
+     "2008 tarihli baraj öncesi öngörü 199 yerleşim: 83 tamamen, 116 kısmen. Bu maketin listesinde kaynağıyla bulunan 82 yer var."
+    ],
+    [
+     "Eski Hasankeyf hangi barajın gölünde?",
+     "Ilısu Barajı’nın gölünde. Baraj 2019’da su tutmaya başladı."
+    ]
+   ],
+   "ilgi": [
+    "sular",
+    "damla",
+    "goller"
+   ],
+   "oyun": true
+  },
+  "dalga": {
+   "ad": "Deprem kaç saniyede gelir?",
+   "baslik": "Deprem kaç saniyede gelir?",
+   "kisa": "Deprem dalgası",
+   "aciklama": "Haritada bir yere dokunun; P ve S dalgaları gerçek hızıyla yayılsın. İlinize kaç saniyede ulaştığını görün.",
+   "metin": "Haritada bir yere dokunun; deprem dalgaları gerçek hızıyla yola çıksın. İlinize kaç saniyede ulaştığını görün.",
+   "renk": {
+    "z": "#2b2f36",
+    "y": "#f1ede5",
+    "s": "#bdbab2",
+    "d": "#f2a93b",
+    "dy": "#1d2025"
+   },
+   "sinif": "dlg",
+   "gonderi": [
+    "Deprem kaç saniyede gelir?",
+    "Gölcük’ten çıkan S dalgası Ankara’ya yaklaşık 69 saniyede ulaşır."
+   ],
+   "x": "Gölcük’te başlayan bir depremin S dalgası İstanbul’un merkezine yaklaşık 25, Ankara’ya 69 saniyede ulaşır. Haritada bir yere dokunun, dalgalar gerçek hızıyla yayılsın.",
+   "kaynakSatiri": "Kaynak: Kandilli, USGS, GEM",
+   "gorselJS": "HARITA.sehirSec(6);HARITA.deprem(1131);HARITA.an(38)",
+   "seo_baslik": "Deprem kaç saniyede gelir? P ve S dalgası",
+   "seo_aciklama": "Haritada deprem noktası seçin, dalgaların ilinize kaç saniyede ulaşacağını görün. Tahmin aracı değildir.",
+   "cevap": "Deprem dalgaları uzaklığa göre saniyeler içinde ulaşır. Sayfadaki Bolu örneğinde S dalgası 5 km uzaktaki Bolu’ya 4 saniyede, 86 km uzaktaki Zonguldak’a 27 saniyede varıyor. Süreler yaklaşıktır; hız modeli Kalafat, Gürbüz ve Üçer’in 1987 tarihli çalışmasından. Bu sayfa deprem tahmini yapmaz.",
+   "sorular": [
+    [
+     "P dalgası mı önce gelir, S dalgası mı?",
+     "P dalgası önce gelir. Bolu örneğinde P dalgası Düzce’ye 8, S dalgası 14 saniyede ulaşıyor."
+    ],
+    [
+     "Sarsıntı başlayınca ne yapmalıyım?",
+     "Çökün, kapanın, tutunun ve sarsıntı bitene kadar yerinizde kalın. Öneri AFAD’ın deprem anı bilgisinden."
+    ]
+   ],
+   "ilgi": [
+    "deprem",
+    "ilce",
+    "yol"
+   ],
+   "oyun": true
+  },
+  "damla": {
+   "ad": "Bir damla: yağmur nereye gider?",
+   "baslik": "Bir damla",
+   "kisa": "Damla",
+   "aciklama": "Türkiye’de istediğiniz yere bir yağmur damlası bırakın. Üç boyutlu arazide hangi ırmağa karışıp hangi denize vardığını izleyin.",
+   "metin": "Erzurum’da 1,2 km arayla düşen üç damla üç ayrı denize gider: Karadeniz, Basra Körfezi, Hazar. Kendi damlanızı bırakın.",
+   "renk": {
+    "z": "#b9cfd6",
+    "y": "#0f262e",
+    "s": "#34505a",
+    "d": "#0f5a70",
+    "dy": "#ffffff"
+   },
+   "sinif": "dml",
+   "gonderi": [
+    "Üç damla, üç ayrı deniz",
+    "Erzurum’da 1,2 km arayla düştüler: Karadeniz, Basra Körfezi, Hazar."
+   ],
+   "x": "Erzurum’da Kargapazarı Dağları’na 1,2 km arayla üç damla düşüyor. Biri Karadeniz’e, biri Basra Körfezi’ne, biri Hazar Denizi’ne varıyor. Siz de haritaya bir damla bırakın, nereye gideceğini izleyin.",
+   "kaynakSatiri": "Kaynak: Terrain Tiles, OpenStreetMap, NASA",
+   "gorselJS": "HARITA.ornek(0);new Promise(r=>setTimeout(()=>{document.querySelector('#hiz [data-h=son]').click();setTimeout(r,5000)},4000))",
+   "seo_baslik": "Yağmur damlası hangi denize gider? Türkiye havzaları",
+   "seo_aciklama": "Haritaya bir damla bırakın: hangi ırmağa karışıp hangi denize vardığını izleyin. İl il akarsu havzaları.",
+   "cevap": "Türkiye topraklarına düşen suyun %33’ü Karadeniz’e, %22’si Fırat ve Dicle ile Basra Körfezi’ne doğru akar; %13’ü hiçbir denize ulaşmaz. En uzun yolu Ağrı’ya düşen bir damla alır: 3.127 km. Oranlar alana göre, yükseklik verisinden hesaplandı.",
+   "sorular": [
+    [
+     "Ağrı’ya düşen yağmur nereye gider?",
+     "%73’ü Basra Körfezi’ne doğru akar. En uzun yol 3.127 km."
+    ],
+    [
+     "Van’a düşen suyun ne kadarı denize ulaşmaz?",
+     "%62,9’u; bu su kapalı havzalarda kalır."
+    ]
+   ],
+   "ilgi": [
+    "goller",
+    "sular",
+    "kapak"
+   ],
+   "oyun": true
+  },
+  "leylek": {
+   "ad": "Leylek ol",
+   "baslik": "Leylek ol",
+   "kisa": "Leylek",
+   "aciklama": "Türkiye’nin üstünden bir leylek gibi uçun. Gerçek arazi, gerçek göç yolu, 145 kuş yeri; konduğunuz yerde o ayın kuşlarını görün.",
+   "metin": "1972 sonbaharında İstanbul Boğazı’ndan 338.353 leylek geçerken sayıldı. Aynı yolu bir leyleğin arkasından siz uçun.",
+   "renk": {
+    "z": "#f2d9c9",
+    "y": "#33211b",
+    "s": "#6b4c41",
+    "d": "#b5391c",
+    "dy": "#ffffff"
+   },
+   "sinif": "ley",
+   "gonderi": [
+    "Leylek olun, Boğaz’ı aşın",
+    "1972 sonbaharında İstanbul Boğazı’ndan 338.353 leylek geçerken sayıldı."
+   ],
+   "x": "1972 sonbaharında İstanbul Boğazı’ndan 338.353 leylek geçerken sayıldı. Suyun üstünde yükselen sıcak hava olmadığı için denizi en dar yerinden aşarlar. Bu haritada aynı yolu leylek olup siz uçuyorsunuz.",
+   "kaynakSatiri": "Kaynak: Movebank, GBIF, Jobson ve ark. 2021",
+   "gorselJS": "HARITA.aySec(4);HARITA.koy(29.03,41.0,.15,.8)",
+   "seo_baslik": "Leylek göç yolu: Türkiye’nin üstünde uçun",
+   "seo_aciklama": "Leylekler Türkiye’den hangi yoldan geçer? Üç boyutlu arazide uçun, 145 kuş yerinde o ayın kuşlarını görün.",
+   "cevap": "1972 sonbaharında İstanbul Boğazı’ndan geçerken 338.353 leylek sayıldı; leylekler yükselen sıcak hava için denizi en dar yerinden aşar. Sayfadaki göç yolu, 1999 ilkbaharında verici takılı bir leyleğin Hatay’dan girip Trakya’dan çıkan gerçek yoludur.",
+   "sorular": [
+    [
+     "Leylekler neden İstanbul Boğazı’ndan geçer?",
+     "Suyun üstünde yükselen sıcak hava olmadığı için denizi en dar yerinden aşarlar."
+    ],
+    [
+     "Leylekler Türkiye’de en çok hangi ay görülür?",
+     "Sayfadaki görülme sıklığına göre en yüksek ay mart."
+    ]
+   ],
+   "ilgi": [
+    "kus",
+    "hayvan",
+    "yol"
+   ],
+   "oyun": true
+  },
+  "yol": {
+   "ad": "Bin yıllık yol",
+   "baslik": "Bin yıllık yol",
+   "kisa": "Eski yollar",
+   "aciklama": "İki şehir arasına çizgi çekin. Yürüyen, kervan, atlı ulak, otobüs, tren ve uçak gerçek güzergâhlarda yarışsın.",
+   "metin": "İstanbul’dan Van’a kervan yaklaşık 43 günde giderdi. Otobüs aynı yolculuğu 25 saatte, uçak iki saatten biraz fazla sürede yapıyor.",
+   "renk": {
+    "z": "#e3b778",
+    "y": "#23211f",
+    "s": "#fff3da",
+    "d": "#3a2a18",
+    "dy": "#fff3da"
+   },
+   "sinif": "yol",
+   "gonderi": [
+    "Kervan kaç günde varırdı?",
+    "İki şehir seçin; yürüyen, kervan, otobüs, tren ve uçak aynı anda yola çıksın."
+   ],
+   "x": "İstanbul’dan Van’a kervan yaklaşık 43 günde giderdi. Otobüs 25 saatte, uçak iki saatten biraz fazla sürede varıyor. İki şehir arasına çizgi çekin, altı yolcu gerçek yollarda aynı sabah yola çıksın.",
+   "kaynakSatiri": "Kaynak: Karayolları, OpenStreetMap, Wikidata, Vikipedi, TCDD tarifesi",
+   "gorselJS": "HARITA.yarat('34','65');new Promise(r=>setTimeout(()=>{HARITA.anaGit(10.5);setTimeout(r,2500)},1200))",
+   "seo_baslik": "İstanbul–Van kaç saat? Kervandan uçağa yol yarışı",
+   "seo_aciklama": "İki şehir seçin: yürüyen, kervan, atlı ulak, otobüs, tren ve uçak gerçek güzergâhlarda yarışsın.",
+   "cevap": "İstanbul’dan Van’a uçak 2 saat 10 dakikada, otobüs 25 saatte gider. Bu sayfanın hesabına göre atlı ulak 11, kervan 43, yürüyen biri 51 günde varırdı. Mesafeler Karayolları’nın (KGM) il arası uzaklıkları, eski dönem süreleri tahmindir.",
+   "sorular": [
+    [
+     "Kervan İstanbul’dan Van’a kaç günde giderdi?",
+     "Bu haritanın hesabına göre 43 günde."
+    ],
+    [
+     "İstanbul–Van otobüsle kaç saat?",
+     "Yaklaşık 25 saat. Uçuş ise 2 saat 10 dakika sürüyor."
+    ]
+   ],
+   "veri_donemi": "Aralık 2026 tarifeleri",
+   "ilgi": [
+    "demiryolu",
+    "karatren",
+    "dalga"
+   ]
+  },
+  "merhaba": {
+   "ad": "Merhaba",
+   "baslik": "Merhaba",
+   "kisa": "Merhaba",
+   "aciklama": "Türkiye’de konuşulan diller size selam veriyor. Birine dokunun: döner, el sallar, kendi dilinde seslenir. 18 dil, hepsi gerçek insan sesi.",
+   "metin": "Haritada 372 insan duruyor. Dokunduğunuz dönüp kendi dilinde selam veriyor: merhaba, rojbaş, გამარჯობა, ܫܠܡܐ. On sekiz dilin sesi, hepsi gerçek insanların kaydı.",
+   "renk": {
+    "z": "#bfe6dc",
+    "y": "#122a2b",
+    "s": "#31504f",
+    "d": "#d4361f",
+    "dy": "#ffffff"
+   },
+   "sinif": "mrh",
+   "gonderi": [
+    "Merhaba, rojbaş, gamarcoba",
+    "Dokunduğunuz insan kendi dilinde selam veriyor. 18 dil, gerçek sesler."
+   ],
+   "x": "Türkiye’de konuşulan diller size selam veriyor. Haritada birine dokunun: döner, el sallar, kendi dilinde seslenir. 18 dilin sesi var, hepsi gerçek insanların açık lisanslı kaydı. Bulamadığımız dilleri de yazdık.",
+   "kaynakSatiri": "Kaynak: 1945, 1950 ve 1965 nüfus sayımları (TÜİK); Lingua Libre, Wikitongues, Common Voice",
+   "gorselJS": "HARITA.poz([['tr',42],['ku',65],['ku',21],['syr',47],['ka',8],['ar',31],['bg',22],['cer',55],['el',35]])",
+   "seo_baslik": "Türkiye’de konuşulan diller: 18 dilde selam",
+   "seo_aciklama": "Türkiye’de hangi diller konuşuluyor? 18 dili gerçek insan sesinden dinleyin, hangi ilde sayıldıklarını görün.",
+   "cevap": "Bu sayfada Türkiye’de konuşulan 18 dilin selamını gerçek insan sesinden dinleyebilirsiniz. İl bilgisi 1965 ve daha eski nüfus sayımlarına dayanır: 1965’te Türkçe 67, Kürtçe 57, Çerkesçe 34, Arapça 26 ilde sayıldı.",
+   "sorular": [
+    [
+     "Kürtçe merhaba nasıl denir?",
+     "Bu sayfadaki Kürtçe selam “rojbaş”."
+    ],
+    [
+     "1965 sayımında Kürtçe kaç ilde sayıldı?",
+     "57 ilde sayıldı. O yıl Türkçe 67, Çerkesçe 34, Arapça 26 ilde yazıldı."
+    ]
+   ],
+   "veri_donemi": "1965 nüfus sayımı ve öncesi",
+   "ilgi": [
+    "ana-dil",
+    "eski-adi",
+    "goc"
+   ],
+   "oyun": true
+  },
+  "yesil": {
+   "ad": "Kaybolan yeşil haritası",
+   "baslik": "Kaybolan yeşil",
+   "kisa": "Kaybolan yeşil",
+   "aciklama": "1985’ten 2026’ya uydudan il il kaybolan yeşil alan: yapılaşma, barajlar, madenler. 81 ilin önce ve sonra görüntüleri.",
+   "metin": "İstanbul, 1985’teki yeşilinin en az yüzde 8,7’sini kaybetti: 433 km². Yılı ilerletin, şehrinizin eski ve yeni hâlini yan yana görün.",
+   "renk": {
+    "z": "#c9d9b3",
+    "y": "#17220f",
+    "s": "#3d4c35",
+    "d": "#c3241b",
+    "dy": "#ffffff"
+   },
+   "sinif": "ysl",
+   "gonderi": [
+    "Şehrinizin yeşili nereye gitti?",
+    "1985’ten 2026’ya uydudan, il il. 81 ilin eski ve yeni hâli yan yana."
+   ],
+   "x": "1985’te yeşil olan en az 4.863 km² yer bugün bina, su ya da çıplak toprak. İstanbul 1985’teki yeşilinin yüzde 8,7’sini kaybetti.\n\nŞehrinizin 40 yıl önceki ve bugünkü uydu görüntüsü yan yana.",
+   "kaynakSatiri": "Kaynak: Landsat (USGS/NASA), ESA WorldCover",
+   "gorselJS": "new Promise(r=>setTimeout(()=>{NH.Z.kur(8);r()},1500))",
+   "seo_baslik": "Türkiye’de yeşil alan kaybı haritası: il il uydudan",
+   "seo_aciklama": "1985’ten 2026’ya en az 4.863 km² yeşil alan kayboldu; en çok İstanbul’da. 81 ilin önce ve sonra uydu görüntüleri.",
+   "cevap": "Uydu karşılaştırmasına göre 1985’ten 2026’ya Türkiye’de en az 4.863 km² yeşil alan kayboldu; yerinde bugün bina, su ya da çıplak toprak var. En çok kaybeden iller İstanbul (433 km²), Antalya (263 km²) ve Bursa (233 km²). Kaynak: Landsat (USGS/NASA).",
+   "sorular": [
+    [
+     "En çok yeşil alan kaybeden il hangisi?",
+     "İstanbul: 1985’ten 2026’ya en az 433 km²."
+    ],
+    [
+     "Yeşil alanlar neden kayboldu?",
+     "En büyük pay yapılaşmanın: 3.017 km² bina, yol ve sanayi oldu. 1.460 km² baraj ve göl suyu altında kaldı, 387 km² maden ya da çıplak toprağa döndü."
+    ]
+   ],
+   "veri_donemi": "1985–2026",
+   "veri_iso": "1985/2026",
+   "ilgi": [
+    "goller",
+    "yangin",
+    "hava",
+    "isinma"
+   ]
+  },
+  "sanayi": {
+   "ad": "Türkiye’nin fabrikaları haritası",
+   "baslik": "Fabrikalar",
+   "kisa": "Fabrikalar",
+   "aciklama": "50 ve üstü çalışanı olan 13.508 fabrika, il il ve iş kolu iş kolu. Şehriniz ne üretiyor, kaç kişi çalışıyor?",
+   "metin": "50 ve daha çok kişinin çalıştığı 13.508 fabrika. Tekirdağ’da 100 bin kişiye 50, Hakkâri’de 1 fabrika düşüyor.",
+   "renk": {
+    "z": "#ff8a1f",
+    "y": "#1f1108",
+    "s": "#4a2609",
+    "d": "#1f1108",
+    "dy": "#ffffff"
+   },
+   "sinif": "sny",
+   "gonderi": [
+    "Şehriniz ne üretiyor?",
+    "50 ve üstü çalışanı olan 13.508 fabrika, il il ve iş kolu iş kolu."
+   ],
+   "x": "Türkiye’de 50 ve daha çok kişinin çalıştığı 13.508 fabrika var. En çok fabrika İstanbul’da, nüfusa göre en çok Tekirdağ’da.\n\nŞehriniz ne üretiyor? Haritada ile basın.",
+   "kaynakSatiri": "Kaynak: SGK, TOBB, OpenStreetMap",
+   "gorselJS": "NH.Z.kur(4)",
+   "seo_baslik": "Türkiye fabrika haritası: en çok fabrika hangi ilde?",
+   "seo_aciklama": "50 ve üstü çalışanı olan 13.508 fabrika, il il ve iş kolu iş kolu. İstanbul’da yaklaşık 2.380, Bursa’da 1.050 fabrika var.",
+   "cevap": "2025’te Türkiye’de 50 ve üstü çalışanı olan 13.508 fabrika vardı. En çok İstanbul’da (yaklaşık 2.380), sonra Bursa (1.050), İzmir (840) ve Kocaeli’de (800). Kaynak: SGK İstatistik Yıllığı 2025; il sayıları bu yıllıktaki tablolardan hesaplandı.",
+   "sorular": [
+    [
+     "En çok fabrika hangi ilde?",
+     "İstanbul’da: 50 ve üstü çalışanı olan yaklaşık 2.380 fabrika. Ardından Bursa (1.050) ve İzmir (840) geliyor."
+    ],
+    [
+     "1.000 ve daha çok çalışanı olan kaç fabrika var?",
+     "183 fabrika. Bunların yaklaşık 31’i İstanbul’da, 20’si Kocaeli’de, 19’u Bursa’da."
+    ],
+    [
+     "En çok fabrika hangi iş kolunda?",
+     "Giyimde: 2.386 fabrika. Gıdada 1.583, tekstilde 1.407 fabrika var."
+    ]
+   ],
+   "veri_donemi": "2025",
+   "veri_iso": "2025",
+   "ilgi": [
+    "emek",
+    "fabrika",
+    "grev",
+    "isci"
+   ]
+  },
+  "aysonu": {
+   "ad": "Ay sonu",
+   "baslik": "Ay sonu",
+   "kisa": "Ay sonu",
+   "aciklama": "Gelirinizi yazın, takvimin yapraklarını koparın: kira, mutfak ve faturadan sonra para ayın kaçına kadar yetiyor? 74 il için hesap.",
+   "metin": "Kira, mutfak ve faturadan sonra para ayın kaçına kadar yetiyor? Bir asgari ücretle iki kişilik bir evde, Ankara’da 11’inde bitiyor.",
+   "renk": {
+    "z": "#cf1b21",
+    "y": "#ffffff",
+    "s": "#ffe3df",
+    "d": "#ffffff",
+    "dy": "#c8161d"
+   },
+   "sinif": "ays",
+   "gonderi": [
+    "Para ayın kaçında bitiyor?",
+    "Bir asgari ücret, iki kişi, 75 m² kira: 74 ilin hiçbirinde ay sonu görülmüyor."
+   ],
+   "x": "Bir asgari ücretle, iki kişilik bir evde, 75 m² kiralık evin kirası, yeterli mutfak ve faturadan sonra para Ankara’da ayın 11’inde, İzmir’de 8’inde bitiyor. İstanbul’da kira tek başına ücretten fazla.",
+   "kaynakSatiri": "Kaynak: Merkez Bankası, TÜRK-İŞ, TÜİK, 2026",
+   "gorselJS": "NH.dur();NH.gunKur(31)",
+   "seo_baslik": "Asgari ücret ayın kaçına kadar yetiyor?",
+   "seo_aciklama": "Kira, mutfak ve faturadan sonra maaş ayın kaçında bitiyor? Geliri ve evi seçin, 74 ilde takvimi görün.",
+   "cevap": "İki yetişkin, 75 m² kiralık ev, yeterli beslenme ve az gazlı bir ayda, 28.075 liralık asgari ücret Ankara’da ayın 11’inde, İzmir’de 8’inde, Van’da 21’inde bitiyor. İstanbul ve Muğla’da kira tek başına ücretten fazla. Kirası bilinen 74 ilin hiçbirinde 30. güne yetmiyor.",
+   "sorular": [
+    [
+     "İstanbul’da iki kişinin ay sonunu görmesi için ne kadar gelir gerekir?",
+     "75 m² kiralık ev, yeterli mutfak ve elektrik ile az gaz için 60.400 lira. Ulaşım, giyim, su ve telefon bu hesapta yok."
+    ],
+    [
+     "İki asgari ücret dört kişilik aileye yetiyor mu?",
+     "100 m² kiralık evde, kirası bilinen 74 ilin 33’ünde ay sonu görülüyor. Ankara’da para ayın 23’ünde, İstanbul’da 7’sinde bitiyor."
+    ],
+    [
+     "Mutfak masrafı nereden geliyor?",
+     "TÜRK-İŞ’in Kasım 2026’da Ankara için bulduğu yeterli beslenme masrafından. Öteki bölgelere TÜİK’in bölge fiyat düzeyiyle taşındı."
+    ]
+   ],
+   "veri_donemi": "Kasım 2026 fiyatları, 2026 üçüncü çeyrek kiraları",
+   "veri_iso": "2026-11",
+   "ilgi": [
+    "maas",
+    "kira",
+    "ekmek"
+   ]
+  },
+  "ekmek": {
+   "ad": "Bir ekmek kaç dakika?",
+   "baslik": "Bir ekmek kaç dakika?",
+   "kisa": "Kaç dakika",
+   "aciklama": "Ekmek, kıyma, benzin, kira ve ev asgari ücretle kaç dakika, kaç saat, kaç yıl çalışmaya denk? 2005’ten 2026’ya, il il.",
+   "metin": "Fiyatlar lira yerine çalışılan süreyle. 200 gramlık ekmek 7 dakika, İstanbul’da 100 m² ev 27 yıl.",
+   "renk": {
+    "z": "#ead0a4",
+    "y": "#3a2010",
+    "s": "#5f3f27",
+    "d": "#3a2010",
+    "dy": "#ffffff"
+   },
+   "sinif": "ekm",
+   "gonderi": [
+    "Bir ekmek kaç dakika?",
+    "Asgari ücretle bir ekmek 7 dakika, bir kilo kıyma 4 saat 10 dakika."
+   ],
+   "x": "Asgari ücretle 200 gramlık bir ekmek 7 dakika çalışmaya denk, bir kilo kıyma 4 saat 10 dakika. 100 m² bir evin aylık kirası İstanbul’da 330 saat. Oysa bir ayda çalışılan süre 195 saat.",
+   "kaynakSatiri": "Kaynak: TÜİK, Merkez Bankası, Çalışma Bakanlığı, 2026",
+   "gorselJS": "",
+   "seo_baslik": "Asgari ücretle bir ekmek kaç dakika çalışmaya denk?",
+   "seo_aciklama": "Ekmek, kıyma, benzin, elektrik, kira ve ev kaç saat çalışmaya denk? 2005–2026 arası asgari ücretle hesap.",
+   "cevap": "2026’da net asgari ücretle 200 gramlık ekmek 7,3 dakika, bir litre benzin 31 dakika, bir kilo kıyma 4 saat 10 dakika çalışmaya denk. 2005’te ekmek yaklaşık 11,2, benzin 86 dakikaydı. 100 m² ev, bütün ücret ayrılırsa Türkiye ortancasıyla 16 yıl, İstanbul’da 26,9 yıl.",
+   "sorular": [
+    [
+     "100 m² bir evin kirası kaç saat çalışmaya denk?",
+     "2026’da Türkiye ortancasıyla 191 saat, İstanbul’da 330, Van’da 123 saat. Bir ayda çalışılan süre 195 saat kabul edildi."
+    ],
+    [
+     "Asgari ücretle ev almak kaç yıl sürer?",
+     "Bütün ücret ayrılsa 100 m² ev İstanbul’da 26,9, Muğla’da 25,5, Ağrı’da 6,5 yıl. Muğla’da bu süre 2022’de 48,3 yıldı."
+    ],
+    [
+     "Bir saatlik ücret nasıl hesaplandı?",
+     "Aylık net ücret 195 saate bölündü: haftada 45 saat, yılda 52 hafta. Yasal hesapta kullanılan 225 saatle süreler yaklaşık yüzde 15 uzar."
+    ]
+   ],
+   "veri_donemi": "2005–2026, kasım ayı fiyatları",
+   "veri_iso": "2026-11",
+   "ilgi": [
+    "aysonu",
+    "maas",
+    "kira"
+   ]
+  },
+  "ikibebek": {
+   "ad": "İki bebek",
+   "baslik": "İki bebek",
+   "kisa": "İki bebek",
+   "aciklama": "İki il seçin, orada doğan iki temsilî bebek büyüsün: okul, sınıf, iş, gelir ve ömür, il ve bölge ortalamalarıyla yan yana.",
+   "metin": "17 yaşındaki 100 gençten Çorum’da 82’si, Şanlıurfa’da 43’ü okulda. İki bebeğin yolu, doğduğu yerin ortalamasıyla dokunuyor.",
+   "renk": {
+    "z": "#f6d9d9",
+    "y": "#17244a",
+    "s": "#565a78",
+    "d": "#a83c55",
+    "dy": "#ffffff"
+   },
+   "sinif": "ikb",
+   "gonderi": [
+    "Aynı gün, iki ayrı ilde",
+    "17 yaşında okulda olan: Çorum’da 100 gençten 82’si, Şanlıurfa’da 43’ü."
+   ],
+   "x": "Bir bebek Şanlıurfa’da, biri Bayburt’ta doğsa, bugünkü okullaşmayla okulda geçirmeleri beklenen süre 13,8 ve 18,6 yıl. Kader değil, bugünün ortalaması. İki il seçin, kilimi çekin, yollarını yan yana görün.",
+   "kaynakSatiri": "Kaynak: TÜİK ve MEB, 2025",
+   "gorselJS": "NH.B[0].k=63;NH.ilAc(19,1);NH.durakSec(4)",
+   "seo_baslik": "Doğduğun il hayatını ne kadar etkiliyor?",
+   "seo_aciklama": "İki il seçin: bebek ölümü, okullaşma, sınıf mevcudu, işsizlik, gelir ve beklenen ömür 81 il için yan yana.",
+   "cevap": "İller arasında büyük farklar var. 2025’te bebek ölüm hızı Tunceli’de binde 2,8, Şanlıurfa’da binde 13,7. Beklenen okul süresi Bayburt’ta 18,6 yıl, Şanlıurfa’da 13,8 yıl; beklenen ömür ise Tunceli’de 80,8, Kilis’te 76,1 yıl. Bunlar il ortalamaları, tek bir çocuğun geleceği değil.",
+   "sorular": [
+    [
+     "Türkiye’de bebek ölüm hızı en yüksek il hangisi?",
+     "2025’te Şanlıurfa: bin canlı doğumda 13,7. Türkiye ortalaması 7,8."
+    ],
+    [
+     "En kalabalık ilkokul sınıfları nerede?",
+     "2025-2026’da İstanbul’da: bir sınıfta ortalama 24,6 öğrenci. En az Kars’ta, 9,3."
+    ],
+    [
+     "En uzun ömür hangi ilde?",
+     "2021-2023 dönemine göre Tunceli’de: doğuşta beklenen ömür 80,8 yıl."
+    ]
+   ],
+   "veri_donemi": "2025; okullar 2025-2026, beklenen ömür 2021-2023",
+   "veri_iso": "2021/2026",
+   "ilgi": [
+    "yas",
+    "maas",
+    "doktor"
+   ]
+  },
+  "oda": {
+   "ad": "Çocuğun odası",
+   "baslik": "Çocuğun odası",
+   "kisa": "Oda",
+   "aciklama": "Suluboya bir oda. Bir eşya seçin, para yetmediği için çocuğuna onu sağlayamayan evler silinsin. 2024 verisi, 13 ihtiyaç.",
+   "metin": "Çocuklu 100 evin 23’ünde para, her gün et, tavuk ya da balık içeren bir öğüne yetmiyor. 11’inde ders çalışacak uygun bir yer yok.",
+   "renk": {
+    "z": "#dfe5da",
+    "y": "#2f3437",
+    "s": "#5c6366",
+    "d": "#3f6272",
+    "dy": "#ffffff"
+   },
+   "sinif": "oda",
+   "gonderi": [
+    "Bir odadan eksilenler",
+    "Çocuklu 100 evin 23’ünde para her gün et, tavuk ya da balığa yetmiyor."
+   ],
+   "x": "Türkiye’de 2024’te 7 milyon 39 bin çocuk, her 100 çocuktan 32’si, yoksul sayılıyordu. 15 yaş ve altında çocuğu olan 100 evin 11’i, para yetmediği için evde ders çalışacak uygun bir yer sağlayamıyor.",
+   "kaynakSatiri": "Kaynak: TÜİK, 2024",
+   "gorselJS": "NH.esya('masa')",
+   "seo_baslik": "Türkiye’de kaç çocuk yoksul, neye ulaşamıyor?",
+   "seo_aciklama": "2024’te çocukların %31,9’u yoksul sayılıyordu. Kitap, oyuncak, et, tatil: 13 ihtiyaçta kaç evde para yetmiyor?",
+   "cevap": "2024’te Türkiye’de 7 milyon 39 bin çocuk, çocukların %31,9’u, yoksul sayılıyordu. 15 yaş ve altında çocuğu olan evlerin %23,1’i para yetmediği için her gün et, tavuk ya da balık veremiyor, %22,2’si bir haftalık tatile götüremiyor, %11,2’si evde ders çalışacak uygun bir yer sağlayamıyor.",
+   "sorular": [
+    [
+     "Türkiye’de çocuk yoksulluğu oranı kaç?",
+     "2024’te %31,9: ülkenin ortadaki gelirinin yüzde 60’ından az geliri olan evlerde yaşayan çocuklar."
+    ],
+    [
+     "Kaç evde çocuğun ders çalışacak yeri yok?",
+     "2024’te çocuklu evlerin %11,2’sinde para yetmediği için, %10,3’ünde başka nedenlerle yok."
+    ],
+    [
+     "Bu veriler il il var mı?",
+     "Hayır. Eşya yüzdeleri yalnız ülke geneli için yayımlanıyor. Gelir ve yoksulluk 26 bölge için var."
+    ]
+   ],
+   "veri_donemi": "2024; bölge geliri 2025 araştırması",
+   "veri_iso": "2024/2025",
+   "ilgi": [
+    "ikibebek",
+    "cuzdan",
+    "yas"
+   ]
+  },
+  "sinav": {
+   "ad": "Okul yarışı",
+   "baslik": "Okul yarışı",
+   "kisa": "Okul yarışı",
+   "aciklama": "81 il bir koşu pistinde. Derslik, öğretmen, okul öncesi ve gelir farkı çizgiyi geriye çekiyor; bitişte okulda kalma var.",
+   "metin": "Beş koşulda da en iyi il çizgide olsa, Tunceli 22, Şanlıurfa 95 metre geriden başlıyor. Koşulları açıp kapatın, yarışı başlatın.",
+   "renk": {
+    "z": "#b93420",
+    "y": "#ffffff",
+    "s": "#ffd9d0",
+    "d": "#ffffff",
+    "dy": "#b93420"
+   },
+   "sinif": "snv",
+   "gonderi": [
+    "Aynı okul, ayrı çizgi",
+    "Ortaokulda öğretmen başına Tunceli’de 8, Şanlıurfa’da 17 öğrenci."
+   ],
+   "x": "81 il okul yolunda koşuyor ama aynı çizgiden başlamıyor. Ortaokulda öğretmen başına Tunceli’de 7,6, Şanlıurfa’da 17,2 öğrenci var. Yine de sıra değişebiliyor: Osmaniye 62. başlıyor, 17 yaşta okulda kalmada 4. bitiriyor.",
+   "kaynakSatiri": "Kaynak: MEB ve TÜİK, 2025",
+   "gorselJS": "NH.git(0)",
+   "seo_baslik": "Eğitimde fırsat eşitsizliği: iller nereden başlıyor?",
+   "seo_aciklama": "Derslik ve öğretmen başına öğrenci, okul öncesi ve 17 yaşta okullaşma: 81 il aynı pistte, aynı çizgiden değil.",
+   "cevap": "İller eğitime çok farklı koşullarla başlıyor. 2025-2026’da ilk ve ortaokullarda derslik başına Ardahan’da 11,7, Kilis’te 28,5 öğrenci düşüyor. 17 yaşındakilerin okula kayıtlı olma oranı Çorum’da %82,0, Şanlıurfa’da %42,5. Bitişte sınav başarısı değil, okulda kalma gösteriliyor.",
+   "sorular": [
+    [
+     "Bu yarışta ne ölçülüyor?",
+     "Okulda kalma: 17 yaşındakilerin kaçının okula kayıtlı olduğu ya da okulda geçmesi beklenen yıl. Sınav sonucu değil."
+    ],
+    [
+     "17 yaşında okulda olma oranı en düşük il hangisi?",
+     "2025-2026’da Şanlıurfa: %42,5. Türkiye ortalaması %71,7."
+    ],
+    [
+     "Öğretmen başına en çok öğrenci hangi ilde?",
+     "Ortaokulda Şanlıurfa’da: 17,2. En az Tunceli’de, 7,6."
+    ]
+   ],
+   "veri_donemi": "2025-2026 öğretim yılı; eğitim süresi ve üretim 2025",
+   "veri_iso": "2025/2026",
+   "ilgi": [
+    "ikibebek",
+    "doktor",
+    "merdiven"
+   ]
+  },
+  "ucurum": {
+   "ad": "İki Türkiye",
+   "baslik": "İki Türkiye",
+   "kisa": "İki Türkiye",
+   "aciklama": "İki ili karşı karşıya koyun: kişi başına üretim farkı kadar bir uçurum açılsın. 81 il, 2004–2025, her ile en yakın ülke.",
+   "metin": "İstanbul’da kişi başına üretim Polonya düzeyinde. Şanlıurfa’da bunun dörtte birinden az.",
+   "renk": {
+    "z": "#8fd0ea",
+    "y": "#3a1608",
+    "s": "#5b2a12",
+    "d": "#c2410c",
+    "dy": "#ffffff"
+   },
+   "sinif": "ucr",
+   "gonderi": [
+    "İki yaka, 4,3 kat",
+    "İstanbul’da kişi başına üretim 28.943 dolar, Şanlıurfa’da 6.700."
+   ],
+   "x": "2025’te kişi başına üretim İstanbul’da 28.943 dolar, Şanlıurfa’da 6.700. Aradaki oran 4,3 kat. En yüksek ve en düşük il arasındaki oran 2008’de 6,4 kattı.",
+   "kaynakSatiri": "Kaynak: TÜİK ve Dünya Bankası, 2025",
+   "gorselJS": "",
+   "seo_baslik": "İllerin kişi başı üretimi hangi ülkeye denk?",
+   "seo_aciklama": "81 ilin kişi başına GSYH’si, en yakın ülkeler ve iki il arasındaki oran. TÜİK ve Dünya Bankası, 2004–2025.",
+   "cevap": "2025’te kişi başına gayrisafi yurt içi hasıla İstanbul’da 28.943, Şanlıurfa’da 6.700 dolar: oran 4,3 kat. İstanbul’a en yakın ülke Polonya (28.592 dolar). En yüksek ve en düşük il arasındaki oran 2004–2025 arasında en çok 2008’de, 6,4 kat oldu.",
+   "sorular": [
+    [
+     "Kişi başına üretimi en yüksek il hangisi?",
+     "2025’te İstanbul: 28.943 dolar. Ardından Kocaeli (27.548) ve Ankara (27.407) geliyor."
+    ],
+    [
+     "Kaç il Türkiye ortalamasının üstünde?",
+     "2025’te 11 il. Türkiye ortalaması 18.103 dolar."
+    ],
+    [
+     "Kişi başına üretim, kişinin geliri mi?",
+     "Hayır. İlde üretilen değerin nüfusa bölümü. Kazanç başka ildeki ortaklara ya da çalışanlara gidebilir."
+    ]
+   ],
+   "veri_donemi": "2004–2025",
+   "veri_iso": "2025",
+   "ilgi": [
+    "ilce",
+    "maas",
+    "ekmek"
+   ]
+  },
+  "isik": {
+   "ad": "Gece ışığı",
+   "baslik": "Gece ışığı",
+   "kisa": "Gece ışığı",
+   "aciklama": "Türkiye’nin uzaydan görünen ışığı, 2013–2024. İllerin ışığını tek tek söndürün, ışığı nüfusa bölün.",
+   "metin": "Türkiye’nin en parlak ili İstanbul. Işığı orada yaşayanlara bölünce 81 il içinde son sıraya iniyor.",
+   "renk": {
+    "z": "#07080c",
+    "y": "#fff6df",
+    "s": "#aeb0ba",
+    "d": "#ffd873",
+    "dy": "#1a1405"
+   },
+   "sinif": "isk",
+   "gonderi": [
+    "En parlak il, kişi başı sonuncu",
+    "İstanbul Türkiye ışığının %8,6’sını yayıyor, nüfusun %18,3’ünü barındırıyor."
+   ],
+   "x": "2024’te Türkiye’nin gece ışığının %8,6’sı İstanbul’dan yükseldi. Nüfusun %18,3’ü orada. Işık kişi başına bölününce İstanbul 81 il içinde son sırada. Türkiye’nin ışığı 2013’ten beri 1,9 katına çıktı.",
+   "kaynakSatiri": "Kaynak: VIIRS uydu görüntüleri (EOG, Dünya Bankası), TÜİK, 2024",
+   "gorselJS": "HARITA.kisiKur(false)",
+   "seo_baslik": "Türkiye gece ışığı haritası, 2013–2024",
+   "seo_aciklama": "81 ilin uydudan ölçülen gece ışığı, kişi başına ışık ve 2013’ten beri değişim.",
+   "cevap": "2024’te Türkiye’nin gece ışığının %8,6’sı İstanbul’dan çıktı; nüfusun %18,3’ü orada yaşadığı için kişi başına ışığı 81 il içinde en düşük, Türkiye ortalamasının yarısından az. En parlak 15 il ışığın yarısını yayıyor. Kaynak: VIIRS uydu görüntüleri.",
+   "sorular": [
+    [
+     "Türkiye’nin geceleri en parlak ili hangisi?",
+     "İstanbul: 2024’te ülke ışığının %8,6’sı. Ardından Ankara (%6,5) ve İzmir (%4,9) geliyor."
+    ],
+    [
+     "Türkiye’nin gece ışığı ne kadar arttı?",
+     "VIIRS uydusunun ölçümüne göre 2013’ten 2024’e yaklaşık 1,9 katına çıktı."
+    ],
+    [
+     "Çok ışık zenginlik demek mi?",
+     "Hayır. Sera, fabrika, yol ve maden de parlar; az kişinin yaşadığı yerde kişi başına ışık yüksek çıkar."
+    ]
+   ],
+   "veri_donemi": "2013–2024",
+   "veri_iso": "2024",
+   "ilgi": [
+    "santral",
+    "nufus",
+    "ilce"
+   ]
+  },
+  "mahalle": {
+   "ad": "Aynı şehir, iki mahalle",
+   "baslik": "Aynı şehir, iki mahalle",
+   "kisa": "İki mahalle",
+   "aciklama": "İstanbul, Ankara ya da İzmir planını sürükleyin; kâğıt birbirine en uzak iki komşunun sınırından yırtılsın.",
+   "metin": "Şişli’de yan yana iki mahalle: birinde 1.000 kişiye 74 yardım alan hane düşüyor, ötekinde 2. Planı sürükleyin, yakınınızdaki sınırı bulun.",
+   "renk": {
+    "z": "#fbf7ec",
+    "y": "#101d3f",
+    "s": "#525c78",
+    "d": "#1f45c4",
+    "dy": "#ffffff"
+   },
+   "sinif": "mhl",
+   "gonderi": [
+    "Bir sınır, 36 kat fark",
+    "Kuştepe’de 1.000 kişiye 74 yardım alan hane düşüyor, bitişiğindeki Merkez’de 2."
+   ],
+   "x": "Şişli’de Kuştepe ile Merkez mahalleleri yan yana. 2025’te Kuştepe’de 1.000 kişiye 74 yardım alan hane düştü, Merkez’de 2. Aradaki sınır 380 metre.",
+   "kaynakSatiri": "Kaynak: İBB Açık Veri, TÜİK, 2025; sınırlar OpenStreetMap",
+   "gorselJS": "",
+   "seo_baslik": "İstanbul mahalleleri yan yana karşılaştırma",
+   "seo_aciklama": "İstanbul, Ankara ve İzmir’de komşu mahalleler: yardım, çocuk payı, yoğunluk, nüfus artışı. Ayrıca 973 ilçe.",
+   "cevap": "2025’te Şişli’nin Kuştepe mahallesinde 1.000 kişiye 74,3 belediye yardımı alan hane düştü, bitişiğindeki Merkez mahallesinde 2,0: oran yaklaşık 36 kat. İki mahallenin ortak sınırı 380 metre kadar. Kaynak: İstanbul Büyükşehir Belediyesi ve TÜİK.",
+   "sorular": [
+    [
+     "İstanbul’da yardım alan hane payı en farklı komşu mahalleler hangileri?",
+     "2025’te Şişli’de Kuştepe (1.000 kişide 74,3 hane) ile Merkez (2,0)."
+    ],
+    [
+     "İzmir’de çocuk payı en farklı komşular hangileri?",
+     "Bornova’da Kazımdirik (%13,7) ile Yunus Emre (%33,8). Pay, 18 yaş altı nüfusun payı, 2025."
+    ],
+    [
+     "Harita bütün Türkiye’yi gösteriyor mu?",
+     "Mahalleler İstanbul, Ankara ve İzmir için var. 81 ilin tamamında komşu ilçeler karşılaştırılıyor."
+    ]
+   ],
+   "veri_donemi": "2025; sosyoekonomik puan 2016; gelişmişlik sırası 2022",
+   "veri_iso": "2025",
+   "ilgi": [
+    "istanbul",
+    "kira",
+    "ilce"
+   ]
+  },
+  "katlar": {
+   "ad": "Asansör",
+   "baslik": "973 katlı asansör",
+   "kisa": "Asansör",
+   "aciklama": "973 ilçe bir binanın katları olsaydı? Düğmeye basın, asansörün kapısı o ilçede açılsın.",
+   "metin": "Erzurum’da Tekman 5. katta, Yakutiye 912. katta. İlinizi seçin, asansörle ilçeleri arasında gidip gelin.",
+   "renk": {
+    "z": "#f6ead2",
+    "y": "#2a0f14",
+    "s": "#6a4b43",
+    "d": "#8c1626",
+    "dy": "#fff8e8"
+   },
+   "sinif": "kat",
+   "gonderi": [
+    "Bir şehirde 907 kat",
+    "Erzurum’da Tekman 973 katın 5.’sinde, Yakutiye 912.’sinde."
+   ],
+   "x": "973 ilçe bir binanın katları olsaydı: Erzurum’da Tekman 5. katta, Yakutiye 912. katta olurdu. İstanbul’un en alt katı bile 791. İlçeniz kaçıncı katta?",
+   "kaynakSatiri": "Kaynak: Sanayi ve Teknoloji Bakanlığı, SEGE 2022; TÜİK, 2025",
+   "gorselJS": "",
+   "seo_baslik": "İlçeler kaçıncı sırada? 973 katlı asansör",
+   "seo_aciklama": "973 ilçenin gelişmişlik sırası, üniversite mezunu payı ve ortanca yaşı bir binanın katlarında.",
+   "cevap": "2022 gelişmişlik sıralamasında 973 ilçenin birincisi Şişli, sonuncusu Harran. İl içindeki en büyük fark Erzurum’da: Yakutiye 62., Tekman 969. sırada, arada 907 sıra var. En küçük fark 182 sırayla İstanbul’da.",
+   "sorular": [
+    [
+     "İlçeleri arasındaki fark en büyük il hangisi?",
+     "2022 sıralamasında Erzurum: Yakutiye (62.) ile Tekman (969.) arasında 907 sıra var."
+    ],
+    [
+     "Üniversite bitirenlerin payı en yüksek ilçe hangisi?",
+     "Ankara’da Çankaya: 2025’te 25 yaş ve üstünün %64,5’i. Yüksekokullar da içinde."
+    ],
+    [
+     "İstanbul’un sıralamada en alttaki ilçesi hangisi?",
+     "Sultanbeyli, 973 ilçe içinde 183. sırada."
+    ]
+   ],
+   "veri_donemi": "gelişmişlik sırası 2022; nüfus, yaş ve eğitim 2025",
+   "veri_iso": "2025",
+   "ilgi": [
+    "ilce",
+    "yas",
+    "maas"
+   ]
+  },
+  "veren": {
+   "ad": "Veren, alan",
+   "baslik": "Veren, alan",
+   "kisa": "Vergi",
+   "aciklama": "Hangi ilde ne kadar vergi toplanıyor, ne kadar harcama yazılıyor? Vanayı çevirin, para havuza insin, illere aksın.",
+   "metin": "2025’te toplanan verginin %51’i İstanbul’da yazıldı. Vanayı çevirin, damlalar havuza insin, oradan illere aksın.",
+   "renk": {
+    "z": "#05343a",
+    "y": "#eef8f3",
+    "s": "#b6d3cd",
+    "d": "#ff8b26",
+    "dy": "#062f34"
+   },
+   "sinif": "vrn",
+   "gonderi": [
+    "Vergi hangi kapıdan giriyor?",
+    "Akaryakıt vergisinin %96’sı iki ilde yazılıyor: İstanbul ve Kocaeli."
+   ],
+   "x": "2025’te toplanan verginin %51’i İstanbul’da yazıldı, harcamanın %4’ü. Akaryakıt ÖTV’sinin %96’sı iki ilden geçti. Çünkü vergi tüketildiği yerde değil, şirketin, gümrüğün, rafinerinin olduğu yerde yazılıyor.",
+   "kaynakSatiri": "Kaynak: Hazine ve Maliye Bakanlığı Muhasebat, 2025",
+   "gorselJS": "HARITA.vana(.3)",
+   "seo_baslik": "En çok vergi hangi ilde toplanıyor?",
+   "seo_aciklama": "81 ilde toplanan vergi, yazılan bütçe harcaması ve kişi başına tutarlar, 2007-2025. Vergi neden birkaç ilde yazılıyor?",
+   "cevap": "En çok vergi İstanbul’da toplanıyor: 2025’te 5,61 trilyon TL, ülke toplamının %50,8’i. Ardından Ankara (%10,4), Kocaeli (%8,9) ve İzmir (%8,6) geliyor. Vergi ödendiği yerde yazıldığı için şirket merkezi, gümrük ve rafineri olan iller öne çıkıyor.",
+   "sorular": [
+    [
+     "Kişi başına en çok vergi hangi ilde yazılıyor?",
+     "2025’te Kocaeli’de: yaklaşık 457 bin TL. Gümrük ve rafineri vergileri bu ilde yazıldığı için sayı yüksek."
+    ],
+    [
+     "En çok bütçe harcaması kişi başına hangi ilde?",
+     "2025’te Tunceli’de, yaklaşık 245 bin 500 TL. En düşük İstanbul’da, yaklaşık 40 bin TL."
+    ],
+    [
+     "Bütçe harcamasının tamamı illere dağıtılıyor mu?",
+     "Hayır. 2025’te harcamanın %60’ı bakanlıkların merkez birimlerinden çıktı ve tablolarda illere bölünmüyor."
+    ]
+   ],
+   "veri_donemi": "2007-2025",
+   "veri_iso": "2007/2025",
+   "ilgi": [
+    "borc",
+    "maas",
+    "ilce"
+   ]
+  },
+  "yardim": {
+   "ad": "Yardım alan haneler",
+   "baslik": "Yardım alan haneler",
+   "kisa": "Sosyal yardım",
+   "aciklama": "100 hanelik bir sokakta yürüyün: ilinizde kaç hane sosyal yardım alıyor? 81 il, sosyal yardım ve genel sağlık sigortası.",
+   "metin": "2023’te Türkiye’de 100 haneden 19’u sosyal yardım aldı, Şırnak’ta 67’si. Sokakta yürüyün, ışıklar yansın.",
+   "renk": {
+    "z": "#6d6483",
+    "y": "#fff6e6",
+    "s": "#e6dcea",
+    "d": "#ffc766",
+    "dy": "#332b40"
+   },
+   "sinif": "yrd",
+   "gonderi": [
+    "100 haneli bir sokak",
+    "10 ilde hanelerin yarısından çoğu 2023’te sosyal yardım aldı."
+   ],
+   "x": "2023’te Türkiye’de 100 haneden 19’u sosyal yardım aldı. Şırnak’ta 67, Ağrı ve Hakkari’de 61, Bilecik’te 8. On ilde yardım alan hane, almayandan çoktu.",
+   "kaynakSatiri": "Kaynak: Aile ve Sosyal Hizmetler Bakanlığı, TÜİK, 2023",
+   "gorselJS": "HARITA.sec(73,false);HARITA.yuru(100)",
+   "seo_baslik": "Hangi ilde kaç hane sosyal yardım alıyor?",
+   "seo_aciklama": "81 ilde sosyal yardım alan hane sayısı ve oranı, 2023 ve 2024. Genel sağlık sigortasına kayıtlı kişiler, 2012-2025.",
+   "cevap": "2023’te Türkiye’de 4.989.456 hane sosyal yardım aldı, yaklaşık her 100 haneden 19’u. Oran en yüksek Şırnak’ta (100 hanede 67), en düşük Bilecik’te (8). 2025’te ülke sayısı 3.991.766 haneydi.",
+   "sorular": [
+    [
+     "Sosyal yardım alan hane oranı en yüksek iller hangileri?",
+     "2023’te Şırnak (67), Ağrı (61), Hakkari (61), Şanlıurfa (60) ve Van (59). Sayılar 100 hanede kaç hane olduğunu gösterir."
+    ],
+    [
+     "Genel sağlık sigortası primini kaç kişi için devlet ödüyor?",
+     "SGK’ya göre 2025 sonunda 5.651.808 kişi için. 2019 sonunda bu sayı 9.080.521 idi."
+    ],
+    [
+     "İl il 65 yaş aylığı alan sayısı var mı?",
+     "İl düzeyinde yayımlanmış bir sayı bulunamadı. Ülke genelinde 2023’te 812.694 kişi alıyordu."
+    ]
+   ],
+   "veri_donemi": "hane 2023 ve 2024’ün ilk 9 ayı; sağlık sigortası 2012-2025",
+   "veri_iso": "2012/2025",
+   "ilgi": [
+    "apartman",
+    "maas",
+    "isinma"
+   ]
+  },
+  "kayitdisi": {
+   "ad": "Sigortasız",
+   "baslik": "Sigortasız",
+   "kisa": "Sigortasız",
+   "aciklama": "Çekmecede 100 çalışanın kartı var, kaçında sigorta damgası yok? Bölge bölge ve yıl yıl kayıt dışı çalışma.",
+   "metin": "2025’te her 100 çalışandan 26’sı sigortasızdı, tarımda 82’si. Kartları ayırın, damgasız olanı çevirip arkasını okuyun.",
+   "renk": {
+    "z": "#3d4e47",
+    "y": "#fbf3df",
+    "s": "#dfe5d5",
+    "d": "#f3e8cd",
+    "dy": "#a81f28"
+   },
+   "sinif": "kyd",
+   "gonderi": [
+    "Damgasız kaç kart var?",
+    "Tarımda çalışan her 100 kişiden 82’si sigortasız."
+   ],
+   "x": "2025’te 8 milyon 322 bin kişi sigortasız çalıştı. Her 100 çalışandan 26’sı, tarımda 82’si. Yeni sigortalı bir işçi emekli aylığı için en az 7.200 prim günü biriktirmek zorunda, bildirilmeyen gün sayılmıyor.",
+   "kaynakSatiri": "Kaynak: TÜİK Hanehalkı İşgücü Araştırması, 2025; SGK, 2021",
+   "gorselJS": "HARITA.kart(26.45)",
+   "seo_baslik": "Türkiye’de kaç kişi sigortasız çalışıyor?",
+   "seo_aciklama": "Kayıt dışı istihdam: 26 bölge 2009-2021, kadın, erkek, tarım ve iş kolu ayrımıyla. Ülke geneli 2025’e kadar.",
+   "cevap": "2025’te 8 milyon 322 bin kişi, yani her 100 çalışandan yaklaşık 26’sı sigortasız çalıştı. Oran kadınlarda %30,7, erkeklerde %23,0, tarımda %82. Bölge verisi 2021’de bitiyor: en düşük İstanbul (%14), en yüksek Ağrı, Kars, Iğdır ve Ardahan bölgesi (%65).",
+   "sorular": [
+    [
+     "Kayıt dışı istihdam en çok hangi bölgede?",
+     "2021’de Ağrı, Kars, Iğdır ve Ardahan bölgesinde: her 100 çalışandan 65’i. İl il veri yayımlanmıyor."
+    ],
+    [
+     "Sigortasız çalışan geçmiş günleri için ne yapabilir?",
+     "5510 sayılı Kanun’un 86. maddesine göre, çalıştığı yılın sonundan başlayarak beş yıl içinde iş mahkemesine başvurabilir."
+    ],
+    [
+     "Tarımda sigortasız çalışma oranı kaç?",
+     "2025’te %82, tarım dışında %16."
+    ]
+   ],
+   "veri_donemi": "bölgeler 2009-2021; Türkiye 2014-2025",
+   "veri_iso": "2009/2025",
+   "ilgi": [
+    "isci",
+    "mevsimlik",
+    "kadin"
+   ]
+  },
+  "pasta": {
+   "ad": "Pasta",
+   "baslik": "Pastayı siz bölün",
+   "kisa": "Pasta",
+   "aciklama": "Ülkenin geliri bir pasta, sofrada beş kişi. Kesikleri sürükleyip adil bulduğunuz gibi bölün, sonra gerçek payları görün. 26 bölge, 2006–2026.",
+   "metin": "Dört kesiği sürükleyin, pastayı beş kişiye bölün. Gerçekte geliri en yüksek beşte bir pastanın %47,6’sını, en düşük beşte bir %6,3’ünü alıyor.",
+   "renk": {
+    "z": "#8fb8e6",
+    "y": "#17294d",
+    "s": "#2c4470",
+    "d": "#c41e3a",
+    "dy": "#ffffff"
+   },
+   "sinif": "pst",
+   "gonderi": [
+    "Pastayı siz bölün",
+    "Beş kişiden biri pastanın %47,6’sını alıyor, bir başkası %6,3’ünü."
+   ],
+   "x": "Türkiye’nin geliri bir pasta olsa ve sofrada beş kişi otursa, biri pastanın %47,6’sını alıyor, bir başkasına %6,3’ü kalıyor. Kesikleri siz sürükleyin, sonra gerçek payları görün.",
+   "kaynakSatiri": "Kaynak: TÜİK, Gelir Dağılımı İstatistikleri, 2026",
+   "gorselJS": "NH.modSec('gercek')",
+   "seo_baslik": "Türkiye’de gelir nasıl paylaşılıyor?",
+   "seo_aciklama": "Geliri en yüksek ve en düşük beşte birin payı, P80/P20 ve Gini. Türkiye 2006–2026, 26 bölge 2014–2026.",
+   "cevap": "2026 araştırmasına göre nüfusun geliri en yüksek beşte biri toplam gelirin %47,6’sını, en düşük beşte biri %6,3’ünü alıyor. Aradaki oran 7,5 kat; 2006’da 9,6 kattı. Gelirler 2025 yılının.",
+   "sorular": [
+    [
+     "Gelir dağılımının en eşitsiz olduğu bölge hangisi?",
+     "2026 araştırmasında son beşte birin payı en yüksek Antalya, Isparta ve Burdur bölgesinde: %52,5."
+    ],
+    [
+     "Gini katsayısı kaç?",
+     "2026 araştırmasında 0,407. 2006’da 0,428’di. 0 tam eşitliği, 1 tam eşitsizliği gösteriyor."
+    ],
+    [
+     "Gelir dağılımı il il yayımlanıyor mu?",
+     "Hayır. En küçük düzey 26 bölge; haritada bir ile basınca o ilin bölgesi açılıyor."
+    ]
+   ],
+   "veri_donemi": "2006–2026 araştırmaları (gelirler bir önceki yılın)",
+   "veri_iso": "2006/2026",
+   "ilgi": [
+    "merdiven",
+    "ucurum",
+    "maas"
+   ]
+  },
+  "merdiven": {
+   "ad": "Merdiven",
+   "baslik": "Gelir merdiveni",
+   "kisa": "Merdiven",
+   "aciklama": "Hanenizin aylık gelirini yazın, on basamaklı gelir merdiveninde yerinizi görün. Bölge değişince aynı gelirin basamağı da değişiyor.",
+   "metin": "Hanenizin gelirini yazın, on basamakta yerinizi görün. İki asgari ücretle geçinen dört kişilik bir aile Ankara’da 1., Van’ın bölgesinde 6. basamakta.",
+   "renk": {
+    "z": "#1b2660",
+    "y": "#fdf3dc",
+    "s": "#c3cced",
+    "d": "#ffc53d",
+    "dy": "#1a1c33"
+   },
+   "sinif": "mdv",
+   "gonderi": [
+    "Kaçıncı basamaktasınız?",
+    "İki asgari ücret, dört kişi: Ankara’da 1. basamak, Van’ın bölgesinde 6."
+   ],
+   "x": "İki asgari ücretle geçinen, iki küçük çocuklu dört kişilik bir aile, on basamaklı gelir merdiveninde Türkiye’de 3. basamakta. Aynı aile Ankara’da 1., Van’ın içinde olduğu bölgede 6. basamakta.",
+   "kaynakSatiri": "Kaynak: TÜİK, Gelir Dağılımı İstatistikleri, 2026",
+   "gorselJS": "NH.gir(56151,2,2)",
+   "seo_baslik": "Gelirim Türkiye’de yüzde kaçlık dilimde?",
+   "seo_aciklama": "Hane gelirinizi ve kişi sayısını yazın, on gelir basamağından hangisinde olduğunuzu Türkiye ve 26 bölge için görün.",
+   "cevap": "Kasım 2026 parasıyla iki yetişkin ve iki küçük çocuklu bir hane, ayda yaklaşık 89 bin lirayla merdivenin ortasını, 216 bin lirayla son basamağı buluyor. Yaklaşık 40 bin liranın altı ilk basamak. Hesap TÜİK’in 2026 araştırmasına dayanıyor; basamaklar 2025 gelirleriyle kuruldu ve tüketici fiyatlarıyla bugüne taşındı.",
+   "sorular": [
+    [
+     "Tek başına yaşayan ve asgari ücret alan kişi kaçıncı basamakta?",
+     "Net 28.075 lirayla Türkiye merdiveninde 3. basamakta. Ankara’da 2., Van’ın içinde olduğu bölgede 7. basamağa denk geliyor."
+    ],
+    [
+     "Son onda birin geliri ilk onda birin kaç katı?",
+     "2026 araştırmasında 13,1 katı. 2006’da 17,8 katıydı."
+    ],
+    [
+     "Yazdığım gelir kaydediliyor mu?",
+     "Hayır. Hesap tarayıcınızda yapılıyor, gelir hiçbir yere gönderilmiyor."
+    ]
+   ],
+   "veri_donemi": "2026 araştırması (2025 gelirleri), Kasım 2026 fiyatları",
+   "veri_iso": "2026",
+   "ilgi": [
+    "pasta",
+    "maas",
+    "aysonu"
+   ]
+  },
+  "cuzdan": {
+   "ad": "Kadının cüzdanı",
+   "baslik": "Kadının cüzdanı",
+   "kisa": "Kadının cüzdanı",
+   "aciklama": "Fermuarı çekin: bir gözde kadının, öteki gözde erkeğin payı. Kazanç, istihdam, ücretsiz aile işçiliği ve ev işi; 26 bölge.",
+   "metin": "Fermuarı çekin, paralar tek tek dizilsin. Erkek 100 lira kazanırken kadın 77 lira kazanıyor, ev işine ise dört katı zaman ayırıyor.",
+   "renk": {
+    "z": "#a5562a",
+    "y": "#fff6dd",
+    "s": "#fbe3bb",
+    "d": "#17694c",
+    "dy": "#ffffff"
+   },
+   "sinif": "czd",
+   "gonderi": [
+    "Kadının cüzdanı",
+    "Erkek 100 lira kazanırken kadın 77 lira kazanıyor."
+   ],
+   "x": "Erkek esas işinden 100 lira kazanırken kadın 77 lira kazanıyor. Ev işinde tersi: kadınlar günde 3 saat 47 dakika, erkekler 56 dakika ayırıyor.",
+   "kaynakSatiri": "Kaynak: TÜİK, 2025 ve 2026",
+   "gorselJS": "NH.ac();new Promise(r=>setTimeout(r,4500))",
+   "seo_baslik": "Kadınlar erkeklerden ne kadar az kazanıyor?",
+   "seo_aciklama": "Kadın ve erkeğin kazancı, istihdam oranı, ücretsiz aile işçiliği ve ev işi süresi. Eğitim, meslek ve 26 bölge.",
+   "cevap": "2026 araştırmasına göre erkeğin esas işinden 100 lira kazandığı yerde kadın 77 lira kazanıyor; tam ve yarı zamanlı çalışanlar birlikte. 2025’te 15 yaş ve üstü kadınların %32,1’inin, erkeklerin %66,4’ünün bir işi vardı. Kadınlar ev ve aile bakımına günde 3 saat 47 dakika, erkekler 56 dakika ayırıyor.",
+   "sorular": [
+    [
+     "Kadın istihdamı en düşük ve en yüksek hangi bölgede?",
+     "2025’te en düşük Van, Muş, Bitlis ve Hakkâri bölgesinde (%20,1), en yüksek Antalya, Isparta ve Burdur bölgesinde (%40,0)."
+    ],
+    [
+     "Üniversite mezunlarında kazanç farkı kapanıyor mu?",
+     "Kapanmıyor. 2026 araştırmasında yükseköğretim mezunu erkeğin 100 lirasına karşı kadın 73 lira kazanıyor."
+    ],
+    [
+     "Kaç kadın ücretsiz aile işçisi?",
+     "2025’te çalışan kadınların %15,1’i. Ağrı, Kars, Iğdır ve Ardahan bölgesinde %51,3."
+    ]
+   ],
+   "veri_donemi": "kazanç 2006–2026, işgücü 2014–2025, zaman kullanımı 2025",
+   "veri_iso": "2006/2026",
+   "ilgi": [
+    "kayitdisi",
+    "emek",
+    "kadin"
+   ]
+  }
+ }
+}

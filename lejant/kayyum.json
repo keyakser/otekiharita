@@ -1,0 +1,25 @@
+{
+ "leg": ["Dairenin rengi","Circle color"],
+ "grup": [
+  {"b":["Dairenin boyu","Circle size"],"o":[
+   ["<svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\" aria-hidden=\"true\"><circle cx=\"5.1\" cy=\"5.1\" r=\"3.6\" fill=\"#8d809b\" stroke=\"#fff\"/></svg>","",["Belde","Town"]],
+   ["<svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><circle cx=\"6.2\" cy=\"6.2\" r=\"4.7\" fill=\"#8d809b\" stroke=\"#fff\"/></svg>","",["İlçe","District"]],
+   ["<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"6.5\" fill=\"#8d809b\" stroke=\"#fff\"/></svg>","",["İl","Province"]],
+   ["<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><circle cx=\"9.8\" cy=\"9.8\" r=\"8.3\" fill=\"#8d809b\" stroke=\"#fff\"/></svg>","",["Büyükşehir","Metropolitan"]]]},
+  {"b":["İldeki kayıt sayısı","Records in the province"],"ne":"#tur [data-v=\"kayyum\"][aria-pressed=true]","o":[
+   ["kare","#efe5f6",["1–2","1–2"]],
+   ["kare","#e0cdec",["3–7","3–7"]],
+   ["kare","#cdb0e0",["8–14","8–14"]],
+   ["kare","#b892d2",["15 ve üstü","15 or more"]]]},
+  {"b":["İldeki kayıt sayısı","Records in the province"],"ne":"#tur [data-v=\"suren\"][aria-pressed=true]","o":[
+   ["kare","#efe5f6",["1–2","1–2"]]]},
+  {"b":["İldeki kayıt sayısı","Records in the province"],"ne":"#tur [data-v=\"mazbata\"][aria-pressed=true]","o":[
+   ["kare","#fbeedd",["1–2","1–2"]],
+   ["kare","#f6dcb8",["3–7","3–7"]]]},
+  {"b":["İldeki kayıt sayısı","Records in the province"],"ne":"#tur [data-v=\"vekil-secim\"][aria-pressed=true]","o":[
+   ["kare","#e2efef",["1–2","1–2"]],
+   ["kare","#c8e0e2",["3–7","3–7"]],
+   ["kare","#a5ccd0",["8–14","8–14"]],
+   ["kare","#7fb3b9",["15 ve üstü","15 or more"]]]}
+ ]
+}

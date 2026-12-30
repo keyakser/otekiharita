@@ -1,0 +1,30 @@
+/* karşılama, üst araçlar, unvan ve madalya, telefon menüsü */
+#arac{display:flex;gap:6px}#arac button{width:36px;height:36px;border-radius:50%;border:1px solid #8d6f38;background:var(--cukur);display:grid;place-items:center;padding:0}#arac button:hover{background:#ffffff1c}#arac svg{width:22px;height:22px;fill:none;stroke:#efe3c8;stroke-width:1.800;stroke-linecap:round;stroke-linejoin:round}
+#karsila{position:fixed;z-index:24;left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 140px);overflow:auto;padding:22px 24px}#karsila[hidden]{display:none}#karsila h2{margin:0 34px 6px 0;font-size:28px}#karsila h3{margin:14px 0 8px}#karsila p{margin:0 0 6px;font-size:17px}#karsila .not{font-size:15px;margin:14px 0}
+.soru{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}.soru .dgm{display:flex;align-items:center;gap:10px;text-align:left;height:auto;min-height:52px;padding:7px 12px;border-radius:8px;white-space:normal;line-height:1.200}.soru .mad{width:34px;height:34px;flex:none}.soru .ikon{width:20px;height:20px}
+#karsila .kap{position:absolute;top:12px;right:12px}
+.unvan{margin:2px 0 0}.unvan b{font-family:'Alegreya SC',serif;font-size:19px;color:var(--altin-ac,#f0cf8a)}.unvan button{color:inherit;opacity:.85;text-decoration:underline;text-underline-offset:3px;font-size:14px;text-align:left}
+.mdl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.mdl button{display:flex;gap:9px;align-items:center;text-align:left;padding:5px;border-radius:6px;line-height:1.150;font-size:14px}.mdl button:hover{background:#ffffff12}.mdl i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 16px 'Alegreya SC',serif;font-style:normal;color:#2a1b06;box-shadow:inset 0 0 0 2px #0000002e}.mdl .m1{background:#e6bf62}.mdl .m2{background:#c5ccd6}.mdl .m3{background:#c98a5a}.mdl b{display:block;color:#f3e2b8}
+.yirmi{display:flex;flex-wrap:wrap;gap:4px;align-items:flex-end}.yirmi svg{width:13px;height:28px;fill:var(--r)}.yirmi+.not i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 6px}
+.yapi{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0}.yapi b{color:#f3e2b8}
+#lejant .rs{position:relative}#lejant .ort{position:absolute;top:-4px;bottom:-4px;width:3px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px #101c2f}#lejant .ortY{display:block;margin-top:2px}
+#mercek .liste h4{margin:10px 12px 4px;font:600 13px 'Alegreya Sans',sans-serif;color:#b9c4d6}#mercek .liste li .tah{float:right;font-size:11px;font-style:normal;opacity:.7;margin-left:6px}
+#araSonuc .bos{padding:12px 14px;margin:0;font-size:15px}
+#menu .yalnizMobil{display:none}
+@media(min-width:701px) and (max-width:1560px){.panelAcik #menu{left:116px;right:512px;transform:none;overflow-x:auto;scrollbar-width:thin}.panelAcik #menu button{flex:none}}
+@media(min-width:701px){body:has(#mercek .liste) #menu{left:388px!important;transform:none}body:has(#mercek .liste):not(.panelAcik) #menu{right:130px;overflow-x:auto;width:fit-content}body:has(#mercek .liste) #menu button{flex:none}}
+@media(max-width:1000px){#arac button{width:32px;height:32px}}
+@media(max-width:700px){#arac{display:none}.soru{grid-template-columns:1fr}.soru .dgm{min-height:44px}#karsila{padding:16px 16px;top:46%}#karsila h2{font-size:24px}
+ #menu .yalnizMobil{display:block}#menu .ikinci{display:none}.menuAcik #menu{z-index:27;flex-wrap:wrap;justify-content:flex-start;overflow:visible}.menuAcik #menu .ikinci{display:block;order:-1;flex:1 0 30%;text-align:left}#menu button{padding:0 10px}}
+#menu .ikm{display:none}
+.tb.uzun{overflow:auto;max-height:calc(100dvh - 250px)}#sirT td:first-child{position:sticky;left:0;background:#0d1828}#sirT th:first-child{left:0;z-index:2}
+#harita:focus-visible{outline:2px solid var(--sari);outline-offset:-3px}
+#atif{position:fixed;z-index:9;right:14px;bottom:1px;margin:0;font-size:12px;line-height:14px;color:#dfe5ee;text-shadow:0 0 3px #0a1220,0 0 3px #0a1220}#atif a{color:inherit}.parsomen #atif{color:#3d2411;text-shadow:0 0 3px #f1e3bf,0 0 3px #f1e3bf}
+@media(min-width:701px){#mini,#detay{bottom:20px}}
+@media(max-width:700px){#atif{right:auto;left:8px;top:60px;bottom:auto;font-size:11px}.mercekAcik #atif,.hikayede #atif{display:none}.menuAcik #menu .ikm{display:block;order:-1;flex:1 0 45%;text-align:left}}
+@media(max-width:1600px){#verim button:nth-child(n+5){display:none}}@media(max-width:1430px){#verim button:nth-child(n+4){display:none}}@media(max-width:1270px){#verim button:nth-child(n+3){display:none}}@media(max-width:1130px){#verim button:nth-child(n+2){display:none}}
+@media(min-width:900px){#ekranIc .cb{grid-template-columns:minmax(0,14.5em) minmax(0,1fr) auto}}
+.pyl{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px 0 9px;border-radius:18px;border:1px solid #b98f48;background:#101c2f;color:#f3e2b8;font-weight:700;font-size:15px}.pyl:hover{background:#263c62}.pyl svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.900;stroke-linecap:round;stroke-linejoin:round}
+.pyl.ust{position:absolute;top:10px;right:52px}#detay header h2{padding-right:146px}#hikaye .ic>.not:first-child{padding-right:146px}#lejant .pyl{float:right;margin:4px 0 0 10px}#lejant::after{content:'';display:block;clear:both}#ekranPay{margin-left:auto}#ekranPay .pyl{min-height:44px;border-radius:22px;padding:0 17px 0 13px}
+@media(max-width:700px){#ekranPay .pyl{padding:0 11px}#ekranPay .pyl span{display:none}}
+#detay header h2.uzunAd{font-size:23px;line-height:1.35}

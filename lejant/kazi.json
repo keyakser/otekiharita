@@ -1,0 +1,80 @@
+{
+ "leg": [
+  "İşaretin biçimi",
+  "Shape"
+ ],
+ "cip": [
+  "İşaretin rengi",
+  "Color"
+ ],
+ "grup": [
+  {
+   "o": [
+    [
+     "<svg width=\"24\" height=\"20\" viewBox=\"0 0 24 20\"><path d=\"M2.0 16.0Q6.0 4.0 9.6 4.0H14.4Q18.0 4.0 22.0 16.0Z\" fill=\"#fff6ec\" stroke=\"#7a3315\" stroke-width=\"1.4\"/></svg>",
+     "",
+     [
+      "Büyüğü: öyküsü yazılı",
+      "Larger: with a story"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "İldeki yer sayısı",
+    "Sites in the province"
+   ],
+   "o": [
+    [
+     "kare",
+     "#f3d3b0",
+     [
+      "Yok",
+      "None"
+     ]
+    ],
+    [
+     "kare",
+     "#eec59c",
+     [
+      "1–7",
+      "1–7"
+     ]
+    ],
+    [
+     "kare",
+     "#e8b688",
+     [
+      "8–19",
+      "8–19"
+     ]
+    ],
+    [
+     "kare",
+     "#e0a472",
+     [
+      "20–39",
+      "20–39"
+     ]
+    ],
+    [
+     "kare",
+     "#d6925e",
+     [
+      "40–79",
+      "40–79"
+     ]
+    ],
+    [
+     "kare",
+     "#ca804c",
+     [
+      "80 ve üstü",
+      "80 or more"
+     ]
+    ]
+   ]
+  }
+ ]
+}

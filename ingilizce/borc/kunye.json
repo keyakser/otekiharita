@@ -1,0 +1,21 @@
+{
+ "ad": "Debt map of Turkey",
+ "baslik": "Debt map of Turkey",
+ "kisa": "Debt",
+ "aciklama": "Non-performing consumer loan debt in 81 provinces, 2007 to 2026. Debt enforcement files and published companies with tax debt.",
+ "metin": "Excluding credit cards, the share of consumer loans that are non-performing was 4.8% in September 2026. This is the highest rate since 2007. In Mardin it is 13.8%.",
+ "seo_baslik": "Turkey household debt map by province",
+ "seo_aciklama": "Non-performing consumer loans were 4.8% in September 2026, highest in Mardin. Debt and enforcement data by province.",
+ "cevap": "In September 2026, 4.8% of consumer loans (excluding credit cards) were non-performing: 13.8% in Mardin, 12.8% in Şırnak and 12.4% in Diyarbakır. 4.54 million people have a consumer loan or card debt in legal proceedings. Sources: BDDK and the Banks Association Risk Center.",
+ "sorular": [
+  [
+   "Which province has the highest share of bad loans?",
+   "Mardin, with 13.8% in September 2026."
+  ],
+  [
+   "How many enforcement files are pending in Turkey?",
+   "24.1 million at the end of 2025. One person can have more than one file."
+  ]
+ ],
+ "veri_donemi": "2007–September 2026"
+}

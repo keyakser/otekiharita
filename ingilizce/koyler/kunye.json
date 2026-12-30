@@ -1,0 +1,21 @@
+{
+ "ad": "Emptying villages",
+ "baslik": "Emptying villages",
+ "kisa": "Villages",
+ "aciklama": "How has the population of 35,000 villages changed since 1965? Each light is a village.",
+ "metin": "The population of 35,000 villages, from 1965 to today. Of 29,614 villages that can be compared, 16,334 have lost half or more of their population. Search for your village.",
+ "seo_baslik": "Emptying villages in Turkey: map since 1965",
+ "seo_aciklama": "16,334 Turkish villages lost half or more of their people between 1965 and 2025. Village-by-village map, TurkStat data.",
+ "cevap": "Of 29,614 villages that can be compared between 1965 and 2025, 24,517 shrank and 16,334 lost half or more of their population. The steepest falls are in Tunceli (75.2%), Kırşehir (74.6%) and Sivas (74.0%). Source: TurkStat.",
+ "sorular": [
+  [
+   "Which province’s villages emptied most?",
+   "Tunceli. The population of its villages fell by 75.2% between 1965 and 2025."
+  ],
+  [
+   "How many villages lost half their population?",
+   "16,334 of the 29,614 villages that can be compared lost half or more."
+  ]
+ ],
+ "veri_donemi": "1965–2025"
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Vanished green</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#f6f9ef;--zemin:#e3ebd6;--ton:#d2dfbf;--yazi:#17220f;--ikincil:#485840;--cizgi:#b3c59c;--vurgu:#c3241b;--deniz:#b7ced5;--baslik:"Funnel Display",sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(42px,3.9vw,60px);letter-spacing:-.035em;line-height:.98}.ayrinti h2{font-size:34px;letter-spacing:-.02em}.alt h2{letter-spacing:-.02em}.buyuk{font-size:62px;letter-spacing:-.03em}.buyuk small{font-size:.45em;letter-spacing:0}.ks{position:relative;overflow:hidden;border-radius:8px;aspect-ratio:1;background:var(--ton);margin:0}.ks img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.ks .ust{clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}.ks i{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}.ks i:after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cpath d='M17 15l-7 7 7 7M27 15l7 7-7 7' fill='none' stroke='%2317220f' stroke-width='3'/%3E%3C/svg%3E")}.ks b{position:absolute;bottom:8px;padding:5px 9px 3px;border-radius:5px;background:#17220fd9;color:#fff;font-size:15px;line-height:1.2;pointer-events:none}.ks b.sol{left:8px}.ks b.sag{right:8px}.ks input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.ks:focus-within{outline:3px solid var(--vurgu);outline-offset:2px}.kap{margin-top:8px!important;font-size:16px}.kap .bag{font-weight:700;padding:0}#on{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:34px 28px}#on .kap b{display:block;font-size:19px}.yg{display:grid;grid-template-columns:repeat(8,1fr);gap:clamp(6px,1.4vw,22px);align-items:end;max-width:1000px;margin-top:20px}.yg>div{text-align:center}.yg u{display:flex;flex-direction:column;justify-content:flex-end;height:260px;gap:2px;text-decoration:none}.yg u i{display:block;min-height:2px}.yg b{display:block;font-variant-numeric:tabular-nums;padding-bottom:4px}.yg small{display:block;font-size:14.5px;line-height:1.25;color:var(--ikincil);margin-top:6px}.ank i{border-radius:2px}.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px 48px;max-width:1000px}@media(max-width:700px){.yg b{font-size:14px}.yg u{height:190px}.yg small{font-size:12.5px}#leg{font-size:14px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Vanished green</h1><p>Places that were green in 1985 and are now buildings, water or bare ground, seen from satellite. Move the year, tap a province.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="View"><button data-v="yer" aria-pressed="true">Lost places</button><button data-v="il" aria-pressed="false">By province</button><button data-v="yes" aria-pressed="false">Greened places</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Opening the map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="once"><h2>Same place, forty years apart</h2><p id="onAlt"></p><div id="on"></div></section>
+<section class="alt ton" id="yerine"><h2>What replaced the green?</h2><p id="neAlt"></p><div id="ne"></div></section>
+<section class="alt" id="yeseren"><h2>Some places turned green</h2><p id="yeAlt"></p><div id="ye"></div></section>
+<section class="alt ton" id="hep"><h2>All provinces</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="yesil.js"></script></body></html>

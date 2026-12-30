@@ -1,0 +1,22 @@
+{
+ "PM10 ve PM2.5 nedir?": "What are PM10 and PM2.5?",
+ "Havada asılı duran çok küçük parçacıklar. PM10, çapı 10 mikrondan küçük olanlar: toz, is, duman. PM2.5 daha da küçük; akciğerin derinine iner, kana karışabilir. Birimi metreküp havada mikrogram (µg/m³).": "Very small particles suspended in the air. PM10 are those smaller than 10 microns in diameter: dust, soot, smoke. PM2.5 are smaller still; they reach deep into the lungs and can pass into the blood. The unit is micrograms per cubic meter of air (µg/m³).",
+ "Sınır ne?": "What is the limit?",
+ "Dünya Sağlık Örgütü 2021’den beri yıllık ortalamanın PM10’da 15, PM2.5’te 5 mikrogramı geçmemesini öneriyor. Türkiye’de PM10’un yasal sınırı yılda 40; bir günde 50’nin üstüne yılda en çok 35 kez çıkabilir. Bakanlığın 2025 bültenine göre PM2.5 için ulusal bir sınır yok.": "Since 2021 the World Health Organization has advised that the annual average should not exceed 15 micrograms for PM10 and 5 for PM2.5. In Turkey the legal limit for PM10 is 40 a year; a day may exceed 50 at most 35 times a year. According to the ministry’s 2025 bulletin there is no national limit for PM2.5.",
+ "Yıllık ortalama nasıl hesaplandı?": "How was the annual average calculated?",
+ "Bakanlığın istasyon istasyon yayımladığı günlük ortalamalardan. Yılın en az dörtte üçünde ölçüm yapılmışsa o yıl sayıldı. Sıfır ve altı, dört günden uzun süre hiç değişmeyen ve komşu günlerin on katını aşan değerler cihaz hatası sayılıp çıkarıldı: 1.502.939 değerden 1.135 tanesi.": "From the daily averages the ministry publishes station by station. A year counts if there were measurements on at least three quarters of it. Values of zero or below, values unchanged for more than four days and values more than ten times those of neighboring days were treated as instrument errors and removed: 1,135 of 1,502,939 values.",
+ "Bakanlığın kendi sayılarıyla tutuyor mu?": "Does it match the ministry’s own figures?",
+ "2025 yılı için bakanlığın yıllık bültenindeki 251 istasyonla karşılaştırıldı. 237’sinde fark en çok 1 mikrogram, 249’unda en çok 3.": "For 2025 the figures were compared with the 251 stations in the ministry’s annual bulletin. For 237 the difference is at most 1 microgram, for 249 at most 3.",
+ "İller nasıl karşılaştırılmalı?": "How should provinces be compared?",
+ "İlin rengi, o ildeki istasyonların ortalamasıdır; bütün ilin havası değil. Kimi istasyon trafiğin dibinde, kimi şehir dışında. Tek istasyonu olan il ile yirmi istasyonu olan il aynı güvenle karşılaştırılamaz.": "A province’s color is the average of the stations in that province, not the air of the whole province. Some stations stand right beside traffic, others outside the city. A province with one station cannot be compared with one with twenty with the same confidence.",
+ "Yıllar nasıl karşılaştırılmalı?": "How should years be compared?",
+ "İstasyon sayısı her yıl değişti: 2010’da 90, 2025’te 282. Ülke ortalamasının değişmesinde bunun da payı var. Aşağıdaki çizgi, yalnız 2016’dan 2025’e her yıl ölçüm yapan 79 istasyonu izliyor. Çöl tozu, orman yangını ve kışın havanın durgunluğu da sonucu etkiler.": "The number of stations changed every year: 90 in 2010, 282 in 2025. This also plays a part in how the national average changes. The line below follows only the 79 stations that measured every year from 2016 to 2025. Desert dust, forest fires and still winter air also affect the result.",
+ "2026 yılı": "The year 2026",
+ "2026 sayıları 23 Aralık’a kadar olan günlerden hesaplandı.": "Figures for 2026 are calculated from the days up to December 23.",
+ "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, istasyon verisi indirme sayfası": "Ministry of Environment, Urbanization and Climate Change, station data download page",
+ "356 istasyonun günlük PM10 ve PM2.5 ortalamaları, 2010–23 Aralık 2026": "Daily PM10 and PM2.5 averages of 356 stations, 2010 – December 23, 2026",
+ "Hava Kalitesi Bülteni, Yıllık 2025": "Air Quality Bulletin, Annual 2025",
+ "Sınır değerler; istasyon ortalamalarının karşılaştırılması": "Limit values; comparison of station averages",
+ "Dünya Sağlık Örgütü, Küresel Hava Kalitesi Kılavuzu (2021)": "World Health Organization, Global Air Quality Guidelines (2021)",
+ "Önerilen üst değerler": "Recommended upper values"
+}

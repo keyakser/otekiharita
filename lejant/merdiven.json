@@ -1,0 +1,59 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Merdiven",
+    "Ladder"
+   ],
+   "o": [
+    [
+     "cizgi",
+     "#c98645",
+     [
+      "Basamak: nüfusun onda biri",
+      "Rung: one tenth of the population"
+     ]
+    ],
+    [
+     "daire",
+     "#ffc53d",
+     [
+      "Fener: hanenin yeri",
+      "Lantern: the household’s place"
+     ]
+    ],
+    [
+     "yok",
+     "",
+     [
+      "Yandaki sayı: basamağın başladığı aylık gelir",
+      "Number beside it: monthly income where the rung starts"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Harita",
+    "Map"
+   ],
+   "o": [
+    [
+     "rampa",
+     [
+      "#243a86",
+      "#3f74ae",
+      "#7bb39a",
+      "#d8d06c",
+      "#fca437",
+      "#ff7d3b"
+     ],
+     [
+      "Aynı gelirin basamağı 1|10",
+      "Rung of the same income 1|10"
+     ]
+    ]
+   ]
+  }
+ ]
+}

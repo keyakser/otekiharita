@@ -1,0 +1,16 @@
+{
+ "leg": 0,
+ "cip": 0,
+ "grup": [
+  {"b": ["Taneler", "Pieces"], "o": [
+    ["<svg width=\"34\" height=\"18\" viewBox=\"0 0 34 18\" aria-hidden=\"true\"><g fill=\"#a9542a\" stroke=\"#6e3212\" stroke-width=\".8\"><circle cx=\"6\" cy=\"13\" r=\"4\"/><circle cx=\"14\" cy=\"13\" r=\"4\"/><circle cx=\"22\" cy=\"13\" r=\"4\"/><circle cx=\"10\" cy=\"6\" r=\"4\"/><circle cx=\"18\" cy=\"6\" r=\"4\"/></g></svg>", "", ["Çok tane, çok üretim", "More pieces, more production"]],
+    ["yok", "", ["Tanenin ağırlığı üründen ürüne değişir", "Weight per piece differs by crop"]]
+  ]},
+  {"b": ["İl adının yanında", "Beside the province name"], "o": [
+    ["<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\" aria-hidden=\"true\"><text x=\"14\" y=\"14\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" font-family=\"Overpass,system-ui,sans-serif\" fill=\"#1f6a35\">349</text></svg>", "", ["İle düşen tane sayısı", "Pieces in the province"]]
+  ]},
+  {"b": ["İl", "Province"], "o": [
+    ["kare", "#9fd08a", ["Seçili il", "Selected province"], "#1f7a3d"]
+  ]}
+ ]
+}

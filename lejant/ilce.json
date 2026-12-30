@@ -1,0 +1,14 @@
+{
+ "cip": 0,
+ "grup": [
+  {"b": ["Yakından görünen sayı", "Number when zoomed in"], "ne": "#kip [data-v=ilce][aria-pressed=true]", "o": [
+    ["yok", "", ["İlçenin sırası, 1 en gelişmiş", "District rank, 1 is most developed"]]
+  ]},
+  {"b": ["İlin rengi", "Province color"], "ne": "#kip [data-v=ucurum][aria-pressed=true]", "o": [
+    ["yok", "", ["En üst ve en alt ilçenin farkı", "Gap between top and bottom district"]]
+  ]},
+  {"ne": "#kip [data-v=fark][aria-pressed=true]", "o": [
+    ["kare", "#f4eedd", ["2017’de ilçe değildi", "Not a district in 2017"]]
+  ]}
+ ]
+}

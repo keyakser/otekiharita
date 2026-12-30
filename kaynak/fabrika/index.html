@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Satılan fabrikalar</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#ffffff;--zemin:#f3f5f6;--ton:#e6eaec;--yazi:#1d262c;--ikincil:#52616b;--cizgi:#cfd6da;--vurgu:#8a5200;--deniz:#2f3a41;--baslik:'Chakra Petch',sans-serif;--baslikKalin:700}
+.kimlik h1{font-size:clamp(40px,3.6vw,58px);line-height:1.02}.ayrinti h2{font-size:29px;line-height:1.14}#grup i,.tur i{display:none}#leg{display:flex;flex-wrap:wrap;gap:4px 16px;background:#2f3a41;color:#fff}#leg span{display:inline-flex;align-items:center;gap:4px;font-size:15px}#leg canvas{position:static;flex:none;width:24px;height:22px}.ne{margin:12px 0 4px;padding:9px 12px;font-weight:700;background:var(--ton);border-radius:4px}.ne.satildi{background:#ffb000;color:#1d262c}.ne.kapandi{background:#1d262c;color:#fff}.ne.devir{background:#c4ecf8;color:#0d3441}.uc{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:28px 48px;max-width:1240px}@media(max-width:760px){.uc{grid-template-columns:1fr}}.yz p{margin:0 0 12px}#pa .alt1{display:block}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Satılan fabrikalar</h1><p>Sümerbank, SEKA, TEKEL, şeker fabrikaları, limanlar: kim aldı, kaça, bugün yerinde ne var? Yılı ilerletin, bir fabrikaya basın.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="İş kolu"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="gelir"><h2>Yılda kaç dolarlık satış yapıldı?</h2><p id="geAlt"></p><div id="ge"></div></section>
+<section class="alt ton" id="pahali"><h2>En pahalı satışlar</h2><p id="paAlt"></p><div id="pa"></div></section>
+<section class="alt" id="hep"><h2>Bütün tesisler</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="fabrika.js"></script></body></html>

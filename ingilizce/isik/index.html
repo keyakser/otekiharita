@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Night lights</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{color-scheme:dark;--zemin:#07080c;--panel:#14161d;--ton:#10121a;--yazi:#fff6df;--ikincil:#aeb0ba;--cizgi:#31343f;--vurgu:#ffd873;--vurguYazi:#1a1405;--deniz:#030408;--baslik:"Instrument Sans",sans-serif;--baslikKalin:700}
+.kimlik h1{letter-spacing:-.04em;line-height:.98}.ayrinti h2{letter-spacing:-.03em;font-size:31px}.buyuk{color:var(--vurgu);font-size:60px;letter-spacing:-.05em;font-variant-numeric:normal}.ikili .buyuk{font-size:42px}.ikili>div+div .buyuk{color:#fff6df}.alt h2{letter-spacing:-.035em}
+.cumle{font-size:18.5px;line-height:1.42;font-weight:600}
+.sec button[aria-pressed=true]{background:var(--vurgu);border-color:var(--vurgu);color:var(--vurguYazi)}#is button{border-color:#0000;background:var(--ton);font-size:15px}
+.kutu,.zaman{box-shadow:none;border:1px solid var(--cizgi)}
+#say{position:absolute;left:50%;top:20px;transform:translateX(-50%);z-index:2;text-align:center;font-size:16px;line-height:1.35;pointer-events:none;min-width:330px;padding:12px 20px 9px}#say b{display:block;font:700 27px/1.15 var(--baslik);letter-spacing:-.03em;color:var(--vurgu)}#say[hidden]{display:none}
+.isr i{font-size:14px}
+.anahtar{display:inline-flex;align-items:center;gap:12px;min-height:46px;margin-top:16px;padding:0 16px 0 10px;border:1.5px solid var(--cizgi);border-radius:8px;background:var(--panel);font-weight:700;font-size:16px}.anahtar i{width:44px;height:26px;border-radius:13px;background:#31343f;position:relative;transition:background .2s}.anahtar i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#aeb0ba;transition:transform .2s}.anahtar[aria-pressed=true] i{background:var(--vurgu)}.anahtar[aria-pressed=true] i::after{transform:translateX(18px);background:#1a1405}
+.liste span.tam{grid-column:1/-1;text-align:start!important}
+.ipucu{background:#14161d;color:#fff6df;border:1px solid #31343f}
+@media(max-width:860px){.sahne>.harita{height:max(40svh,330px)!important}#is{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}#is button{flex:none}#say{position:static;transform:none;order:0;min-width:0;border-width:1px 0;border-radius:0}.harita:has(#say){position:relative}#say{position:absolute;top:0;left:0;right:0;transform:none;background:#07080cd9;padding:8px 12px 5px;font-size:14.5px}#say b{font-size:20px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Night lights</h1>
+  <p>Türkiye’s light as seen from space. Tap a province to switch it off and see how dark the country gets.</p>
+  <div id="ara"></div>
+  <div class="sec" id="gor" role="group" aria-label="View"><button data-v="t" aria-pressed="true">Total light</button><button data-v="k" aria-pressed="false">Divide by people</button></div>
+  <div class="sec" id="is" role="group" aria-label="Switches"><button type="button" data-v="yari">Switch off half the light</button><button type="button" data-v="son">All off</button><button type="button" data-v="yak">All on</button></div>
+ </div>
+ <div class="harita" id="h"><div class="kutu" id="say" role="status" hidden></div><div class="altlik"><div id="z"></div></div><div class="yuk">Night is falling…</div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="hep"><h2>The light of 81 provinces</h2><p>Year 2024. For light per person the national average is set to 100. Press a province name to open it on the map.</p><div id="t"></div></section>
+<section class="alt ton"><h2>How to read this</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="isik.js"></script></body></html>

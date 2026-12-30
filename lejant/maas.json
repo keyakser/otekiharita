@@ -1,0 +1,13 @@
+{
+ "grup": [
+  {"b":["İller","Provinces"],"o":[
+   ["kare","#efd9a6",["Ada: kirası bütçeye sığıyor","Island: rent fits the budget"]],
+   ["kare","#7cbcb9",["Su altında: kirası bütçeyi aşıyor","Underwater: rent is over budget"]],
+   ["<svg width=\"28\" height=\"17\" viewBox=\"0 0 28 17\" aria-hidden=\"true\"><path d=\"M6 15.5A4.6 4.6 0 0 1 6.4 6.6A7 7 0 0 1 19.6 5.4A5.4 5.4 0 0 1 22.4 15.5Z\" fill=\"#fff\" stroke=\"#8fb7bd\" stroke-width=\"1.2\"/></svg>","",["Bulut: kira verisi yok","Cloud: no rent data"]]]},
+  {"b":["Yükseklik","Height"],"o":[
+   ["yok","",["Kira ucuzladıkça ada yükselir; dağlar süs","Cheaper rent, higher island; mountains are decoration"]]]},
+  {"b":["Sağdaki gösterge","Gauge on the right"],"o":[
+   ["<svg width=\"28\" height=\"16\" viewBox=\"0 0 28 16\" aria-hidden=\"true\"><path d=\"M1 3a2 2 0 0 1 2-2H20L27 8L20 15H3a2 2 0 0 1-2-2Z\" fill=\"#0f3338\"/></svg>","",["Seçilen gelir","Chosen income"]],
+   ["ince","#b98b45",["Bir ilin istediği gelir","Income one province needs"]]]}
+ ]
+}

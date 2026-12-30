@@ -1,0 +1,105 @@
+{
+ "cip": 0,
+ "grup": [
+  {
+   "o": [
+    [
+     "kare",
+     "#124a39",
+     [
+      "Kayıt yok",
+      "No records"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Efsanenin konusu",
+    "Subject of the legend"
+   ],
+   "o": [
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M-7.6 6.0L-6.0 -2.8L-0.8 -8L4.8 -4.4L7.6 6.0Z\" fill=\"#d9d2c3\" stroke=\"#062a20\" stroke-width=\"1.600\" stroke-linejoin=\"round\"/></svg>",
+     "",
+     [
+      "Taş kesilme",
+      "Turning to stone"
+     ]
+    ],
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M-7.2 7.2V0.4C-7.2 -4.8 -2.0 -5.2 0 -9.6C2.0 -5.2 7.2 -4.8 7.2 0.4V7.2Z\" fill=\"#ffd166\" stroke=\"#062a20\" stroke-width=\"1.600\" stroke-linejoin=\"round\"/></svg>",
+     "",
+     [
+      "Ermiş",
+      "Holy person"
+     ]
+    ],
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M0 -9.2C2.8 -3.6 6.8 -0.4 6.8 2.8A6.8 6.8 0 0 1 -6.8 2.8C-6.8 -0.4 -2.8 -3.6 0 -9.2Z\" fill=\"#6fd3ff\" stroke=\"#062a20\" stroke-width=\"1.600\" stroke-linejoin=\"round\"/></svg>",
+     "",
+     [
+      "Su",
+      "Water"
+     ]
+    ],
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M-8 7.2V-7.2H-4.0V-4.0H-1.8V-7.2H1.8V-4.0H4.0V-7.2H8V7.2H3.2V3.6A3.2 3.2 0 0 0 -3.2 3.6V7.2Z\" fill=\"#ff9d5c\" stroke=\"#062a20\" stroke-width=\"1.600\" stroke-linejoin=\"round\"/></svg>",
+     "",
+     [
+      "Kale, köprü, yapı",
+      "Castle, bridge, building"
+     ]
+    ],
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M0 8C-13.6 -0.8 -6.8 -10.8 0 -3.6C6.8 -10.8 13.6 -0.8 0 8Z\" fill=\"#ff7f9f\" stroke=\"#062a20\" stroke-width=\"1.600\" stroke-linejoin=\"round\"/></svg>",
+     "",
+     [
+      "Aşk",
+      "Love"
+     ]
+    ],
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M-7.2 -8H7.2V-4.8H4.0V4.8H7.2V8H-7.2V4.8H-4.0V-4.8H-7.2Z\" fill=\"#cdb4ff\" stroke=\"#062a20\" stroke-width=\"1.600\" stroke-linejoin=\"round\"/></svg>",
+     "",
+     [
+      "Eski çağ miti",
+      "Ancient myth"
+     ]
+    ],
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M0.0 -9.2L1.7 -4.1L6.5 -6.5L4.1 -1.7L9.2 0.0L4.1 1.7L6.5 6.5L1.7 4.1L0.0 9.2L-1.7 4.1L-6.5 6.5L-4.1 1.7L-9.2 0.0L-4.1 -1.7L-6.5 -6.5L-1.7 -4.1Z\" fill=\"#ffffff\" stroke=\"#062a20\" stroke-width=\"1.600\" stroke-linejoin=\"round\"/></svg>",
+     "",
+     [
+      "Peygamber, tufan",
+      "Prophet, flood"
+     ]
+    ],
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M-8.8 -5.2H4.4L9.6 0L4.4 5.2H-8.8Z\" fill=\"#ffe9b8\" stroke=\"#062a20\" stroke-width=\"1.600\" stroke-linejoin=\"round\"/></svg>",
+     "",
+     [
+      "Yer adı",
+      "Place name"
+     ]
+    ],
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M-9.6 6.4L-2.4 -8L1.2 -1.2L3.6 -4.4L9.6 6.4Z\" fill=\"#9be36b\" stroke=\"#062a20\" stroke-width=\"1.600\" stroke-linejoin=\"round\"/></svg>",
+     "",
+     [
+      "Dağ",
+      "Mountain"
+     ]
+    ],
+    [
+     "<svg width=\"22\" height=\"22\" viewBox=\"-11 -11 22 22\"><path d=\"M-8 6C7.2 8.800 8.800 .8 0 0C-8.800 -.8 -6.400 -8.400 5.200 -6.400\" fill=\"none\" stroke=\"#062a20\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M-8 6C7.2 8.800 8.800 .8 0 0C-8.800 -.8 -6.400 -8.400 5.200 -6.400\" fill=\"none\" stroke=\"#ff6b57\" stroke-width=\"4.6\" stroke-linecap=\"round\"/></svg>",
+     "",
+     [
+      "Ejderha, yılan, cin",
+      "Dragon, snake, jinn"
+     ]
+    ]
+   ]
+  }
+ ]
+}

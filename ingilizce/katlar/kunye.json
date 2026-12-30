@@ -1,0 +1,25 @@
+{
+ "ad": "973-floor elevator",
+ "baslik": "A 973-floor elevator",
+ "kisa": "Elevator",
+ "aciklama": "Türkiye’s 973 districts as floors of one building. Press a button, and the elevator opens its doors in that district.",
+ "metin": "In Erzurum, Tekman is on floor 5 and Yakutiye on floor 912. Pick your province and ride the elevator between its districts.",
+ "seo_baslik": "Turkey’s 973 districts ranked, floor by floor",
+ "seo_aciklama": "Development rank, university share and median age for all 973 districts of Turkey, shown as floors of one building.",
+ "cevap": "In Turkey’s 2022 district development ranking, Şişli in Istanbul is first and Harran in Şanlıurfa is last of 973 districts. The widest gap within one province is in Erzurum: Yakutiye ranks 62nd and Tekman 969th, a difference of 907 places.",
+ "sorular": [
+  [
+   "Which province has the widest gap between its districts?",
+   "Erzurum, with 907 places between Yakutiye (62nd) and Tekman (969th) in the 2022 ranking."
+  ],
+  [
+   "Which district has the highest share of university graduates?",
+   "Çankaya in Ankara: 64.5% of people aged 25 and over in 2025, including two-year colleges."
+  ],
+  [
+   "What is Istanbul’s lowest-ranked district?",
+   "Sultanbeyli, 183rd of 973 districts."
+  ]
+ ],
+ "veri_donemi": "development ranking 2022; population, age and education 2025"
+}

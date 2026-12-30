@@ -1,0 +1,77 @@
+{
+ "leg": [
+  "Gölün içi",
+  "Inside the lake"
+ ],
+ "cip": 0,
+ "grup": [
+  {
+   "o": [
+    [
+     "<svg width=\"38\" height=\"24\" viewBox=\"0 0 38 24\"><circle cx=\"6\" cy=\"18.5\" r=\"4\" fill=\"#f7dcd5\" stroke=\"#74504a\" stroke-width=\"1.800\"/><circle cx=\"25\" cy=\"12.5\" r=\"10\" fill=\"#f7dcd5\" stroke=\"#74504a\" stroke-width=\"1.800\"/></svg>",
+     "",
+     [
+      "Büyük daire: geniş göl",
+      "Bigger circle: larger lake"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Gölün durumu",
+    "State of the lake"
+   ],
+   "o": [
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.200\" fill=\"#f7dcd5\" stroke=\"#b23a1e\" stroke-width=\"2.800\"/></svg>",
+     "",
+     [
+      "Kurudu ya da yazın kuruyor",
+      "Dried up or dry in summer"
+     ]
+    ],
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.200\" fill=\"#f7dcd5\" stroke=\"#e08a2e\" stroke-width=\"2.800\"/></svg>",
+     "",
+     [
+      "Çok küçüldü",
+      "Shrunk badly"
+     ]
+    ],
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.200\" fill=\"#f7dcd5\" stroke=\"#c9a227\" stroke-width=\"2.800\"/></svg>",
+     "",
+     [
+      "Küçülüyor",
+      "Shrinking"
+     ]
+    ],
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.200\" fill=\"#f7dcd5\" stroke=\"#2b7fa8\" stroke-width=\"2.800\"/></svg>",
+     "",
+     [
+      "Alanı pek değişmedi",
+      "Area little changed"
+     ]
+    ],
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.200\" fill=\"#f7dcd5\" stroke=\"#1b9a80\" stroke-width=\"2.800\"/></svg>",
+     "",
+     [
+      "Sonradan doldu",
+      "Filled later"
+     ]
+    ],
+    [
+     "carpi",
+     "#8b7d74",
+     [
+      "Kurutulan, yok edilen",
+      "Drained or destroyed"
+     ]
+    ]
+   ]
+  }
+ ]
+}

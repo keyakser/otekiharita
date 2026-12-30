@@ -1,0 +1,21 @@
+{
+ "ad": "People from Turkey in Europe",
+ "baslik": "People from Turkey in Europe",
+ "kisa": "Europe",
+ "aciklama": "Which European countries do people from Turkey live in, and in which years did they go? From 1961 to today.",
+ "metin": "2.7 million people born in Turkey live in Europe. Which countries did they go to, and when?",
+ "seo_baslik": "People from Turkey in Europe: numbers by country",
+ "seo_aciklama": "2.7 million Turkey-born people lived in Europe in 2024, 1.5 million of them in Germany. Migration map since 1961.",
+ "cevap": "In 2024, 2.7 million people born in Turkey lived in Europe: 1,504,743 in Germany, 260,167 in France and 217,388 in the Netherlands. Children and grandchildren born in Europe are not included. Source: UN International Migrant Stock 2024.",
+ "sorular": [
+  [
+   "How many people born in Turkey live in Germany?",
+   "1,504,743 in 2024. With children and grandchildren born there, 2.6 million people have roots in Turkey."
+  ],
+  [
+   "How many people born in Turkey live in France and the Netherlands?",
+   "In 2024 there were 260,167 in France and 217,388 in the Netherlands."
+  ]
+ ],
+ "veri_donemi": "1961–2024"
+}

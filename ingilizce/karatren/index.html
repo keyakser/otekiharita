@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The black train</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Bevan&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#f5e9dc;--panel:#fff6ea;--ton:#ecd9c6;--yazi:#1b1310;--ikincil:#5e463b;--cizgi:#d9bfa9;--vurgu:#a53f21;--deniz:#1a1210;--baslik:"Bevan",Rockwell,serif;--baslikKalin:400}
+.kimlik,.ayrinti{background:#c9694a;--ikincil:#2f1710;--cizgi:#a24e33;--ton:#b95b3d;--vurgu:#1b1310;--vurguYazi:#fff6ea;--zemin:#fff1e3}
+.sahne{background:#c9694a}
+.kimlik h1{font-size:clamp(38px,3.2vw,50px);line-height:1;letter-spacing:-.005em}.ayrinti h2{font-size:29px;line-height:1.08}.ayrinti .kapa{float:right}.alt h2{font-size:clamp(28px,3vw,42px)}.buyuk{font-size:52px;line-height:1.05}.ayrinti h3{font-size:19px;margin-top:18px}
+.kimlik .sec button,.ayrinti .dugme{border-color:#1b1310}.ayrinti .dugme.ana{background:#1b1310;color:#fff1e3}.ayrinti .dugme.ana:hover{background:#000}.liste .satir{padding:9px 0 7px;border-top:1px solid var(--cizgi)}.liste li:first-child .satir{border-top:0}.ayrinti .liste+p,.dugmeler+p,.ayrinti p+p{margin-top:12px}.ayrinti .buyuk+p{margin-top:0}.dugmeler{display:flex;flex-wrap:wrap;gap:0 8px}
+.harita canvas{cursor:grab}.harita canvas+canvas{pointer-events:none}
+#yil{position:absolute;left:26px;bottom:18px;z-index:2;pointer-events:none;color:#fff1e3;font:400 clamp(76px,9vw,140px)/.74 var(--baslik);font-variant-numeric:tabular-nums;text-shadow:0 3px 0 #1b1310,0 6px 26px #000a}
+#yil small{display:block;font:700 18px/1.2 Overpass,sans-serif;letter-spacing:0;margin-top:20px;text-shadow:0 1px 6px #000c}
+#kol{position:absolute;right:10px;bottom:4px;width:300px;height:300px;z-index:3;border-radius:50%;touch-action:none;cursor:grab;outline-offset:-20px}#kol:active{cursor:grabbing}
+#ipk{position:absolute;right:318px;bottom:120px;z-index:3;color:#1b1310;background:#fff1e3;padding:9px 14px 6px;border-radius:6px;font-weight:700;font-size:17px;pointer-events:none;max-width:210px;line-height:1.25}#ipk:after{content:"";position:absolute;right:-9px;top:50%;margin-top:-9px;border:9px solid transparent;border-left-color:#fff1e3;border-right:0}
+#ses{position:absolute;right:14px;top:158px;min-width:44px;height:44px;border:0;border-radius:8px;background:var(--panel);box-shadow:0 1px 6px #0003;padding:3px 12px 0;font-weight:700;font-size:15px;z-index:3}
+#yolda{position:absolute;left:18px;right:18px;bottom:18px;z-index:3;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:end;pointer-events:none}#yolda>*{pointer-events:auto}
+.tabela{justify-self:start;max-width:100%;background:#fbf6ea;color:#14202e;border:3px solid #14202e;outline:4px solid #fbf6ea;border-radius:3px;padding:11px 20px 7px;margin:4px}.tabela b{display:block;font:400 clamp(24px,2.9vw,42px)/1.02 var(--baslik);overflow-wrap:anywhere}.tabela span{font-weight:600;font-size:16px}.tabela.soluk{color:#8b8d8c;border-color:#b9b8b1}
+.surus{display:flex;gap:10px;align-items:end;flex-wrap:wrap;justify-content:end}.surus button{min-height:56px;border:0;border-radius:8px;padding:4px 18px 0;font-weight:800;font-size:17px;background:#fff6ea;color:#1b1310}.surus button:hover{background:#fff}.surus .duduk{background:#1b1310;color:#fff1e3;min-width:150px;min-height:92px;font:400 26px/1 var(--baslik);touch-action:none;user-select:none;-webkit-user-select:none}.surus .duduk:hover{background:#000}.surus .duduk.bas{background:#a53f21}.surus button[aria-pressed=true]{background:#a53f21;color:#fff}
+#iler{grid-column:1/-1;height:8px;border-radius:4px;background:#0008}#iler i{display:block;height:100%;width:0;border-radius:4px;background:#e98a63}
+.bilet{position:relative;margin:14px 0 6px;background:#f3e2bf;color:#1b1310;padding:16px 18px 12px;border-radius:5px;display:grid;grid-template-columns:1fr auto;gap:2px 14px;overflow:hidden}.bilet:before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:#1b1310}.bilet:after{content:"";position:absolute;right:-13px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:#c9694a}
+.bilet p{margin:6px 0 0}.bilet .yon{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px dotted #1b131080;padding-bottom:4px;margin-top:4px;font-weight:700}.bilet .yon b{font-size:34px}.bilet b{font:400 26px/1.1 var(--baslik)}.bilet .sag{text-align:right;padding-right:12px}.bilet small{display:block;font-size:14.5px;font-weight:600;line-height:1.2}
+.duraklar{list-style:none;margin:10px 0 0;padding:0;font-size:16px}.duraklar li{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:10px;padding:4px 0 2px;align-items:center}.duraklar i{width:13px;height:13px;border-radius:50%;border:3px solid #1b1310;background:#fff1e3}.duraklar .k{opacity:.62}.duraklar .k i{border-style:dotted;background:none}.duraklar .g i{background:#1b1310}.duraklar .s{font-weight:800}.duraklar span:last-child{font-variant-numeric:tabular-nums}
+.ayrinti .uyari{background:#b1502f;color:#fff6ea;font-weight:600}.ayrinti .liste button:hover{background:#b95b3d}
+@media(max-width:1240px){#yolda{grid-template-columns:1fr}.surus{justify-content:start}}
+@media(max-width:860px){.harita{height:min(60svh,470px)}.biniste .harita{height:min(78svh,640px)}#yil{left:14px;bottom:12px;font-size:66px}#yil small{font-size:15px;margin-top:10px}#kol{width:186px;height:186px;right:-6px;bottom:-6px}#ipk{right:172px;bottom:104px;font-size:15px;max-width:150px;padding:7px 10px 4px}#ses{right:8px;top:60px}#yolda{left:10px;right:10px;bottom:10px;grid-template-columns:1fr;gap:10px}.surus{justify-content:start}.surus .duduk{min-height:64px;min-width:124px;font-size:22px}.surus button{min-height:48px;padding:4px 14px 0;font-size:16px}.tabela{padding:8px 13px 4px}.kimlik h1{font-size:40px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>The black train</h1>
+  <p>Turn the crank and the tracks are laid in the years they really opened. Stop at any year and board a train at any station.</p>
+  <div id="ara"></div>
+  <div class="sec" id="yillar" role="group" aria-label="Go to year"><button data-v="1892" aria-pressed="false">1892</button><button data-v="1923" aria-pressed="true">1923</button><button data-v="1950" aria-pressed="false">1950</button><button data-v="1971" aria-pressed="false">1971</button><button data-v="2026" aria-pressed="false">Today</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Building the model…</div>
+  <div id="yil" aria-hidden="true"><span>1856</span><small></small></div>
+  <div id="kol" role="slider" tabindex="0" aria-label="Year crank. The arrow keys turn it too." aria-valuemin="1856" aria-valuemax="2026" aria-valuenow="1856"></div>
+  <div id="ipk" hidden>Grab the crank and turn</div>
+  <button type="button" id="ses" aria-pressed="false">Sound on</button>
+  <div id="yolda" hidden><div class="tabela" aria-live="off"><b></b><span></span></div><div class="surus"><button type="button" class="duduk">Whistle</button><button type="button" id="hiz" aria-pressed="false">Speed up</button><button type="button" id="in">Get off</button></div><div id="iler"><i></i></div></div>
+ </div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>When did the train reach each province?</h2><p>The year the first line opened within the province’s present borders, and the length of track there today. Pick a province and the model moves to it.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="karatren.js"></script></body></html>

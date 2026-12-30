@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Sigortasız</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#f3e8cd;--panel:#fdf7e6;--ton:#e8d9b5;--yazi:#1d2b3a;--ikincil:#54564f;--cizgi:#cbb98e;--vurgu:#a81f28;--vurguYazi:#fff;--deniz:#b9c2b4;--baslik:"Courier Prime",monospace;--baslikKalin:700}
+.kimlik h1{font-size:clamp(46px,4.3vw,66px);letter-spacing:-.07em;line-height:.95}
+.ayrinti h2{font-size:32px;letter-spacing:-.05em}.ayrinti h3,.alt h3{font-size:20px;letter-spacing:-.03em;line-height:1.2}.alt h2{letter-spacing:-.05em}.buyuk{font-size:70px;letter-spacing:-.08em;line-height:.95;color:var(--vurgu)}.buyuk small{font-size:.38em;letter-spacing:-.04em;margin-left:14px}.ne{font-size:18px;line-height:1.42}
+.ikili .buyuk{font-size:31px;letter-spacing:-.06em}.ikili p{font-size:15.5px;line-height:1.38}
+.harita{margin-bottom:calc(var(--hsy,max(640px,100dvh - 44px))*.53)}
+.dolap{grid-area:1/2/3/3;align-self:end;height:53%;position:relative;background:#3d4e47;color:#fbf3df;overflow:hidden;z-index:2}
+.dolap canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}.dolap canvas:active{cursor:grabbing}.dolap canvas:focus-visible{outline-offset:-5px;outline-color:#fff}
+.ustl{position:absolute;left:20px;right:20px;top:13px;pointer-events:none;display:flex;justify-content:space-between;gap:16px;font-size:15.5px;line-height:1.35}.ustl b{font:700 24px/1.1 var(--baslik);letter-spacing:-.05em;display:block}
+.altl{position:absolute;left:20px;right:20px;bottom:14px;display:grid;grid-template-columns:auto auto minmax(200px,460px);gap:12px;align-items:center;justify-content:start}.altl .dugme{margin:0;border-color:#8fa197;background:#2b3a34;color:#fbf3df}.altl .dugme.ac{background:#f3e8cd;border-color:#f3e8cd;color:#1d2b3a}
+.altl .zaman{background:none;box-shadow:none;padding:0;--cizgi:#7f9187;--ikincil:#dfe5d5;--vurgu:#f0b45c;--vurguYazi:#1d2b3a;--panel:#2b3a34;color:#fbf3df;flex:none}
+.kl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px 48px}.kl h3{margin:0 0 5px;font-size:21px}.kl p{max-width:38em}
+#x .cubuk{max-width:860px;columns:2;column-gap:56px}#x .cubuk li{break-inside:avoid}
+.hk{position:absolute;left:14px;top:14px;z-index:2;font-size:15px;max-width:160px}
+@media(max-width:860px){.kimlik h1{font-size:52px}.dolap{height:540px;width:100%;flex:none;align-self:stretch}.harita{margin:0;height:282px!important}.harita .yakin{display:none}.hk{left:8px;top:auto;bottom:8px;max-width:calc(100% - 16px);font-size:14px;padding:5px 10px}.ustl{left:14px;right:14px}.ustl b{font-size:21px}.altl{left:14px;right:14px;grid-template-columns:1fr 1fr;gap:10px 8px}.altl .dugme{justify-content:center}.altl .zaman{grid-column:1/-1}#x .cubuk{columns:1}}
+@media(min-width:861px){.sahne.ljli.ljli>.dolap{height:calc((var(--hsy,max(640px,100dvh - 44px)) - var(--ljh,0px))*.53);margin-bottom:var(--ljh,0px)}.sahne.ljli.ljli>.harita{margin-bottom:calc((var(--hsy,max(640px,100dvh - 44px)) - var(--ljh,0px))*.53 + var(--ljh,0px))}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Sigortasız</h1>
+  <p>Çekmecede 100 çalışanın kartı var. Kartları sürükleyip ayırın: hangisinde sigorta damgası var, hangisinde yok?</p>
+  <div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Kimin kartları"><button type="button" data-v="TT" aria-pressed="true">Herkes</button><button type="button" data-v="2T" aria-pressed="false">Kadın</button><button type="button" data-v="1T" aria-pressed="false">Erkek</button><button type="button" data-v="T1" aria-pressed="false">Tarım</button><button type="button" data-v="T2" aria-pressed="false">Tarım dışı</button></div>
+ </div>
+ <div class="dolap" id="d"><div class="ustl"><p><b id="db"></b><span id="ds"></span></p></div><div class="altl"><button type="button" class="dugme ac" id="ayir">Kartları ayır</button><button type="button" class="dugme" id="cevir">Kartı çevir</button><div id="z"></div></div></div>
+ <div class="harita" id="h"><div class="yuk">Çekmece açılıyor…</div><div class="kutu hk" id="hk"></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="arka"><h2>Kartın arkası</h2><p>Bildirilmeyen her çalışma günü, kanundaki şu hesapların dışında kalır.</p><ul class="kl" id="y"></ul></section>
+<section class="alt ton" id="isler"><h2>Hangi işte kaç kart damgasız?</h2><p>2021 yılı, Türkiye geneli, 100 çalışanda.</p><div id="x"></div></section>
+<section class="alt" id="hep"><h2>26 bölge</h2><p>Bu veri il il yayımlanmıyor. Her satır bir bölge, sayılar 100 çalışanda kaçının sigortasız olduğu.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="kayitdisi.js"></script></body></html>

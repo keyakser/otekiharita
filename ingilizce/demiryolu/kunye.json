@@ -1,0 +1,21 @@
+{
+ "ad": "Railways",
+ "baslik": "Railways",
+ "kisa": "Railways",
+ "aciklama": "Railway lines, stations, closed stops and major accidents in Turkey from 1858 to today, year by year.",
+ "metin": "The first train out of İzmir ran in 1858. Play the years and watch how the lines spread across Anatolia. 22 provinces still have no train.",
+ "seo_baslik": "Turkey railway map: lines and high-speed rail",
+ "seo_aciklama": "9,534 km of railway, 1,240 km of it high-speed. See which line opened when, from 1858 to today.",
+ "cevap": "In 2026 there are 9,534 km of railway within Turkey’s present borders, 1,240 km of it high-speed. The first line opened in İzmir in 1858. Length was measured from the lines on the map; since 1938 it has stayed within 2.5% of official figures.",
+ "sorular": [
+  [
+   "How many km of railway does Turkey have?",
+   "9,534 km in 2026. Double track is counted once."
+  ],
+  [
+   "How long is Turkey’s high-speed rail network?",
+   "1,240 km in 2026."
+  ]
+ ],
+ "veri_donemi": "1858–2026"
+}

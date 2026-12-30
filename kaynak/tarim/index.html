@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Tarım haritası</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff;--zemin:#fdf0ad;--ton:#f7e385;--yazi:#1d2b12;--ikincil:#566036;--cizgi:#e0cc78;--vurgu:#1c6b38;--deniz:#a9d5e3;--baslik:Gabarito,sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(40px,3.8vw,58px);letter-spacing:-.02em}.ayrinti h2{font-size:32px}.cikan{font:800 30px/1.1 var(--baslik);padding-left:14px;border-left:8px solid var(--r);margin-top:6px}.urunsec{display:block;width:100%;margin-top:10px;min-height:44px;padding:0 12px;font:600 16px Overpass,sans-serif;color:var(--yazi);background:var(--panel);border:1.5px solid var(--cizgi);border-radius:8px}.ren{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px}.kis .faz{display:none}.liste a{display:flex;justify-content:space-between;gap:12px;padding:9px 0;color:inherit;text-decoration:none}.liste a:hover b{text-decoration:underline}.olcek{display:grid!important;grid-template-columns:1fr auto;gap:4px 8px}.olcek b,.olcek i{grid-column:1/-1}#leg .olcek i{width:220px;height:12px;border-radius:3px}.olcek em{font-style:normal}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Tarım haritası</h1><p>Hangi şehirde ne yetişiyor, ülke üretiminin ne kadarı orada? İle, ilçeye ya da ürüne bakın.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Görünüm"><button data-v="one" aria-pressed="true">Öne çıkan ürün</button><button data-v="cok" aria-pressed="false">En çok ekilen</button></div><select id="urun" class="urunsec" aria-label="Ürün seçin"></select><div class="sec" id="duz" role="group" aria-label="Düzey"><button data-v="il" aria-pressed="true">İl il</button><button data-v="ilce" aria-pressed="false">İlçe ilçe</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="hep"><h2>Her ilin ürünü</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton" id="ilceler"><h2>Her ilçenin ürünü</h2><p id="icAlt"></p><div id="ic"></div></section>
+<section class="alt" id="urunler"><h2>Hangi ürün nerede?</h2><p id="uAlt"></p><div id="u"></div></section>
+<section class="alt ton" id="isaret"><h2>Adıyla anılan ürünler</h2><p id="ciAlt"></p><div id="ci"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="tarim.js"></script></body></html>

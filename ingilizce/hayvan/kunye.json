@@ -1,0 +1,20 @@
+{
+ "ad": "Vanishing animals",
+ "baslik": "Vanishing animals",
+ "kisa": "Animals",
+ "aciklama": "When did the tiger, the lion and the beaver disappear? Past and present places of 75 animals, province by province, year by year, with sources.",
+ "metin": "Tiger, lion, beaver, bald ibis. Which animal lived where, and where was it last seen?",
+ "seo_baslik": "Extinct and endangered animals of Turkey: map",
+ "seo_aciklama": "Anatolian leopard, Caspian tiger, Asiatic lion: past and present ranges of 75 animals. 16 are gone from Turkey.",
+ "cevap": "Of the 75 animals on the map, 16 no longer live in Turkey. The last firm evidence of the Caspian tiger dates from 1970 and the record of the beaver from 1973; the Asiatic lion vanished around 1870. The source for each animal is given on the page.",
+ "sorular": [
+  [
+   "Were there tigers in Turkey?",
+   "Yes, the Caspian tiger lived there. The last firm evidence dates from 1970."
+  ],
+  [
+   "When did lions disappear from Anatolia?",
+   "Around 1870, according to the record on the map."
+  ]
+ ]
+}

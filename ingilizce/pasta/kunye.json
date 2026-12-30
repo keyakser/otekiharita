@@ -1,0 +1,25 @@
+{
+ "ad": "The cake",
+ "baslik": "You cut the cake",
+ "kisa": "The cake",
+ "aciklama": "A country’s income is a cake and five people are at the table. Drag the cuts to divide it fairly, then see the real shares. 26 regions, 2006–2026.",
+ "metin": "Drag four cuts and divide the cake among five people. In reality the fifth with the highest income gets 47.6% of the cake, the fifth with the lowest 6.3%.",
+ "seo_baslik": "How is income shared in Turkey?",
+ "seo_aciklama": "Income shares of the top and bottom fifth, P80/P20 and Gini. Turkey 2006–2026, 26 regions 2014–2026.",
+ "cevap": "In the 2026 survey, the fifth of the population with the highest income receives 47.6% of all income and the fifth with the lowest 6.3%. The ratio is 7.5 to 1; in 2006 it was 9.6 to 1. Incomes are for 2025.",
+ "sorular": [
+  [
+   "Which region has the most unequal income distribution?",
+   "In the 2026 survey the top fifth has its largest share in the region of Antalya, Isparta, and Burdur: 52.5%."
+  ],
+  [
+   "What is Turkey’s Gini coefficient?",
+   "0.407 in the 2026 survey, down from 0.428 in 2006. 0 means full equality, 1 full inequality."
+  ],
+  [
+   "Is income distribution published by province?",
+   "No. The smallest level is 26 regions; clicking a province opens its region."
+  ]
+ ],
+ "veri_donemi": "2006–2026 surveys (incomes of the previous year)"
+}

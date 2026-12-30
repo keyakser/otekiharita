@@ -1,0 +1,20 @@
+{
+ "ad": "One drop: where does the rain go?",
+ "baslik": "One drop",
+ "kisa": "Raindrop",
+ "aciklama": "Let a raindrop fall anywhere in Turkey. Follow it over 3D terrain and see which river it joins and which sea it reaches.",
+ "metin": "Three drops falling 1.2 km apart in Erzurum go to three different seas. Let your own drop fall and see where it ends up.",
+ "seo_baslik": "Where does a raindrop in Turkey end up?",
+ "seo_aciklama": "Drop rain anywhere on the map and follow it to river and sea. Drainage by province.",
+ "cevap": "Of the water falling on Turkey, 33% flows towards the Black Sea and 22% towards the Persian Gulf with the Euphrates and Tigris; 13% never reaches a sea. The longest path starts in Ağrı: 3,127 km. Shares are by area, calculated from elevation data.",
+ "sorular": [
+  [
+   "Where does rain falling in Ağrı go?",
+   "73% flows towards the Persian Gulf. The longest path is 3,127 km."
+  ],
+  [
+   "How much of Van’s water never reaches the sea?",
+   "62.9%; it stays in closed basins."
+  ]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "leg": ["Haritanın rengi","Map color"],
+ "grup": [
+  {"b":["Birincinin oy oranı","Winner’s share of the vote"],"ne":"#leg i[style*=\"background\"]","o":[
+   ["rampa",["#cbced1","#b3b7bc","#9ba0a6","#838a91","#6b737b","#535c66"],["düşük|yüksek","lower|higher"]]]},
+  {"ne":".sahne:has(#tur [data-v=\"bb\"][aria-pressed=true]):not(:has(#kip [data-d][aria-pressed=true])) #leg i[style*=\"background\"]","o":[
+   ["yok","",["Büyükşehir ya da il merkezi belediyesi","Metropolitan or provincial capital city hall"]]]},
+  {"ne":"#kip [data-v=\"katilim\"][aria-pressed=true]","o":[
+   ["yok","",["Koyulaştıkça sandığa giden artar","Darker: higher turnout"]]]},
+  {"ne":".sahne:has(#kip [data-v=\"birinci\"][aria-pressed=true]) #leg .gec1","o":[
+   ["kare","#eef1f4",["Oy almadığı yer","No votes there"]]]},
+  {"ne":"#tur [data-v=\"igm\"][aria-pressed=true],#kip [data-v=\"katilim\"][aria-pressed=true],#kip [data-d][aria-pressed=true]","o":[
+   ["kare","#e3e8ee",["Sonuç bulunamadı","No result found"]]]},
+  {"ne":"#z input[aria-valuetext^=\"195\"],#z input[aria-valuetext^=\"196\"],#z input[aria-valuetext^=\"197\"],#z input[aria-valuetext^=\"198\"],#z input[aria-valuetext^=\"199\"]","o":[
+   ["yok","",["O yıl il olmayan yer, bağlı olduğu ilin renginde","Not yet a province: color of its province then"]]]}
+ ]
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Başka İstanbul</title>
+<meta name="claude:search" content="İstanbul üzerine veri hikâyeleri: evde konuşulan Kürtçe, dışlanma, göç, memleket, deprem, oylar ve eski yer adları. Her adımda bir altıgen harita ve kaynağı belli sayılar. Turkish data essays, scrollytelling, maps.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Açık verilerle yedi İstanbul hikâyesi."><link rel="icon" href="simge.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:title" content="Başka İstanbul"><meta property="og:description" content="Açık verilerle yedi İstanbul hikâyesi."><meta property="og:url" content="https://altigen-istanbul.pages.dev/hikayeler"><meta property="og:image" content="https://altigen-istanbul.pages.dev/kapak.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/yazi.css">
+<style>
+:root{color-scheme:light;--ink:#241318;--tas:#b8323a;--koyu:#6d1626;--acik:#f6d9cf}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 'Alegreya Sans',Calibri,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums tabular-nums}
+h1,h2,h3{font-family:'Alegreya SC',Georgia,serif;line-height:1.06;margin:0}
+.band{padding:clamp(28px,5vw,72px) max(5vw,16px)}.ic{max-width:1180px;margin:auto}
+header{background:var(--tas);color:#fff}header .ic{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}header h1{font-size:clamp(44px,7vw,92px)}header p{font-size:20px;max-width:40ch}header a{color:#fff;font-weight:700}
+nav{background:var(--koyu);display:flex;overflow-x:auto;padding:0 max(5vw,16px);position:sticky;top:0;z-index:5}nav a{color:#fff;text-decoration:none;padding:14px 16px;white-space:nowrap;font-weight:700;flex:none}nav a:hover{background:var(--tas)}
+canvas{width:100%;height:auto;display:block}
+.hik:nth-of-type(even){background:var(--acik)}.hik>.ic>h2{font-size:clamp(34px,5vw,60px);color:var(--koyu)}.oz{font-size:21px;max-width:50ch;margin:10px 0 0}
+.adim{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 44px;align-items:center;margin-top:44px}.adim h3{font-size:29px;margin-bottom:8px}.adim .h h3{font-size:19px;margin:14px 0 2px}.adim p{margin:8px 0;max-width:62ch}
+.buyuk{font:700 clamp(46px,6vw,76px)/1 'Alegreya SC',serif;color:var(--tas);display:block;margin:6px 0}
+.not{font-size:15.5px;color:#6b4a4f}figure{margin:0}figcaption{font-size:15px;color:#6b4a4f;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-top:6px}.rs{width:120px;height:11px;border-radius:3px}
+.cb{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:4px 12px;align-items:center;margin:8px 0}.cb dt{line-height:1.2}.cb dd{margin:0}.cb .c{height:15px;background:#0000000f;position:relative;border-radius:3px}.cb .c i{position:absolute;inset:0 auto 0 0;background:var(--tas);border-radius:3px}.cb .c u{position:absolute;top:5px;height:5px;background:#24131899}.cb .s{font-weight:800}
+footer{background:var(--koyu);color:#fff}footer a{color:#fff}
+@media(max-width:760px){header .ic,.adim{grid-template-columns:minmax(0,1fr)}body{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="ic"><div><h1>Başka İstanbul</h1><p>Aynı şehirde kim nerede yaşıyor, kim kendini dışarıda hissediyor, hangi adlar unutuldu? Yedi hikâye, hepsi açık veriden.</p><p><a href="index.html">Haritayı kendin gez</a></p></div><canvas id="kapak" width="926" height="608" aria-label="Evde Kürtçe konuşulan hanelerin haritası"></canvas></div></header>
+<nav id="nav"></nav>
+<div id="govde"><p class="band" id="durum">Veriler yükleniyor.</p></div>
+<footer class="band"><div class="ic"><p>Kaynaklar: TÜİK, YSK Açık Veri Portalı, İBB Açık Veri Portalı, OpenStreetMap katkıcıları (ODbL), Vikipedi. Anket sayıları tahmindir, ilçe düzeyinde hata payı yüksektir. Hiçbir harita tek tek insanlar hakkında bilgi vermez.</p><p>Bütün göstergeler, yöntem ve lisanslar <a href="index.html">Altıgen İstanbul</a> içindeki Almanak’ta.</p></div></footer>
+<script src="js/dil.js"></script><script src="js/veri.js"></script><script src="js/cizim.js"></script>
+<script>'use strict';const ST={mercek:'arazi',yil:2025,secim:'2024-byk',il:0,parti:'CHP',sa:'2023-cb2',sb:'2024-byk',sp:'KATILIM',i34:'yasam-kalitesi',kat:{}};</script>
+<script src="js/hikaye.js"></script>
+<script>
+'use strict';{
+const ARZ={1:[142,178,186],2:[104,139,104],3:[150,176,120],4:[186,200,140],5:[222,212,158],6:[216,200,180],7:[196,188,182],8:[226,214,186],9:[190,190,192],10:[150,186,130]};
+function ciz(c,a,beyaz){const h=D.hex,x=c.getContext('2d'),o=M[a.m],z=zaman(o),s=2,W=h.nc*s,H=h.nr*s;c.width=W;c.height=H;const al=o.ozel||o.parti||o.kat?[0,1]:alan(o),cI={},cM={};
+ for(let i=0;i<h.n;i++){const d=h.ilce[i],m=h.mah[i];if(d===255)continue;let r;if(o.ozel)r=ARZ[h.tur[i]]||ARZ[4];else if(h.tur[i]===1)r=ARZ[1];else if(o.h)r=renk(o,al,o.h(i));else if(o.m)r=m<65535?(cM[m]??=renk(o,al,o.m(m,z))):null;else r=cI[d]??=renk(o,al,o.i(d,z));r=r||[205,198,196];if(a.sec!=null&&d!==a.sec)r=mix(r,[255,255,255],.6);x.fillStyle=css(r);const id=h.id[i],q=(id/h.nc)|0;x.fillRect((id%h.nc)*s+(q&1),(h.nr-1-q)*s,s+.5,s+.5)}
+ x.fillStyle=beyaz?'#fff':'#241318';const ref=new Int32Array(h.nc*h.nr).fill(-1);h.id.forEach((id,i)=>ref[id]=h.ilce[i]);for(let i=0;i<h.n;i++){if(h.ilce[i]===255)continue;const id=h.id[i],a1=ref[id+1],b1=ref[id+h.nc],q=(id/h.nc)|0;if(a1!==h.ilce[i]&&a1>=0&&a1<255||b1!==h.ilce[i]&&b1>=0&&b1<255)x.fillRect((id%h.nc)*s+(q&1)+1,(h.nr-1-q)*s,1,1)}
+ const P=(X,Y)=>[(X-h.x0)/h.w*s,(h.nr-1-(Y-h.y0)/(1.5*h.r))*s];if(a.kat==='azinlik')D.nokta.azinlik.forEach(p=>{const[u,v]=P(p[1],p[2]);x.fillStyle=p[4]?'#111':/SİNAGOG/.test(p[3])?'#2456c4':/AYAZMA/.test(p[3])?'#4fbfd0':'#d9a21b';x.beginPath();x.arc(u,v,3.4,0,7);x.fill()});
+ if(a.kat==='adlar'){x.font='700 15px "Alegreya SC",serif';x.textAlign='center';const D_=[];D.adlar.filter(o=>o.t==='v'&&o.x!=null&&(!a.ad||o.yer===a.ad)).forEach(o=>{const[u,v]=P(o.x,o.y),t=o.eski.split(' ·')[0],w=x.measureText(t).width+10;if(D_.some(d=>Math.abs(d[0]-u)<(d[2]+w)/2&&Math.abs(d[1]-v)<20))return;D_.push([u,v,w]);x.fillStyle='#fff';x.fillRect(u-w/2,v-10,w,19);x.fillStyle='#6d1626';x.fillText(t,u,v+5)})}
+ if(!o.ozel&&!o.parti&&!o.kat){const st=[0,.25,.5,.75,1].map(t=>css(ramp(o.r,o.ters?1-t:t)));return`<b>${esc(lAd(a.m))}</b><span>${o.f(al[0])}</span><span class="rs" style="background:linear-gradient(90deg,${st})"></span><span>${o.f(al[1])}</span><span>${T(o.tip)}, ${esc(o.k[0])}</span>`}
+ if(o.parti||o.kat){const c={};for(let i=0;i<39;i++){const v=o.i(i,z),k=o.parti?v[0][0]:v;c[k]=(c[k]||0)+1}return`<b>${esc(lAd(a.m))}</b>`+Object.entries(c).sort((p,q)=>q[1]-p[1]).slice(0,8).map(([k])=>`<span><i style="display:inline-block;width:11px;height:11px;background:${o.parti?pR(k):katRenk(k)}"></i> ${esc(o.parti?pK(k):D.koken.iller[k])}</span>`).join('')+`<span>${esc(o.k[0])}</span>`}
+ return'<span>Zemin: ESA WorldCover, OpenStreetMap</span>'}
+(async()=>{try{await yukle(b=>document.querySelector('#durum')&&(document.querySelector('#durum').textContent='Veriler yükleniyor, '+(b/1e6).toFixed(1).replace('.',',')+' MB'))}catch(e){document.querySelector('#durum').textContent='Veriler yüklenemedi: '+e.message;return}
+ gostergeler();ciz(document.querySelector('#kapak'),{m:'a_ku'},1);document.querySelector('#nav').innerHTML=HIK.map((h,i)=>`<a href="#h${i}">${esc(h.ad)}</a>`).join('');
+ const G=document.querySelector('#govde');G.innerHTML='';
+ for(const[i,h]of HIK.entries()){const e=document.createElement('section');e.className='band hik';e.id='h'+i;e.innerHTML=`<div class="ic"><h2>${esc(h.ad)}</h2><p class="oz">${esc(h.oz)}</p></div>`;G.append(e);
+  for(const f of h.ad_){let a=f();if(a.y)ST.yil=a.y;else ST.yil=2025;if(a.s)ST.secim=a.s;if(a.il)ST.il=D.koken.iller.indexOf(a.il);if(a.sal)[ST.sa,ST.sb,ST.sp]=a.sal;a=f();const d=document.createElement('article');d.className='adim';d.innerHTML=`<div><h3>${esc(a.b)}</h3>${a.buyuk?`<span class="buyuk">${esc(a.buyuk)}</span>`:''}<div class="h">${a.h.replace(/ Haritaya dönünce lejanttaki listeden kendi ilini seçebilirsin\.| Bir etikete dokununca kaynağı açılır\.|Krem etiketler eski adlar, küçük yazılar bugünkü adlar\./g,'')}</div></div><figure><canvas role="img" aria-label="${esc(lAd(a.m))} haritası"></canvas><figcaption></figcaption></figure>`;e.firstChild.append(d);d.querySelector('figcaption').innerHTML=ciz(d.querySelector('canvas'),a)}
+  await new Promise(r=>setTimeout(r))}
+ if(location.hash)document.querySelector(location.hash)?.scrollIntoView();window.hazir=true})();
+}
+</script>
+</body>
+</html>

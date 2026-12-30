@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Shake the ballot box</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@112,800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#efe6cf;--panel:#fbf6e9;--ton:#e5dabd;--yazi:#23211c;--ikincil:#5a5546;--cizgi:#cfc2a0;--vurgu:#37414a;--vurguYazi:#fff;--deniz:#e9dfc5;--baslik:Anybody,sans-serif;--baslikKalin:800}
+h1,h2,h3,.buyuk{font-stretch:112%}
+.kimlik h1{letter-spacing:-.02em;line-height:1;font-size:clamp(32px,2.9vw,45px)}.kimlik{gap:10px}
+.buyuk{letter-spacing:-.02em;font-size:clamp(34px,2.9vw,44px)}.ayrinti h2{font-size:28px}
+.harita canvas{cursor:default}
+#yil{position:absolute;left:14px;max-width:calc(100% - 84px);background:#e9dfc5e8;border-radius:8px;top:14px;z-index:3;display:flex;gap:2px;flex-wrap:wrap}
+#yil button{min-height:44px;border:0;background:none;padding:3px 9px 0;font-weight:700;font-size:15.5px;border-bottom:3px solid transparent;color:var(--ikincil)}
+#yil button:hover{color:var(--yazi)}#yil button[aria-pressed=true]{color:var(--yazi);border-color:var(--yazi)}
+#kural{flex:1 1 380px;max-width:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:2px 16px;align-items:center;padding:9px 16px 8px}
+#kural output{font:800 25px/1 var(--baslik);font-stretch:112%;font-variant-numeric:tabular-nums;min-width:86px;padding-top:4px}
+#kural label{font-weight:700;font-size:15px}#kural .ray{height:44px}#kural .isr{top:27px}
+#kural button{min-height:44px;margin:0}#kural .dg{display:flex;gap:8px;min-width:300px}
+#dok{position:absolute;z-index:3;transform:translate(-50%,0);left:50%;font-weight:700;pointer-events:none;text-align:center;max-width:min(380px,90%);transition:opacity .4s}
+#hk{position:absolute;inset:0;pointer-events:none;z-index:2;font-weight:700;font-size:14.5px;line-height:1.1}#hk span{position:absolute;left:0;top:0;white-space:nowrap;text-align:center}#hk b{display:block;font:800 19px/1 var(--baslik);font-stretch:112%}
+#hk .orta b{font-size:24px}
+.pt{width:100%;margin-top:10px;font-size:16px}.pt th,.pt td{padding:7px 0 5px}.pt td.n,.pt th.n{padding-left:10px}.pt th{font-size:14.5px;color:var(--ikincil);font-weight:600;text-align:start}.pt th.n{text-align:end}.pt i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:8px;vertical-align:-1px;box-shadow:inset -2px -2px 3px #0003,inset 2px 2px 3px #fff8}.pt .gec{color:var(--ikincil)}.pt tr.gec td:first-child{text-decoration:line-through;text-decoration-thickness:1px}
+.ek{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}.ek>span{font-weight:600;font-size:15px;width:100%;margin-bottom:-4px;color:var(--ikincil)}
+.sec button{min-height:44px}
+@media(max-width:860px){#yil{left:0;right:0;max-width:none;border-radius:0;top:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:0 8px;background:linear-gradient(var(--deniz) 80%,transparent)}#yil::-webkit-scrollbar{display:none}#yil button{flex:none}.harita{height:min(76svh,620px)}#kural{grid-template-columns:auto minmax(0,1fr);max-width:none;padding:7px 12px 5px}#kural output{font-size:21px;min-width:0;grid-area:1/2;justify-self:end}#kural .ray{grid-column:1/-1}#kural .dg{grid-column:1/-1;min-height:44px}#hk{font-size:14px}#hk b{font-size:16px}.yakin{display:none}#ses{top:52px}}
+#h canvas{touch-action:none}#ses{position:absolute;right:14px;top:166px;z-index:2;width:44px;height:44px;border:0;border-radius:8px;background:var(--panel);display:grid;place-items:center;box-shadow:0 1px 6px #0003}
+@media(max-width:860px){#ses{right:8px;top:50px}.kimlik{display:contents}.kimlik>*{margin:0 18px 12px}.kimlik h1{margin-top:20px}.harita{order:1}#liste,#itt,#cb{order:2;margin:14px 18px 0}#itt,#cb{margin-top:10px}.ayrinti{order:3}#hk .orta b{font-size:18px}#hk .orta{font-size:14px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Shake the ballot box</h1>
+  <p>Every marble that falls out is one member of parliament. Change the rules and the same votes give a different parliament.</p>
+  <div id="ara"></div>
+  <div class="sec ek" id="liste" role="group" aria-label="How seats are shared out"><span>How seats are shared out</span><button data-v="il" aria-pressed="true">By province</button><button data-v="ulke" aria-pressed="false">One national list</button></div>
+  <div class="sec ek" id="itt" role="group" aria-label="Alliance rule"><span>Alliance rule</span><button data-v="yok" aria-pressed="false">None</button><button data-v="2018" aria-pressed="false">2018</button><button data-v="2023" aria-pressed="true">2022 change</button></div>
+  <div class="sec ek" id="cb" role="group" aria-label="District threshold and reserved seat"><span>District threshold and reserved seat</span><button data-v="1" aria-pressed="true">On</button><button data-v="0" aria-pressed="false">Off</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Filling the box…</div><div id="yil" role="group" aria-label="Election year"></div><div id="hk" aria-hidden="true"></div><div class="kutu" id="dok" hidden></div>
+  <div class="altlik"><div class="kutu" id="kural"><label for="baraj">National threshold</label><div class="ray"><input type="range" id="baraj" min="0" max="15" step="0.5"><div class="isr" aria-hidden="true"></div></div><output for="baraj"></output><div class="dg"><button type="button" class="dugme" id="bastan" hidden>Shake again</button><button type="button" class="dugme" id="gercek" hidden>Back to the real rule</button></div></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>How many votes did one seat take?</h2><p id="ta"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar">
+<li><a href="https://biruni.tuik.gov.tr/secimdagitimapp/secim.zul">Turkish Statistical Institute (TÜİK), election results system</a>: votes by electoral district and elected candidates, 1991–2023.</li>
+<li>State Institute of Statistics (DİE), books on the 1983 and 1987 general elections: votes, seats and vote thresholds by district (<a href="https://kutuphane.tuik.gov.tr/pdf/0012897.pdf">1983</a>, <a href="https://kutuphane.tuik.gov.tr/pdf/0013195.pdf">1987</a>).</li>
+<li><a href="https://www.resmigazete.gov.tr/arsiv/20950.pdf">Official Gazette, August 4, 1991, no. 20950</a>: decision of the Supreme Election Council (YSK) on the number of seats per district.</li>
+<li><a href="https://milletvekilim.com/">milletvekilim.com</a> (CC BY 4.0): votes for independent candidates in 2007 and 2011 and seats by district for 2002–2023, taken from the final results of the Supreme Election Council.</li>
+<li>Rules: <a href="https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2839.pdf">Law no. 2839 on parliamentary elections</a>, articles 4, 33 and 34; <a href="https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc070/kanuntbmmc070/kanuntbmmc07003377.pdf">laws no. 3377</a> and <a href="https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc070/kanuntbmmc070/kanuntbmmc07003404.pdf">3404</a> (the 1987 reserved seat).</li>
+<li>Province boundaries: geoBoundaries (CC BY 4.0).</li></ul></section>
+</main>
+<script type="module" src="sandik.js"></script>
+</body></html>

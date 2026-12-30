@@ -1,0 +1,21 @@
+{
+ "ad": "The black train",
+ "baslik": "The black train",
+ "kisa": "Black train",
+ "aciklama": "Turn the crank, lay the tracks of Türkiye in the years they opened, then board a train at any station and ride the network of that year.",
+ "metin": "In 1950 there was still no train to Van. The tracks got there in 1971, and the last stretch crossed the lake by ferry.",
+ "seo_baslik": "When did the railway reach each Turkish city?",
+ "seo_aciklama": "Turn the crank and lay the tracks: İzmir 1858, Ankara 1892. First train year for each province.",
+ "cevap": "The first track in present-day Turkey ran from İzmir to Gaziemir in 1858. Trains reached Manisa in 1865, Istanbul in 1871 and Ankara in 1892.",
+ "sorular": [
+  [
+   "Where was the first railway in present-day Turkey?",
+   "Between İzmir and Gaziemir. It opened in 1858."
+  ],
+  [
+   "When did the train reach Ankara?",
+   "In 1892, on the line from Haydarpaşa in Istanbul."
+  ]
+ ],
+ "veri_donemi": "1858–2026"
+}

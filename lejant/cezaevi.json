@@ -1,0 +1,12 @@
+{
+ "cip": 0,
+ "grup": [
+  {"b":["Cezaevinin türü","Type of prison"],"o":[
+   ["kutu","#46545c",["Kapalı","Closed"]],
+   ["kutu","#c9400a",["Yüksek güvenlikli","High-security"]],
+   ["kutu","#2b83a6",["Açık","Open"]],
+   ["kutu","#8b3f8f",["Kadın","Women"]],
+   ["kutu","#d29a00",["Çocuk ve gençlik","Children and youth"]],
+   ["kutu","#fff",["Kapanmış, bilinen cezaevi","Closed down, well known"],"#191d1f"]]}
+ ]
+}

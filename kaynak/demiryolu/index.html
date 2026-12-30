@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Demiryolları</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fffaf3;--zemin:#fbf0e5;--ton:#f3dfcd;--yazi:#2a120c;--ikincil:#6f4a3c;--cizgi:#e2c3ab;--vurgu:#8c1c13;--deniz:#c9d6d8;--baslik:"Alfa Slab One",serif;--baslikKalin:400}
+.kimlik h1{font-size:clamp(33px,2.75vw,44px);line-height:1.05}.ayrinti h2{font-size:26px;line-height:1.15}.alt h2{font-size:clamp(28px,3vw,42px)}.ren{display:inline-block;width:18px;height:5px;border-radius:2px;margin-right:7px;vertical-align:middle}#leg i{width:20px;height:6px;border-radius:2px}.iki{max-width:980px}#grup i{box-shadow:0 0 0 1.5px #5b0f0a}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Demiryolları</h1><p>1858’den bugüne hangi hat ne zaman açıldı, hangisi kapandı? Yılı ilerletin, bir hatta ya da istasyona basın.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Tür"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="uzunluk"><h2>Raylar ne kadar uzadı?</h2><p id="uzAlt"></p><div id="uz"></div></section>
+<section class="alt ton" id="yillar"><h2>Hangi dönemde ne kadar açıldı?</h2><p id="onAlt"></p><div id="on"></div></section>
+<section class="alt" id="hep"><h2>Bütün hatlar</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="demiryolu.js"></script></body></html>

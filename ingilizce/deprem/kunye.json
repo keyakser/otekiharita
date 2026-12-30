@@ -1,0 +1,25 @@
+{
+ "ad": "Earthquake map of Turkey",
+ "baslik": "Earthquakes",
+ "kisa": "Earthquakes",
+ "aciklama": "Earthquakes since 1903, active faults and death tolls. Choose a province to see what has happened within 100 km.",
+ "metin": "2,154 earthquakes of magnitude 4.5 and above since 1903, active faults and death tolls. Choose your province to see what has happened within 100 kilometers.",
+ "seo_baslik": "Turkey earthquake map with fault lines",
+ "seo_aciklama": "Earthquakes and active faults in Turkey since 1903, with death tolls. Tap a province to see what happened within 100 km.",
+ "cevap": "Since 1903, 1,023 earthquakes of magnitude 5 or above have been recorded in and around Turkey. The deadliest were the 6 February 2023 Pazarcık and Elbistan earthquakes, with 53,537 deaths. Sources: USGS, Kandilli Observatory, GEM faults.",
+ "sorular": [
+  [
+   "What is the deadliest earthquake on the map?",
+   "The Pazarcık and Elbistan earthquakes of 6 February 2023, with 53,537 deaths."
+  ],
+  [
+   "How strong was the 1939 Erzincan earthquake?",
+   "It had a magnitude of 7.8 and killed 32,968 people."
+  ],
+  [
+   "Does this map predict earthquakes?",
+   "No. It only shows past earthquakes and known faults."
+  ]
+ ],
+ "veri_donemi": "1903–2026"
+}

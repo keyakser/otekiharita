@@ -1,0 +1,21 @@
+{
+ "ad": "100-home building",
+ "baslik": "If Türkiye were a building of 100 homes",
+ "kisa": "100 homes",
+ "aciklama": "If Türkiye were a building of 100 homes, how many would be rented, have children or burn coal? Ask, and the windows light up. 81 provinces.",
+ "metin": "If Türkiye were a building of 100 homes, 42 would have children and 28 would be rented. Ask a question, look through a window, open your own province’s building.",
+ "seo_baslik": "If Turkey were a 100-home building",
+ "seo_aciklama": "28 of 100 homes are rented, 42 have children and 20 are single-person. TurkStat data for 81 provinces.",
+ "cevap": "If Turkey’s 27 million households were one building with 100 flats, 42 flats would have children, 20 would have a single resident, 28 would be rented and 33 would burn coal or wood. Source: TurkStat; household types from 2025, tenancy and fuel from a 2021 survey.",
+ "sorular": [
+  [
+   "What share of households in Turkey rent?",
+   "28 of every 100, and 37 of every 100 in Istanbul (2021)."
+  ],
+  [
+   "How many households have one person?",
+   "20 of every 100."
+  ]
+ ],
+ "veri_donemi": "household types 2025; tenancy and fuel 2021"
+}

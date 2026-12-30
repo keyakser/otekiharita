@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Trustee map</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#f7f5f8;--panel:#fff;--ton:#ebe6ef;--yazi:#211a29;--ikincil:#5f566a;--cizgi:#d8d0df;--vurgu:#6a2c9c;--deniz:#e2dfe8;--baslik:Archivo,sans-serif;--baslikKalin:800}
+h1,h2,h3,.buyuk{font-stretch:112%;letter-spacing:-.02em}.kimlik h1{font-size:clamp(34px,3.1vw,48px)}
+.ank{display:grid;gap:4px}.ank span,.tur{display:flex;gap:8px;align-items:center}.ank i,.tur i{flex:none;width:13px;height:13px;border-radius:50%}.tur{font-weight:600;margin-top:4px}
+.kart{border-top:1px solid var(--cizgi);padding:16px 0 4px}.kart:first-of-type{border-top:0}.kart h3{margin-top:0}
+.cz{display:block;width:100%;height:auto;overflow:visible}.cz text{font:600 14px Overpass,sans-serif;fill:var(--ikincil)}.cz circle{cursor:pointer}
+.ayl{overflow-x:auto}.ayl svg{min-width:760px}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Trustee map</h1><p>Since 2016, to which municipalities has a government-appointed trustee (kayyum) been sent in place of the elected mayor, when, on what grounds, and what happened next?</p><div id="ara"></div>
+  <div class="sec" id="tur" role="group" aria-label="Record type"><button data-v="kayyum" aria-pressed="true">Trustee</button><button data-v="suren" aria-pressed="false">Still in office</button><button data-v="mazbata" aria-pressed="false">Denied office</button><button data-v="vekil-secim" aria-pressed="false">Chosen by council</button></div>
+  <div class="sec" id="don" role="group" aria-label="Election term"></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>When?</h2><p>Each circle is a municipality, placed in the month it happened. Click a circle to open it on the map.</p><div class="ayl" id="cz"></div></section>
+<section class="alt ton"><h2>More than once</h2><p id="cAlt"></p><div id="c"></div></section>
+<section class="alt"><h2>All records</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="kayyum.js"></script></body></html>

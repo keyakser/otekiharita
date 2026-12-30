@@ -1,0 +1,25 @@
+{
+ "ad": "Trustee map",
+ "baslik": "Government trustees",
+ "kisa": "Trustees",
+ "aciklama": "Municipalities where the government has appointed a trustee since 2016: where, when, on what grounds, and what happened next.",
+ "metin": "Since 2016, trustees have been appointed 165 times to 115 municipalities. To which municipality, when, and in whose place?",
+ "seo_baslik": "Trustee mayors in Turkey: map since 2016",
+ "seo_aciklama": "Government trustees replaced elected mayors 165 times in 115 municipalities since 2016. Dates and grounds.",
+ "cevap": "Since 2016 government trustees (kayyum) have been appointed 165 times to 115 municipalities, most in Diyarbakır (24), Van (21) and Mardin (16). The newest appointment on the list is dated 23 March 2025 (Şişli); the list reflects the situation on 24 December 2026. Sources: Interior Ministry statements and news reports.",
+ "sorular": [
+  [
+   "How many municipalities in Turkey had a trustee appointed?",
+   "115 municipalities, 165 times in all, between 2016 and 24 December 2026."
+  ],
+  [
+   "When was the latest appointment on the list?",
+   "On 23 March 2025, in Şişli, Istanbul."
+  ],
+  [
+   "Which province had the most?",
+   "Diyarbakır, with 24 appointments."
+  ]
+ ],
+ "veri_donemi": "2016 to 24 December 2026"
+}

@@ -1,0 +1,20 @@
+{
+ "ad": "How many seconds until the earthquake arrives?",
+ "baslik": "Seconds to the earthquake",
+ "kisa": "Quake waves",
+ "aciklama": "Tap a point on the map and watch P and S waves cross Turkey at real speed. See how many seconds they take to reach a city.",
+ "metin": "Tap a point on the map and earthquake waves cross Turkey at their real speed. See how many seconds they take to reach a city.",
+ "seo_baslik": "How fast do earthquake waves reach you?",
+ "seo_aciklama": "Pick a point on the map and see how many seconds P and S waves take to reach your province. Not a prediction.",
+ "cevap": "Earthquake waves arrive within seconds, depending on distance. In the page’s Bolu example the S wave reaches Bolu, 5 km away, in 4 seconds and Zonguldak, 86 km away, in 27. Times are approximate; the velocity model is from Kalafat, Gürbüz and Üçer (1987). This page does not predict earthquakes.",
+ "sorular": [
+  [
+   "Which arrives first, the P wave or the S wave?",
+   "The P wave. In the Bolu example it reaches Düzce in 8 seconds and the S wave in 14."
+  ],
+  [
+   "What should I do when shaking starts?",
+   "Drop, cover and hold on, and stay where you are until it stops. The advice is from AFAD, Turkey’s disaster agency."
+  ]
+ ]
+}

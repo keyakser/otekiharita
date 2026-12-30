@@ -1,0 +1,27 @@
+/* Rapor ekranı: solda seçimler, sağda kâğıt sayfalar */
+#rp{display:grid;grid-template-columns:minmax(270px,340px) minmax(0,1fr);gap:28px;max-width:1500px!important;align-items:start}
+#rpSol{position:sticky;top:0;max-height:calc(100dvh - 170px);display:flex;flex-direction:column;background:var(--pano);border:1px solid var(--cizgi);border-radius:8px;overflow:hidden}
+#rpF{overflow:auto;padding:4px 16px 12px;overscroll-behavior:contain}
+#rp fieldset{border:0;margin:0;padding:12px 0;border-bottom:1px solid var(--cizgi)}#rp fieldset:last-child{border:0}
+#rp legend{font:700 18px/1.2 'Alegreya SC',Georgia,serif;padding:12px 0 0;float:left;width:100%}#rp legend+*{clear:both}
+#rp select,#rpOrg{width:100%;min-height:42px;margin-top:8px;padding:0 10px;border-radius:6px;border:1px solid var(--cizgi);background:#0a2026;color:var(--yazi)}
+.rpS1 button{display:flex;justify-content:space-between;gap:10px;align-items:baseline;width:100%;min-height:42px;padding:8px 10px;margin-top:4px;text-align:left;border:1px solid transparent;border-radius:6px}
+.rpS1 button span{color:var(--sol);font-size:14px;text-align:right}.rpS1 button:hover{background:var(--pano2)}
+.rpS1 button[aria-pressed=true]{border-color:#c9a14c;background:var(--pano2)}.rpS1 button[aria-pressed=true] b{color:var(--sari)}
+.rpC{display:flex;flex-wrap:wrap;gap:6px;padding-top:8px}.rpC button{min-height:36px;padding:0 12px;border-radius:18px;background:#8e2f2b;color:#fff;font-weight:700}.rpC button:disabled{cursor:default}.rpC i{font-style:normal;opacity:.8;margin-left:4px}
+#rp details{border-top:1px solid #ffffff12}#rp details:first-of-type{margin-top:6px;clear:both}
+#rp summary{display:flex;align-items:center;gap:10px;min-height:42px;cursor:pointer;list-style:none;font-weight:700}#rp summary::-webkit-details-marker{display:none}#rp summary small{margin-left:auto;color:var(--sol);font-weight:400}
+#rp summary::after{content:'';border:5px solid transparent;border-top-color:var(--sol);transform:translateY(3px)}#rp details[open] summary::after{transform:rotate(180deg) translateY(3px)}
+#rp input[type=checkbox]{width:18px;height:18px;accent-color:#c9a14c;flex:none;margin:0}
+#rp details label{display:flex;gap:10px;align-items:center;min-height:36px;padding:2px 0 2px 14px}#rp details .kapali{opacity:.5}
+#rp .not{font-size:14px;color:var(--sol);margin:8px 0 4px}
+#rpDg{padding:12px 16px;border-top:1px solid var(--cizgi);background:var(--pano2);display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:none}#rpDg p{grid-column:1/-1;margin:0;min-height:1.4em}#rpDg button{min-height:46px}#rpDg button:disabled{opacity:.5}
+#rpO>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.rpK{background:#fbf7ee;color:#232b36;padding:14px 14px 10px;border-top:4px solid #a9812f;border-radius:2px}.rpK b{display:block;font:700 18px/1.15 'Alegreya SC',Georgia,serif;color:#14233a}.rpK span{font-size:14px;color:#5a626d}
+.rpK p{display:flex;gap:14px;margin:6px 0 0!important}.rpK a{color:#8e2f2b;font-weight:700;min-height:36px;display:inline-flex;align-items:center}
+#rpSag h2 small{font:400 16px 'Alegreya Sans',sans-serif;color:var(--sol);margin-left:6px}
+#rpP{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:22px}
+#rpP figure{margin:0;box-shadow:0 8px 26px #0006;content-visibility:auto;contain-intrinsic-size:430px 608px;aspect-ratio:210/297;background:#fbf7ee}
+.rpS{display:block;width:100%;height:auto;font-kerning:none;font-variant-ligatures:none;font-variant-numeric:normal;font-feature-settings:normal;letter-spacing:0}
+.rpS text{white-space:pre}
+@media(max-width:900px){#rp{grid-template-columns:minmax(0,1fr)}#rpSol{position:static;max-height:none}#rpF{overflow:visible}#rpDg{position:sticky;bottom:0}}

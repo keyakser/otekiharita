@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Mevsimlik işçilerin yolu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aleo:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fffaf1;--zemin:#fdf4e3;--ton:#f6e3c2;--yazi:#3a2208;--ikincil:#6f5434;--cizgi:#e3cda6;--vurgu:#7a3b10;--deniz:#dbe6e4;--baslik:Aleo,serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(34px,3vw,48px);line-height:1.08}.ayrinti h2{font-size:26px;line-height:1.2}.buyuk{font-size:44px}#leg{display:flex;flex-wrap:wrap;gap:4px 18px}#leg span{display:inline-flex;align-items:center;gap:7px;font-size:15px}#leg svg{flex:none}.iller{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}.iller button{font:inherit;font-size:16px;color:var(--yazi);background:none;border:0;border-bottom:2px solid var(--r,var(--cizgi));padding:5px 2px;margin-right:8px;cursor:pointer}.iller button:hover{color:var(--vurgu)}.iller b{font-weight:700;color:var(--ikincil);font-size:15px}.ayser{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;margin:10px 0 4px}.ayser i{height:16px;background:var(--ton);display:flex;overflow:hidden}.ayser i u,.tak i u{flex:1;display:block}.ayser span{font-size:14px;font-style:normal;text-align:center;color:var(--ikincil)}.tak{max-width:1240px;display:grid;grid-template-columns:minmax(118px,170px) 1fr;gap:3px 12px;align-items:center}.tak button{font:inherit;font-weight:600;text-align:left;color:var(--yazi);background:none;border:0;padding:4px 0;cursor:pointer}.tak button:hover{color:var(--vurgu);text-decoration:underline}.tak p{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;margin:0}.tak p i{height:22px;background:var(--ton);display:flex}.tak p.bs{position:sticky;top:0;background:var(--zemin);padding:6px 0;font-weight:700;font-size:15px;z-index:1}.tak p.bs span{text-align:center}.renkler{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 18px}.renkler span{display:inline-flex;align-items:center;gap:7px}.renkler i{width:16px;height:16px;display:block}.uc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;max-width:1240px}@media(max-width:860px){.uc{grid-template-columns:minmax(0,1fr)}.tak{grid-template-columns:104px 1fr;gap:3px 8px}}.kaza{list-style:none;margin:0;padding:0}.kaza li{padding:12px 0;border-top:1px solid var(--cizgi)}.kaza b{display:block}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Mevsimlik işçilerin yolu</h1><p>Tarla işçileri hangi ilden yola çıkıyor, hangi ay nereye varıyor? Ayı değiştirin ya da bir ile basın.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Ürün"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="takvim"><h2>Hangi ay, hangi ilde, hangi iş?</h2><p id="tkAlt"></p><div id="tk"></div></section>
+<section class="alt ton" id="yevmiye"><h2>Bir gün çalışınca kaç lira?</h2><p id="ucAlt"></p><div id="uc"></div></section>
+<section class="alt" id="olum"><h2>Tarlada ve yolda ölenler</h2><p id="olAlt"></p><div id="ol"></div></section>
+<section class="alt ton" id="hep"><h2>Bütün kayıtlar</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="mevsimlik.js"></script></body></html>

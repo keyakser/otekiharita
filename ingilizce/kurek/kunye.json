@@ -1,0 +1,20 @@
+{
+ "ad": "Dig down through time",
+ "baslik": "Grab a shovel",
+ "kisa": "Dig",
+ "aciklama": "Pick a place in Turkey and dig. The deeper you go, the older it gets: Ottoman, Byzantine, Roman, Bronze Age, Neolithic.",
+ "metin": "Dig into Turkey and time runs backward. Each layer holds a real site, down to Karain Cave near Antalya, about 150,000 years old.",
+ "seo_baslik": "Dig through Turkey’s history: an interactive map",
+ "seo_aciklama": "Pick a spot and dig: real Ottoman, Byzantine, Roman and Stone Age sites appear layer by layer.",
+ "cevap": "This is a digging game: the deeper you go on the map, the further back in time you travel. It holds 991 ancient cities, mounds, castles and caves with a known period, in ten layers. The fullest layer is Roman, with 522 sites in 63 provinces.",
+ "sorular": [
+  [
+   "How many Roman-era sites are there in Turkey?",
+   "On this map, 522 sites in 63 provinces have a Roman layer."
+  ],
+  [
+   "Which periods does the map cover?",
+   "Ten periods, from the Ottomans back to the Palaeolithic, including the Bronze Age, Rome and Byzantium."
+  ]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "ad": "Minutes for a loaf",
+ "baslik": "Minutes for a loaf",
+ "kisa": "Work time",
+ "aciklama": "How many minutes, hours or years of minimum-wage work do bread, beef, gasoline, rent and a home cost in Turkey? 2005–2026.",
+ "metin": "Prices in time worked instead of lira. A 200-gram loaf takes 7 minutes; a 100 m² home in İstanbul takes 27 years.",
+ "seo_baslik": "What does an hour of work buy in Turkey?",
+ "seo_aciklama": "Bread, beef, gasoline, power, rent and homes in hours of minimum-wage work in Turkey, 2005–2026.",
+ "cevap": "In 2026, on the net minimum wage, a 200-gram loaf takes 7.3 minutes of work, a liter of gasoline 31 minutes and a kilo of ground beef 4 hours 10 minutes. In 2005 bread took about 11.2 minutes and gasoline 86. A 100 m² home takes 16 years at the median for Turkey and 26.9 years in İstanbul, if the whole wage is set aside.",
+ "sorular": [
+  [
+   "How many hours of work is the rent for 100 m²?",
+   "In 2026, 191 hours at the median for Turkey, 330 in İstanbul and 123 in Van. A month of work is taken as 195 hours."
+  ],
+  [
+   "How long does it take to buy a home on the minimum wage?",
+   "Setting aside the whole wage, a 100 m² home takes 26.9 years in İstanbul, 25.5 in Muğla and 6.5 in Ağrı. In Muğla it was 48.3 years in 2022."
+  ],
+  [
+   "How is the hourly wage worked out?",
+   "The monthly net wage is divided by 195 hours: 45 hours a week, 52 weeks a year. With the 225 hours used in the legal calculation, times are about 15% longer."
+  ]
+ ],
+ "veri_donemi": "2005–2026, November prices"
+}

@@ -1,0 +1,27 @@
+{
+ "leg": ["İlin rengi", "Province color"],
+ "cip": 0,
+ "grup": [
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=oran][aria-pressed=true]", "o": [
+    ["yok", "", ["100 çocuğa (0–14) düşen yaşlı (65+)", "Elderly (65+) per 100 children (0–14)"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=cocuk][aria-pressed=true]", "o": [
+    ["yok", "", ["14 yaş ve altının payı", "Share aged 14 and under"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=yasli][aria-pressed=true]", "o": [
+    ["yok", "", ["65 yaş ve üstünün payı", "Share aged 65 and over"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=ortanca][aria-pressed=true]", "o": [
+    ["yok", "", ["Ortanca yaş: yarısı daha genç", "Median age: half are younger"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=tdh][aria-pressed=true]", "o": [
+    ["yok", "", ["Kadın başına çocuk", "Children per woman"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=artis][aria-pressed=true]", "o": [
+    ["yok", "", ["Bin kişide doğum eksi ölüm", "Births minus deaths per 1,000 people"]]
+  ]},
+  {"ne": ".sahne:has(#kip [data-v=oran][aria-pressed=true]) #z:not([hidden]) input[aria-valuetext^=\"19\"],.sahne:has(#kip [data-v=cocuk][aria-pressed=true]) #z:not([hidden]) input[aria-valuetext^=\"19\"],.sahne:has(#kip [data-v=yasli][aria-pressed=true]) #z:not([hidden]) input[aria-valuetext^=\"19\"],.sahne:has(#kip [data-v=ortanca][aria-pressed=true]) #z:not([hidden]) input[aria-valuetext^=\"19\"]", "o": [
+    ["yok", "", ["O yıl il olmayan yer, bağlı olduğu ilin renginde", "Places not yet provinces take their parent province’s color"]]
+  ]}
+ ]
+}

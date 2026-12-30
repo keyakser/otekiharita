@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Filmler nerede çekildi?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#1c1b1a;--zemin:#141414;--ton:#201f1d;--yazi:#f5f1ea;--ikincil:#c4bdb1;--cizgi:#45413b;--vurgu:#ff6a5e;--vurguYazi:#141414;--deniz:#0c0c0c;--baslik:"Anton",sans-serif;--baslikKalin:400}
+.kimlik h1{font-size:clamp(44px,4vw,64px);line-height:1.12;letter-spacing:.005em}.ayrinti h2{font-size:33px;line-height:1.2}.alt h2{line-height:1.2}.ayrinti h3,.alt h3{font-size:21px;line-height:1.3;letter-spacing:.01em}.buyuk{line-height:1.15}.ank .kr{display:inline-block;border-radius:2px;width:18px;height:12px}.odul{margin:14px 0 0;padding:0;list-style:none}.odul li{padding:8px 0;border-top:1px solid var(--cizgi)}.yerl{margin:0;padding:0;list-style:none}.yerl li{padding:7px 0;border-top:1px solid var(--cizgi)}.yerl small{color:var(--ikincil);font-size:15px;display:block}.kiya{list-style:none;margin:0;padding:0;columns:2 420px;column-gap:56px}.kiya li{break-inside:avoid;border-top:1.5px solid var(--cizgi)}.kiya button{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;padding:16px 0 18px}.kiya button:hover b,.kiya button:focus-visible b{color:var(--vurgu)}.kiya button:focus-visible{outline:2px solid var(--vurgu);outline-offset:3px}.kiya b{display:block;font:400 25px/1.3 var(--baslik)}.kiya span{color:var(--ikincil)}.liste.cok{columns:3 300px;column-gap:44px}.liste.cok li{break-inside:avoid}.dilb{margin-top:34px}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Filmler nerede çekildi?</h1><p>1932’den bugüne 471 film ve dizi. Bir işarete, ile ya da filmin adına basın; kamera nereye kurulmuş, görün.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Tür"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="baskayer"><h2>Başka yeri oynayan yerler</h2><p id="byAlt"></p><div id="by"></div></section>
+<section class="alt ton" id="iller"><h2>Kamera en çok nereye kuruldu?</h2><p id="ikAlt"></p><div id="ik"></div></section>
+<section class="alt" id="diller"><h2>Türkçeden başka diller</h2><p id="dlAlt"></p><div id="dl"></div></section>
+<section class="alt ton" id="yolfilmleri"><h2>En çok yer değiştirenler</h2><p id="yfAlt"></p><div id="yf"></div></section>
+<section class="alt" id="hep"><h2>Bütün filmler</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="film.js"></script></body></html>

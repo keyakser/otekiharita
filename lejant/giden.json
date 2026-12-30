@@ -1,0 +1,22 @@
+{
+ "grup": [
+  {"b": ["Yıl seçili değilken: kaç göç, sürgün", "No year selected: migrations, exiles"], "ne": "#kip [data-v=\"dalga\"][aria-pressed=true]", "o": [
+    ["kare", "#fdf6f2", ["Yok", "None"]],
+    ["kare", "#fbe6db", ["1–2", "1–2"]],
+    ["kare", "#f6cdbb", ["3–4", "3–4"]],
+    ["kare", "#eeae98", ["5–6", "5–6"]],
+    ["kare", "#e08b77", ["7–8", "7–8"]],
+    ["kare", "#cb6560", ["9 ve üstü", "9 or more"]]
+  ]},
+  {"b": ["Yıl ya da göç seçiliyken", "Year or migration selected"], "ne": "#kip [data-v=\"dalga\"][aria-pressed=true]", "o": [
+    ["ok", "#c4512b", ["Ok ve il: gidenlerin rengi", "Arrow and province: color of who left"]],
+    ["yok", "", ["Okun ucunda: gittikleri yer", "At the arrow’s end: where they went"]]
+  ]},
+  {"ne": "#kip [data-v=\"kalan\"][aria-pressed=true]", "o": [
+    ["kare", "#e9e4e2", ["Kayıt yok", "No record"]]
+  ]},
+  {"b": ["Bir nokta", "One dot"], "ne": "#kip [data-v=\"yer\"][aria-pressed=true]", "o": [
+    ["yok", "", ["Halkı gitmek zorunda kalan köy, kasaba, mahalle", "Village, town or neighborhood whose people had to leave"]]
+  ]}
+ ]
+}

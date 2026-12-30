@@ -1,0 +1,55 @@
+{
+ "cip": 0,
+ "grup": [
+  {
+   "b": [
+    "Bina",
+    "Building"
+   ],
+   "o": [
+    [
+     "cizgi",
+     "#d9a22e",
+     [
+      "İlin ilçelerinin katları",
+      "Floors of the province’s districts"
+     ]
+    ],
+    [
+     "<svg width=\"20\" height=\"16\" viewBox=\"0 0 20 16\" aria-hidden=\"true\"><rect x=\"1.5\" y=\"1.5\" width=\"17\" height=\"13\" fill=\"#e8404f\" stroke=\"#d8a84a\" stroke-width=\"2\"/></svg>",
+     "",
+     [
+      "Asansör kabini",
+      "Elevator cabin"
+     ]
+    ]
+   ],
+   "ne": "#saft svg"
+  },
+  {
+   "b": [
+    "Kapının ardı",
+    "Behind the door"
+   ],
+   "o": [
+    [
+     "kare",
+     "#8c1626",
+     [
+      "Kattaki ilçe",
+      "District on this floor"
+     ]
+    ],
+    [
+     "kare",
+     "#ecdcba",
+     [
+      "İlin öteki ilçeleri",
+      "Other districts of the province"
+     ],
+     "#c9b27e"
+    ]
+   ]
+  }
+ ]
+}

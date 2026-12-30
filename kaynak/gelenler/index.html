@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Türkiye’ye gelenler</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#2a1526;--panel:#3b2036;--ton:#341b30;--yazi:#fdeee6;--ikincil:#d9b9bb;--cizgi:#64404f;--vurgu:#ff9e6d;--vurguYazi:#2a1526;--deniz:#1d0d1b;--baslik:"Young Serif",serif;--baslikKalin:400;--kal:#ffc46b;--sig:#ff7f73;--otr:#a9b8ff}
+.kimlik h1{font-size:clamp(32px,2.9vw,44px)}.buyuk{font-size:42px}
+.ramp{display:flex;height:10px;border-radius:2px;overflow:hidden;margin:7px 0 4px;width:220px}.ramp i{flex:1}.uc{display:flex;justify-content:space-between;font-size:13.5px}
+#leg{max-width:360px}.altlik .kutu,.altlik .zaman,.yakin,.ipucu{background:#512c48}.dal{list-style:none;margin:10px 0 0;padding:0}.dal li{padding:11px 0 9px;border-top:1px solid var(--cizgi)}.dal li:first-child{border:0}.dal b{display:block}.dal span{color:var(--ikincil);font-size:15.5px}
+.dal i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-inline-end:8px}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Türkiye’ye gelenler</h1>
+  <p>1923’ten bugüne Türkiye hangi ülkelerden göç aldı, bu insanlar hangi yıllarda geldi?</p>
+  <div id="ara"></div>
+  <div class="sec" id="mod" role="group" aria-label="Görünüm"><button data-v="yil" aria-pressed="true">Hangi yıl geldiler?</button><button data-v="bug" aria-pressed="false">Bugün kimler yaşıyor?</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>Kim, ne zaman geldi?</h2><p>Her şerit kendi en yoğun yılına göre çizildi. Geniş bloklar birkaç yılın toplamıdır; yüksekliği yıllık ortalamayı gösterir.</p><p class="anah"><span><i style="background:var(--kal)"></i>Göçmen ve mübadil olarak yerleşenler</span><span><i style="background:var(--sig)"></i>Savaştan ya da baskıdan kaçıp sığınanlar</span><span><i style="background:var(--otr)"></i>Oturma izniyle gelenler (1995–1998, 2010, 2016–2024)</span></p><div id="s"></div></section>
+<section class="alt ton"><h2>En büyük göçler</h2><p>Türkiye’nin aldığı toplu göçler, gelen kişi sayısına göre. Hepsi kalmadı: 1991’de gelen 467 bin Iraklıdan yıl sonunda Türkiye’de 28 bin kişi kalmıştı.</p><div id="b" style="max-width:820px"></div></section>
+<section class="alt"><h2>1923–1970: yıl yıl gelen göçmenler</h2><p>Cumhuriyet’in ilk 48 yılında 1,25 milyon göçmen kaydedildi. Yarısı ilk on bir yılda geldi.</p><div id="y"></div></section>
+<section class="alt ton"><h2>Bugün Türkiye’de yaşayanlar</h2><p>Nüfus kaydında doğum yeri yurt dışı olanlar. Geçici koruma altındaki Suriyeliler bu kayıtta yok.</p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Kaynaklar</h2><ul class="kaynaklar">
+<li><a href="https://ammeidaresi.hacibayram.edu.tr/documents/article/1/3/4/1_geray.pdf">Cevat Geray, Türkiye’den ve Türkiye’ye göçler</a>: 1923–1970 arasında gelenler, yıllara ve ülkelere göre.</li>
+<li><a href="https://goc.gov.tr/kitlesel-akinlar">Göç İdaresi Başkanlığı, Kitlesel Akınlar</a>: Yugoslavya, Bulgaristan 1968–1979, Romanya, Irak 1988 ve 1991, Afganistan, Bosna, Kosova, Makedonya.</li>
+<li><a href="https://atamdergi.gov.tr/tam-metin-pdf/92/tur">Yusuf Sarınay, Atatürk Araştırma Merkezi Dergisi</a>: 1989 Bulgaristan göçü ve geri dönenler, Bulgaristan toplamı.</li>
+<li><a href="https://www.unhcr.org/refugee-statistics/">UNHCR</a>: Türkiye’deki mülteciler ve sığınmacılar, 1985–2026.</li>
+<li><a href="https://veriportali.tuik.gov.tr/">TÜİK, Adrese Dayalı Nüfus Kayıt Sistemi</a>: doğum yeri ülkesine göre nüfus (2014–2025), yabancı nüfus (2023–2025).</li>
+<li><a href="https://data-explorer.oecd.org/">OECD, International Migration Database</a>: her yıl gelen yabancılar, yurttaşlığa göre.</li>
+<li>Ülke sınırları: Natural Earth (kamu malı).</li></ul></section>
+</main>
+<script type="module">
+import{$,$$,harita,al,say,yuz,kisa,arama,zaman,cubuklar,cizgi,tablo,notlar,secenek,seritler,dunya,AZ}from'../ortak/harita.js';
+const D=await al('veri.json'),RK={kal:'#ffc46b',sig:'#ff7f73',otr:'#a9b8ff'},TA={kal:'göçmen',sig:'sığınma',otr:'oturma izni'};
+// [satır, harita ülkeleri, ilk yıl, son yıl, kişi, tür, açıklama]
+const S=[
+ ['GR',['GR'],1923,1933,384000,'kal','Türkiye–Yunanistan nüfus mübadelesiyle gelen Müslümanlar'],['GR',['GR'],1945,1960,23788,'kal','Önce sığınanlar, 1950’den sonra serbest göçmenler'],['GR',['GR'],1961,1970,712,'kal','Serbest göçmenler'],
+ ['BG',['BG'],1923,1933,101507,'kal','1925 ikamet sözleşmesiyle gelenler (sayımlardan tahmin)'],['BG',['BG'],1935,1940,95511,'kal','Göç anlaşması ve savaş öncesi yıllar'],['BG',['BG'],1950,1951,154385,'kal','Bulgaristan’ın sınır dışı ettiği Türkler'],['BG',['BG'],1968,1979,116521,'kal','Yakın Akraba Göçü Anlaşması'],['BG',['BG'],1989,1989,345960,'sig','Zorunlu göç. 133.272 kişi sonra geri döndü'],
+ ['YU',['MK','RS','BA','XK','ME'],1923,1933,108179,'kal','İlk büyük göç 1924’te başladı (sayımlardan tahmin)'],['YU',['MK','RS','BA','XK','ME'],1952,1960,151812,'kal','1953 “Serbest Göç Anlaşması” yılları. En kalabalık yıllar 1956 ve 1957'],['YU',['MK','RS','BA','XK','ME'],1961,1970,30368,'kal','Serbest göçmenler'],['YU',['BA'],1992,1998,20000,'sig','Bosna Savaşı'],['YU',['XK'],1999,1999,17746,'sig','Kosova Savaşı'],['YU',['MK'],2001,2001,10500,'sig','Makedonya’daki çatışmalar'],
+ ['RO',['RO'],1923,1933,33852,'kal','İskânlı ve serbest göçmenler (sayımlardan tahmin)'],['RO',['RO'],1934,1960,87476,'kal','Yaklaşık üçte ikisi 1934–1938 arasında geldi'],
+ ['AF',['AF'],1982,1982,4163,'kal','Sovyet işgalinden sonra getirilip yerleştirilenler'],
+ ['IQ',['IQ'],1988,1988,51542,'sig','Halepçe katliamının ardından Kuzey Irak’tan kaçanlar'],['IQ',['IQ'],1991,1991,467489,'sig','Körfez Savaşı sonrası kaçanlar. Yıl sonunda 28 bini Türkiye’deydi'],
+];
+const mu=k=>Object.fromEntries(D.mulk[k]);{const m=mu('SY');for(let y=2012;y<=2021;y++){const d=m[y]-(m[y-1]||0);if(d>0)S.push(['SY',['SY'],y,y,d,'sig','Suriye savaşı: koruma altındaki kişi sayısındaki artış'])}}
+const YENI=['IQ','AF','IR','RU','TM','UZ','AZ','UA','KZ','SY','BG','GR','DE'];for(const k of YENI)D.ak[k].forEach((v,j)=>{const y=D.akY[j];if(v&&!(k==='SY'&&y<2022&&y>2011))S.push([k,[k],y,y,v,'otr','Bir yıl içinde gelen yurttaşları'])});
+const AD={...D.ad,YU:'Eski Yugoslavya'},YL=Object.fromEntries(D.yillik);
+const son=a=>a?.[a.length-1],bugun=k=>son(D.dogum[k])?.[1]||0,GK=son(D.mulk.SY)[1],TOP=son(D.dogum._T)[1];
+let mod='yil',il=null,yil=1923;
+const aktif=y=>S.filter(s=>s[2]<=y&&s[3]>=y),boyu=s=>s[4]/(s[3]-s[2]+1),satirOf=k=>['MK','RS','BA','XK','ME','HR','SI'].includes(k)?'YU':k;
+const RM=['#4a2a44','#6e3a50','#99505a','#c86c5f','#f2946a','#ffc99a'],EM=[1e3,1e4,4e4,12e4,3e5],renk=v=>RM[EM.findIndex(x=>v<x)<0?5:EM.findIndex(x=>v<x)];
+const P=(a,b)=>dunya(a,b),[x0,y0]=P(5,57),[x1,y1]=P(76,23);
+let L=[];const oklar=()=>{L=[];if(mod==='bug')return;const g=aktif(yil).flatMap(s=>s[1].slice(0,1).map(k=>({k,v:boyu(s),r:RK[s[5]]})));L=g.map((o,j)=>{const p=H.il[o.k].m,q=H.il.TR.m,dx=q[0]-p[0],dy=q[1]-p[1],u=Math.hypot(dx,dy);return{...o,g:Math.min(1,Math.max(.09,Math.sqrt(o.v/45e4))),p,q,c:[(p[0]+q[0])/2+dy*.17,(p[1]+q[1])/2-dx*.17],f:j*.37%1,u}}).sort((a,b)=>b.v-a.v)};
+const H=await harita({el:$('#h'),ad:'Türkiye ve çevresindeki ülkeler haritası. Ülke seçmek için soldaki aramayı kullanabilirsiniz.',iller:'../ortak/geo/ulkeler.json',kabartma:false,cerceve:[x0,y0,x1,y1],enCok:1.2,ilCok:.3,butun:'Bütün harita',yazitipi:'Overpass',
+ pay:()=>innerWidth>860?{s:10,g:10,u:10,a:70}:{s:2,g:2,u:46,a:90},
+ renk:{deniz:'#1d0d1b',kara:'#3a2136',sinir:'#1d0d1b',yazi:'#fdeee6',hale:'#1d0d1bd8',vurgu:'#fff'},
+ ilRengi:i=>i.k==='TR'?'#fdeee6':mod==='bug'?(bugun(i.k)?renk(bugun(i.k)):null):(()=>{const s=aktif(yil).find(s=>s[1].includes(i.k));return s?'#7a4350':null})(),
+ etiketEsik:innerWidth>860?34:20,etiketSira:i=>i.k==='TR'?1e12:mod==='bug'?bugun(i.k):(aktif(yil).some(s=>s[1][0]===i.k)?1e9+aktif(yil).filter(s=>s[1][0]===i.k).reduce((a,s)=>a+boyu(s),0):bugun(i.k)/1e6),
+ etiketYaz:i=>{if(i.k==='TR')return i.n;if(mod==='bug')return bugun(i.k)>=5000?`${i.n} ${kisa(bugun(i.k))}`:i.n;const s=aktif(yil).filter(s=>s[1][0]===i.k);return s.length?`${s[0][0]==='YU'&&s[0][1].length>1?'Yugoslavya':i.n} ${kisa(s.reduce((a,x)=>a+x[4],0))}`:i.n},
+ ciz(c,H,t){if(!L.length)return;H.ekranKur();const s=H.g.s,es=innerWidth<700?.6:1;c.lineCap='round';for(const o of L){const[a0,b0]=H.ekran(...o.p),[a1,b1]=H.ekran(...o.c),[a2,b2]=H.ekran(...o.q),w=(1+o.g*18)*es;c.strokeStyle=o.r;c.globalAlpha=.45+.35*o.g;c.lineWidth=w;c.beginPath();c.moveTo(a0,b0);c.quadraticCurveTo(a1,b1,a2,b2);c.stroke();c.globalAlpha=1;
+  const n=AZ?1:Math.max(1,Math.round(o.u*s/90)),h=AZ?.6:t*.07/(o.u*s+120);c.fillStyle='#1d0d1b';c.strokeStyle=o.r;c.lineWidth=1.5;for(let i=0;i<n;i++){const u=(h+o.f+i/n)%1,q=1-u;c.beginPath();c.arc(q*q*a0+2*q*u*a1+u*u*a2,q*q*b0+2*q*u*b1+u*u*b2,(1.8+o.g*3.4)*es,0,7);c.fill();c.stroke()}}},
+ ipucu:o=>{const k=o.il;if(k==='TR')return null;const s=aktif(yil).filter(s=>s[1].includes(k));return`<b>${H.il[k].n}</b>${mod==='bug'?(bugun(k)?`${say(bugun(k))} kişi burada doğdu`:'Kayıt yok'):s.length?s.map(x=>`${x[2]===x[3]?x[2]:x[2]+'–'+x[3]}: ${say(x[4])} kişi`).join('<br>'):`${yil} için kayıt yok`}`},
+ tikla:o=>o?.il&&o.il!=='TR'&&(bugun(o.il)||S.some(s=>s[1].includes(o.il)))?sec(o.il):sec(null)});
+$('.yuk').remove();
+const donem=s=>s[2]===s[3]?s[2]:s[2]+'–'+s[3];
+const lejant=()=>{const t=[...new Set(aktif(yil).map(s=>s[5]))];$('#leg').innerHTML=mod==='bug'?`Türkiye’de yaşayan, o ülkede doğmuş kişi (2025)<div class="ramp">${RM.map(x=>`<i style="background:${x}"></i>`).join('')}</div><div class="uc"><span>binden az</span><span>300 binden çok</span></div>`:t.length?`<b>${yil}</b><br>${t.map(x=>`<i style="display:inline-block;width:20px;height:5px;border-radius:3px;background:${RK[x]};vertical-align:3px;margin-inline-end:8px"></i>${{kal:'Göçmen ve mübadil',sig:'Sığınma',otr:'Oturma izni'}[x]}`).join('<br>')}${aktif(yil).some(s=>s[2]!==s[3])?'<br><span style="color:var(--ikincil)">Sayılar dönemin toplamıdır</span>':''}`:`<b>${yil}</b><br>${YL[yil]?`Bu yıl ${say(YL[yil])} göçmen geldi; ülkesi ayrıca verilmemiş.`:'Bu yıl için ülkelere göre sayı yok.'}`};
+function sec(k){il=k;H.secili=k&&H.il[k]?k:null;ciz()}
+const dalgalar=s=>`<ul class="dal">${s.map(x=>`<li><b><i style="background:${RK[x[5]]}"></i>${donem(x)}: ${say(x[4])} kişi</b><span>${x[6]}</span></li>`).join('')}</ul>`;
+function ciz(){oklar();lejant();const a=$('#a'),k=il;$('#z').hidden=mod==='bug';
+ if(k){const r=satirOf(k),s=S.filter(x=>x[0]===r&&(x[5]!=='otr')),o=S.filter(x=>x[0]===r&&x[5]==='otr'),d=D.dogum[k],v=son(D.vat[k]);
+  a.innerHTML=`<div class="bas"><h2>${AD[k]||H.il[k].n}</h2><button class="kapa" aria-label="Kapat">×</button></div>${bugun(k)?`<p class="buyuk">${say(bugun(k))}</p><p>kişi bu ülkede doğdu ve Türkiye’de yaşıyor (${son(d)[0]}).${v?` Türkiye’de bu ülkenin ${say(v[1])} yurttaşı var.`:''}</p>`:''}${k==='SY'?`<p class="uyari">Geçici koruma altındaki ${say(GK)} Suriyeli (2026) bu sayının dışında. En yüksek sayı 2021’de 3.737.369 idi.</p>`:''}${k==='IR'?'<p class="uyari">Göç İdaresi 1979 devriminden sonra İran’dan bir milyona yakın kişinin geldiğini yazar. Bir kayda dayanmadığı ve çoğu başka ülkelere geçtiği için haritada çizilmedi.</p>':''}${k==='DE'?'<p class="uyari">Almanya doğumluların çoğu, oradan dönen Türkiyeli ailelerin çocuklarıdır.</p>':''}
+  ${k==='SY'?`<h3>Koruma altındaki Suriyeliler</h3>${cizgi(D.mulk.SY.filter(x=>x[0]>=2011),{ad:'Suriyeli',yaz:kisa,renk:'var(--sig)'})}`:s.length?`<h3>${r==='YU'&&k!=='YU'?'Eski Yugoslavya’dan toplu göçler':'Toplu göçler'}</h3>${dalgalar(s)}`:''}${d?.length>2?`<h3>Bu ülkede doğup Türkiye’de yaşayanlar</h3>${cizgi(d,{ad:AD[k],yaz:kisa,alt:0})}`:''}${o.length>4?`<h3>Oturma izniyle gelenler</h3>${cizgi(Array.from({length:9},(_,j)=>[2016+j,o.find(x=>x[2]===2016+j)?.[4]??null]),{ad:AD[k],renk:'var(--otr)'})}`:''}`;$('.kapa').onclick=()=>sec(null)}
+ else if(mod==='bug')a.innerHTML=`<p class="buyuk">${say(TOP/1e6,1)} milyon</p><p>kişi yurt dışında doğdu ve Türkiye’de kayıtlı bir adreste yaşıyor (2025). 2014’te 1,5 milyondu. Geçici koruma altındaki ${kisa(GK)} Suriyeli bunun dışında.</p><h3>Doğdukları ülke</h3>${cubuklar([{id:'SY',a:'Suriye, geçici koruma',v:GK,c:'var(--sig)'},...Object.keys(D.dogum).filter(q=>D.ad[q]&&H.il[q]).map(q=>({id:q,a:AD[q],v:bugun(q)})).sort((p,q)=>q.v-p.v).slice(0,16)],{tik:true})}`;
+ else{const s=aktif(yil).sort((p,q)=>boyu(q)-boyu(p));a.innerHTML=`<p class="buyuk">${yil}</p>${YL[yil]?`<p>Bu yıl Türkiye’ye kayıtlı ${say(YL[yil])} göçmen geldi.</p>`:''}${s.length?`<h3>${s.every(x=>x[2]===x[3])?'Bu yıl gelenler':'O yılları kapsayan göçler'}</h3><ul class="dal">${s.map(x=>`<li><b><i style="background:${RK[x[5]]}"></i>${AD[x[0]]}: ${say(x[4])} kişi</b><span>${x[2]===x[3]?'':donem(x)+' toplamı. '}${x[6]}</span></li>`).join('')}</ul>`:'<p>Bu yıl için ülkelere göre ayrılmış bir sayı yok. Oynat düğmesiyle öteki yıllara geçebilirsiniz.</p>'}`}
+ $$('#a .cubuk button').forEach(b=>b.onclick=()=>sec(b.dataset.v));H.surekli(L.length&&!AZ?()=>true:null);H.kirlet()}
+const Z=zaman($('#z'),{bas:1923,son:2024,deger:yil,hiz:420,degis:v=>{yil=v;il=null;H.secili=null;ciz()},isaret:innerWidth>860?[1923,1951,1970,1989,2014]:[1923,1989]});
+secenek($('#mod'),v=>{mod=v;if(v==='bug')Z.dur();il=null;H.secili=null;ciz()});
+const TUM=Object.keys(D.dogum).filter(k=>D.ad[k]&&k!=='_O');
+arama($('#ara'),{yer:'Ülke arayın',ad:'Ülke ara',liste:()=>TUM.map(k=>({a:AD[k],b:kisa(bugun(k)),v:k})).sort((a,b)=>a.a.localeCompare(b.a,'tr')),sec:k=>{sec(k);if(H.il[k])H.ilGit(k)}});
+const yukari=()=>scrollTo({top:0,behavior:AZ?'auto':'smooth'});
+seritler($('#s'),{bas:1923,son:2024,isaret:innerWidth>860?[1923,1935,1951,1970,1989,2001,2014,2024]:[1927,1951,1970,1989,2016],tikla:k=>{sec(k==='YU'?'MK':k);yukari()},
+ satir:['SY','BG','IQ','GR','YU','RO','AF','IR','RU','TM','UZ','AZ','UA'].map(r=>{const s=S.filter(x=>x[0]===r);const e=s.reduce((p,q)=>q[4]>p[4]?q:p);return{id:r,a:AD[r],b:s.map(x=>({y0:x[2],y1:x[3],v:boyu(x),t:`${donem(x)}: ${say(x[4])} kişi. ${x[6]}`,c:`var(--${x[5]})`})),s:`En büyük dalga: ${donem(e)} (${kisa(e[4])} kişi)`}})});
+$('#b').innerHTML=cubuklar([['Suriye, 2011–2021 (en yüksek kayıtlı sayı)',3737369,'sig'],['Bulgaristan, 1923–1990 (dönenler düşülmüş)',717122,'kal'],['Irak, 1991 (çoğu döndü)',467489,'sig'],['Yunanistan, 1923–1970',408500,'kal'],['Eski Yugoslavya, 1923’ten 1990’lara',305158,'kal'],['Romanya, 1923–1949',122558,'kal'],['Irak, 1988',51542,'sig'],['Bosna Hersek, 1992–1998',20000,'sig'],['Kosova, 1999',17746,'sig']].map(([a,v,c])=>({a,v,c:`var(--${c})`})));
+seritler($('#y'),{bas:1923,son:1970,isaret:innerWidth>860?[1923,1930,1935,1940,1945,1951,1956,1960,1965,1970]:[1924,1935,1951,1969],satir:[{id:'y',a:'Bütün ülkeler',b:D.yillik.map(([y,v])=>({y0:y,y1:y,v,t:`${y}: ${say(v)} göçmen`,c:'var(--kal)'})),s:(([y,v])=>`En yoğun yıl ${y}: ${say(v)} göçmen`)(D.yillik.reduce((p,q)=>q[1]>p[1]?q:p))}]});
+tablo($('#t'),{sutun:[{b:'Doğduğu ülke',v:k=>AD[k]},{b:'2025',v:bugun,y:k=>say(bugun(k)),sayi:1},{b:'2014',v:k=>D.dogum[k].find(x=>x[0]===2014)?.[1],y:k=>say(D.dogum[k].find(x=>x[0]===2014)?.[1]),sayi:1},{b:'Yurttaşı olan, 2025',v:k=>son(D.vat[k])?.[1],y:k=>say(son(D.vat[k])?.[1]),sayi:1}],veri:()=>TUM.filter(k=>son(D.dogum[k])[0]===2025),sira:1,yon:-1,ilk:15,tikla:k=>{sec(k);yukari()}});
+$('#n').innerHTML=notlar([{b:'Üç ayrı kayıt, üç ayrı anlam',m:'1970’e kadar olan sayılar devletin göçmen olarak kaydettiği kişiler. Sığınma sayıları sınırdan geçenleri ya da koruma altındakileri verir. Oturma izniyle gelenler ise o yıl adresi kaydedilen yabancılar. Bu yüzden üçü toplanmadı.'},{b:'İlk yılların ülkeleri tahmin',m:'1923–1933 arasında Yunanistan dışından gelenlerin ülkesi yazılmamış. Geray bu sayıları nüfus sayımlarındaki doğum yerlerinden hesaplamış.'},{b:'Mübadele için başka sayılar da var',m:'Burada Göç İdaresi’nin ve Geray’ın verdiği 384 bin kullanıldı. Başka çalışmalar 456.720 ve 499.239 der. Aynı yıllarda Türkiye’den giden Rumlar bu haritada yok.'},{b:'Eksik yıllar',m:'1999–2009 ve 2011–2015 arasında oturma izniyle gelenlerin ülkelere göre dökümü bulunamadı. Bulgaristan şeridinde 1941–1949 ve 1952–1967 arası gelenler de ayrıca gösterilmedi; sayıları görece küçük. 2012–2021 arasında oturma izniyle gelen Suriyeliler de çizilmedi, çünkü şeritte koruma altındakiler var.'},{b:'Doğum yeri, uyruk değildir',m:'Almanya doğumluların çoğu Türkiyeli ailelerin çocukları. Bulgaristan doğumluların çoğu Türkiye yurttaşı. Yurttaş sayısı bu yüzden ayrı bir sütunda.'},{b:'Kayıt dışı kalanlar',m:'Belgesiz gelenler, transit geçenler ve kaydı olmayan işçiler hiçbir sayıda görünmüyor. Afganistan, Pakistan ve Orta Asya’dan gelenler gerçekte daha fazla olabilir.'}]);
+ciz();const q=/^#ulke=(\w+)/.exec(location.hash);if(q&&D.ad[q[1]])sec(q[1]);
+</script></body></html>

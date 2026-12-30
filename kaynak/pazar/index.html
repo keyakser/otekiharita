@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Pazar yeri</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Bungee&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#fff1da;--panel:#fffaf0;--ton:#ffe0b0;--yazi:#2a1a08;--ikincil:#65492a;--cizgi:#e6c08a;--vurgu:#1f7a3d;--deniz:#ffcf8a;--baslik:Bungee,sans-serif;--baslikKalin:400}
+.kimlik h1{font-size:clamp(36px,3.4vw,52px);line-height:.98}.kimlik h1,.ayrinti h2,.alt h2,.buyuk{text-transform:uppercase}h3{font-family:Overpass,sans-serif!important;font-weight:800!important}.ayrinti h2{font-size:28px;line-height:1.05}.buyuk{font-size:42px;line-height:1.02}.alt h2{font-size:clamp(25px,2.6vw,36px)}
+.harita canvas{touch-action:none}.harita canvas+canvas{pointer-events:none}
+.altlik{left:0;right:0;bottom:0;gap:0;display:block}
+#tezgah{display:flex;gap:2px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#c58b45 transparent;padding:0 14px 4px;background:linear-gradient(#b9752f00 0 46%,#c9853b 46% 48%,#b06d2a 48%);touch-action:pan-x}
+.kasa{position:relative;align-content:start;flex:none;width:104px;border:0;background:none;padding:0 0 5px;display:grid;justify-items:center;touch-action:pan-x;user-select:none;-webkit-user-select:none;cursor:grab}
+.kasa img{width:112px;height:99px;margin:0 -4px -9px;object-fit:contain;display:block;pointer-events:none;transition:transform .16s}.kasa:hover img{transform:translateY(-7px)}.kasa.dolu img{opacity:.38}
+.kasa b{font-size:14px;line-height:1.12;font-weight:700;background:#fffaf0;color:#2a1a08;border-radius:3px;padding:4px 7px 2px;max-width:102px;text-align:center}.kasa.dolu b{background:#1f7a3d;color:#fff}
+.kasa:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+#ust{position:absolute;left:14px;top:14px;display:flex;gap:8px;align-items:start;flex-wrap:wrap;max-width:calc(100% - 90px);z-index:2;pointer-events:none}#ust>*{pointer-events:auto}#dur{font-weight:700;font-size:16px;padding:12px 15px 9px;max-width:440px;pointer-events:none}
+#bosalt{min-height:44px;border:0;border-radius:9px;background:var(--vurgu);color:#fff;font-weight:700;padding:3px 16px 0;box-shadow:0 1px 6px #0003}
+.tent{height:34px;margin:6px 0 0;background:repeating-linear-gradient(90deg,#1f7a3d 0 24px,#fffaf0 24px 48px);-webkit-mask:radial-gradient(circle 12px at 12px 22px,#000 98%,#0000) 0 0/24px 100% repeat-x,linear-gradient(#000 0 0) 0 0/100% 22px no-repeat;mask:radial-gradient(circle 12px at 12px 22px,#000 98%,#0000) 0 0/24px 100% repeat-x,linear-gradient(#000 0 0) 0 0/100% 22px no-repeat}
+.sergi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 6px;border-bottom:12px solid #c9853b;padding:2px 4px 10px;margin:0;list-style:none;background:#ffe0b0}
+.sergi button{width:100%;border:0;background:none;padding:0;display:grid;justify-items:center;gap:1px;font-size:15px;line-height:1.2}.sergi img{width:100%;max-width:104px;aspect-ratio:104/92;object-fit:contain}.sergi b{font-weight:700}.sergi button:hover b{text-decoration:underline}.sergi small{font-size:14px;color:var(--ikincil)}
+#surukle{position:fixed;left:0;top:0;width:120px;pointer-events:none;z-index:50;will-change:transform}
+.cubuk i{height:9px}
+@media(max-width:860px){.harita{height:min(64svh,530px)}.kasa{width:84px}.kasa img{width:90px;height:80px;margin:0 -3px -7px}.kasa b{font-size:14px;padding:3px 5px 1px;max-width:84px}#tezgah{padding:0 8px 3px}#ust{left:8px;top:8px;max-width:calc(100% - 160px)}#dur{font-size:14.5px;padding:8px 11px 6px}.kimlik h1{font-size:38px}#sepet{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-18px;padding-right:18px}#sepet button{flex:none}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Pazar yeri</h1>
+  <p>Bir kasa kapıp haritanın üstüne boşaltın. Taneler yetiştikleri ile gidip yığılır.</p>
+  <div id="ara"></div>
+  <div class="sec" id="sepet" role="group" aria-label="Hazır sepetler"><button data-v="kahvalti" aria-pressed="false">Kahvaltı</button><button data-v="cerez" aria-pressed="false">Çerez</button><button data-v="meyve" aria-pressed="false">Meyve</button><button data-v="corba" aria-pressed="false">Çorba</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Tezgâhlar kuruluyor…</div><div id="ust"><div class="kutu" id="dur" role="status"></div><button type="button" id="bosalt" hidden>Haritayı silkele</button></div><div class="altlik"><div id="tezgah" role="group" aria-label="Tezgâh: ürün kasaları"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>Hangi il neyin birincisi?</h2><p>Ülkede en çok ve ikinci en çok yetiştirdiği ürünler, 2021–2025 ortalamasıyla. İle basınca tezgâhı kurulur.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Bütün ürünler</h2><p>Tezgâha sığmayanlar da burada. Ürüne basınca haritaya dökülür.</p><div id="tu"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Kaynaklar</h2><ul class="kaynaklar"><li><a href="https://biruni.tuik.gov.tr/medas/?kn=92&locale=tr">TÜİK, Bitkisel Üretim İstatistikleri</a>: ilçe ilçe üretim, 2021–2025 ortalaması. İl sayıları ilçelerin toplamı.</li><li>İl sınırları: geoBoundaries (CC BY 4.0).</li><li>Çizim: three.js (MIT).</li></ul></section>
+</main>
+<script type="module" src="pazar.js"></script>
+</body></html>

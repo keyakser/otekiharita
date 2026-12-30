@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Aynı şehir, iki mahalle</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700;900&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#fbf7ec;--panel:#fffdf6;--ton:#ece7d8;--yazi:#101d3f;--ikincil:#525c78;--cizgi:#cfd0cb;--vurgu:#1f45c4;--deniz:#101d3f;--baslik:"Schibsted Grotesk",sans-serif;--baslikKalin:900}
+.kimlik h1{letter-spacing:-.035em;line-height:.98}.ayrinti h2{letter-spacing:-.025em;line-height:1.08;font-size:28px}.buyuk{letter-spacing:-.04em;font-size:62px;font-variant-numeric:normal}.alt h2{letter-spacing:-.03em}
+.cumle{font-size:18.5px;line-height:1.42;font-weight:600}
+.harita canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y}.harita canvas:active{cursor:grabbing}.harita canvas:focus-visible{outline:4px solid #ff6a3d;outline-offset:-4px}.mb-tam .harita canvas{touch-action:none}
+.yan{position:absolute;top:22px;width:min(270px,40%);pointer-events:none;color:#101d3f;background:#fffdf6;padding:12px 16px 10px;transition:opacity .25s}.yan.kap{opacity:0}
+.yan b{display:block;font:700 23px/1.08 var(--baslik);letter-spacing:-.02em;overflow-wrap:anywhere}.yan span{display:block;font-size:15px;color:var(--ikincil);margin-top:2px}.yan strong{display:block;font:900 58px/1 var(--baslik);letter-spacing:-.045em;margin-top:7px}.yan i{font-style:normal;font-size:14.5px;line-height:1.25;display:block;margin-top:2px}
+#y0{left:22px}#y1{right:22px}
+#kus{position:absolute;left:16px;bottom:16px;width:178px;height:auto;border:0;padding:0;background:#fffdf6;cursor:pointer;line-height:0}#kus canvas{position:static;width:100%;height:auto;touch-action:auto;cursor:pointer}
+#olc{position:absolute;left:16px;bottom:140px;background:#fffdf6;padding:7px 12px 6px;font-size:14px;font-weight:600;display:flex;gap:14px;align-items:center}#olc u{display:block;height:6px;border:2px solid #101d3f;border-top:0}#olc svg{display:block}
+.altlik{left:auto;right:16px;bottom:16px}.altlik .kutu{border-radius:0;box-shadow:none}
+.grad{display:grid;grid-template-columns:auto 1fr auto;gap:0 9px;align-items:center;min-width:240px}.grad b{grid-column:1/-1}.grad i{height:12px;background:var(--g)}
+#sonraki{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);margin:0;background:#101d3f;color:#fffdf6;border-color:#fffdf6;z-index:2}
+.kars{width:100%;font-size:15.5px;margin-top:14px}.kars th,.kars td{padding:8px 0 6px;font-weight:400}.kars th{color:var(--ikincil)}.kars td{text-align:end;font-weight:700;font-variant-numeric:tabular-nums;padding-left:12px;white-space:nowrap}.kars thead td{white-space:normal;font-size:14.5px;line-height:1.2;vertical-align:bottom}.kars .on th,.kars .on td{color:var(--vurgu);font-weight:800}
+.liste span.tam{grid-column:1/-1;text-align:start!important}.liste [aria-pressed=true] b{color:var(--vurgu)}
+#sehir{margin-bottom:0}#sehir button{font-size:15px;padding:3px 10px 0}#olcu button{font-size:14.5px;min-height:37px;padding:3px 10px 0;border-color:#0000;background:var(--ton)}#olcu button[aria-pressed=true]{background:var(--vurgu);color:#fff}
+@media(max-width:1250px){.altlik{bottom:76px}}
+@media(max-width:860px){.harita{height:max(54svh,400px)!important}.yan{top:8px;padding:8px 10px 6px;width:43%}.yan b{font-size:17px}.yan strong{font-size:38px;margin-top:4px}.yan span,.yan i{font-size:13.5px}#y0{left:8px}#y1{right:8px}#olc{display:none}#sonraki{bottom:12px;min-height:44px}#kus{display:none}.altlik{left:0;right:0;bottom:70px}.kimlik .sec{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.kimlik .sec button{flex:none}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Aynı şehir, iki mahalle</h1>
+  <p>Şehir planını sürükleyin. Bıraktığınız yerde kâğıt iki komşunun sınırından yırtılsın.</p>
+  <div id="ara"></div>
+  <div class="sec" id="sehir" role="group" aria-label="Plan"><button data-v="ist" aria-pressed="true">İstanbul</button><button data-v="ank" aria-pressed="false">Ankara</button><button data-v="izm" aria-pressed="false">İzmir</button><button data-v="tr" aria-pressed="false">Bütün ilçeler</button></div>
+  <div class="sec" id="olcu" role="group" aria-label="Ölçü"></div>
+ </div>
+ <div class="harita" id="h"><canvas id="c" tabindex="0" role="application"></canvas>
+  <div class="yan kap" id="y0"></div><div class="yan kap" id="y1"></div>
+  <button type="button" class="dugme" id="sonraki">Sıradaki büyük fark</button>
+  <button type="button" id="kus" aria-label="Bütün plan"><canvas width="356" height="230" aria-hidden="true"></canvas></button>
+  <div class="altlik"><div class="kutu" id="leg"></div></div><div id="olc" aria-hidden="true"></div>
+  <div class="yuk">Plan açılıyor…</div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="hep"><h2>81 ilde yan yana en farklı iki ilçe</h2><p id="ta"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="mahalle.js"></script></body></html>

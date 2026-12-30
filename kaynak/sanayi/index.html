@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Fabrikalar</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#1f1814;--zemin:#15100d;--ton:#2b221c;--yazi:#f8efe6;--ikincil:#ccbcae;--cizgi:#5a4a3e;--vurgu:#ff8a1f;--vurguYazi:#1a120c;--deniz:#0f1518;--baslik:"Saira Stencil One",sans-serif;--baslikKalin:400}
+.kimlik h1{font-size:clamp(44px,4vw,64px);line-height:.95}.ayrinti h2{font-size:36px}.buyuk{font-size:64px}#z output{min-width:128px;text-align:right;font-size:28px;white-space:nowrap}#grup button{font-size:14.5px;min-height:36px;padding:2px 10px 0}#grup{gap:5px}.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:30px 34px}.sg>div{border-top:4px solid var(--r);padding-top:10px}.sg h3{margin:0 0 2px;font-size:23px}.sg .bag{padding:0;font-weight:700}.sg p{color:var(--ikincil);font-size:15.5px}.sg ol{list-style:none;margin:8px 0 0;padding:0}.sg li{display:flex;justify-content:space-between;gap:10px;padding:3px 0}.sg li button{border:0;background:none;padding:0;min-height:32px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--cizgi)}.sg li span{font-variant-numeric:tabular-nums;color:var(--ikincil)}.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px 48px;max-width:1000px}.urun{margin:6px 0 0;padding-left:1.2em}.urun li{padding:2px 0}.hesap{color:var(--ikincil);font-size:15.5px;margin-top:6px}@media(max-width:700px){#z output{min-width:104px;font-size:22px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Fabrikalar</h1><p>Her nokta, 50 ya da daha çok kişinin çalıştığı bir fabrika. Şehrinize basın, ne ürettiğini görün.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Görünüm"><button data-v="hep" aria-pressed="true">Fabrikalar</button><button data-v="is" aria-pressed="false">Şehrin işi</button><button data-v="ad" aria-pressed="false">Adıyla</button></div><div class="sec" id="grup" role="group" aria-label="İş kolu"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="iskolu"><h2>Hangi iş hangi şehirde?</h2><p id="skAlt"></p><div id="sk"></div></section>
+<section class="alt ton" id="nufusa"><h2>Nüfusuna göre en çok fabrika</h2><p id="nuAlt"></p><div id="nu"></div></section>
+<section class="alt" id="yillar"><h2>Fabrika sayısı yıldan yıla</h2><p id="yiAlt"></p><div id="yi"></div></section>
+<section class="alt ton" id="hep"><h2>Bütün iller</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="sanayi.js"></script></body></html>

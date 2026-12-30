@@ -1,0 +1,20 @@
+{
+ "ad": "Cheese map",
+ "baslik": "Cheese",
+ "kisa": "Cheese",
+ "aciklama": "Turkey's 265 local cheeses: where, from which milk and how are they made? With sources.",
+ "metin": "265 local cheeses in 72 provinces. Some are buried in earthen pots, others wait in wells. Find the one from your area.",
+ "seo_baslik": "Turkish cheese map: 265 regional cheeses",
+ "seo_aciklama": "Which cheese comes from where? Milk, method and source for 265 regional cheeses, 47 with geographical indication.",
+ "cevap": "The map has 265 regional cheeses of Turkey, 47 with a geographical indication. Balıkesir (42), Kars (21), Trabzon (18) and Artvin (16) have the most. Registration data come from the Turkish Patent and Trademark Office.",
+ "sorular": [
+  [
+   "Which province has the most cheeses?",
+   "Balıkesir, with 42 cheeses on the map."
+  ],
+  [
+   "How many regional cheeses have a geographical indication?",
+   "47 of the 265 cheeses on the map."
+  ]
+ ]
+}

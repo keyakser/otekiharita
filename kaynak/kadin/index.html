@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Kadın cinayetleri</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#3a2650;--zemin:#261633;--ton:#301d41;--yazi:#f7f1fc;--ikincil:#cdb9de;--cizgi:#5a4272;--vurgu:#c9a2ff;--vurguYazi:#21102f;--deniz:#1a0e25;--baslik:Spectral,serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(38px,3.5vw,54px);line-height:1.02;letter-spacing:-.01em}.ayrinti h2{font-size:32px}.yardim{margin:16px 0 0;padding:14px 16px;border-radius:10px;background:var(--vurgu);color:var(--vurguYazi)}.yardim b{font-weight:800}.yardim a{color:inherit;font-weight:800}.yardim p{margin:0 0 6px;color:inherit}.yardim p:last-child{margin:0}.ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px 36px}.ol li{border-top:2px solid var(--cizgi);padding-top:10px}.ol b{font:800 21px/1.2 var(--baslik)}.ol span{color:var(--ikincil);font-size:15px;display:block}.ol p{margin:6px 0 0}.uc{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px 44px}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Kadın cinayetleri</h1><p>Eşi, eski eşi, sevgilisi ya da nişanlısı tarafından öldürülen kadınlar, il il ve yıl yıl. Gerçek sayı daha yüksek.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Gösterim"><button data-v="sayi" aria-pressed="true">Sayı</button><button data-v="oran" aria-pressed="false">Nüfusa göre</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>Yıldan yıla</h2><p id="yiAlt"></p><div id="yi"></div></section>
+<section class="alt ton" id="kim"><h2>Kim, nerede, neden?</h2><p id="kmAlt"></p><div id="km"></div></section>
+<section class="alt" id="olaylar"><h2>Kadınlar neyi değiştirdi?</h2><p id="olAlt"></p><div id="ol"></div></section>
+<section class="alt ton" id="hep"><h2>Bütün iller</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="kadin.js"></script></body></html>

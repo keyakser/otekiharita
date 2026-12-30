@@ -1,0 +1,25 @@
+{
+ "ad": "Households receiving aid",
+ "baslik": "Households receiving aid",
+ "kisa": "Social aid",
+ "aciklama": "Walk a street of 100 households: how many receive social assistance in your province? Social aid and health insurance, 81 provinces.",
+ "metin": "In 2023, 19 of every 100 households in Türkiye received social assistance; in Şırnak, 67. Walk the street and watch the windows light up.",
+ "seo_baslik": "Households receiving social aid in Turkey",
+ "seo_aciklama": "Number and share of households receiving social assistance in 81 provinces, 2023 and 2024, and health insurance registration, 2012-2025.",
+ "cevap": "In 2023, 4,989,456 households in Turkey received social assistance, about 19 of every 100. The rate was highest in Şırnak (67 of 100) and lowest in Bilecik (8). The national figure was 3,991,766 in 2025.",
+ "sorular": [
+  [
+   "Which provinces have the highest share of households receiving assistance?",
+   "In 2023: Şırnak (67), Ağrı (61), Hakkari (61), Şanlıurfa (60) and Van (59), per 100 households."
+  ],
+  [
+   "For how many people does the state pay the health insurance premium?",
+   "For 5,651,808 people at the end of 2025, according to the Social Security Institution. The figure was 9,080,521 at the end of 2019."
+  ],
+  [
+   "Are there provincial figures for the age-65 benefit?",
+   "No published provincial figure was found. Nationwide, 812,694 people received it in 2023."
+  ]
+ ],
+ "veri_donemi": "households 2023 and first 9 months of 2024; health insurance 2012-2025"
+}

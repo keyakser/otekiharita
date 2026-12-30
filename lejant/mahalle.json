@@ -1,0 +1,35 @@
+{
+ "cip": 0,
+ "canli": "#leg",
+ "grup": [
+  {
+   "o": [
+    [
+     "cizgi",
+     "#ff6a3d",
+     [
+      "Karşılaştırılan iki yer",
+      "The two places compared"
+     ]
+    ],
+    [
+     "kutu",
+     "#fffdf6",
+     [
+      "Veri yok",
+      "No data"
+     ],
+     "#cfd0cb"
+    ],
+    [
+     "kalin",
+     "#101d3f",
+     [
+      "Yırtık: ortak sınır",
+      "Tear: shared border"
+     ]
+    ]
+   ]
+  }
+ ]
+}

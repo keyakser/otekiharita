@@ -1,0 +1,21 @@
+{
+ "ad": "Vanished green map",
+ "baslik": "Vanished green",
+ "kisa": "Lost green",
+ "aciklama": "Green land lost in Turkey from 1985 to 2026, measured from satellite images province by province, with before and after pictures of all 81 provinces.",
+ "metin": "İstanbul lost at least 8.7% of what was green in 1985: 433 km². Move the year and compare your city then and now, side by side.",
+ "seo_baslik": "Green space loss in Turkey: satellite map",
+ "seo_aciklama": "At least 4,863 km² of green land was lost in Turkey from 1985 to 2026, most of it in Istanbul. Before and after satellite images.",
+ "cevap": "Satellite comparison shows that Turkey lost at least 4,863 km² of green land between 1985 and 2026; buildings, water or bare soil stand there today. Istanbul (433 km²), Antalya (263 km²) and Bursa (233 km²) lost the most. Source: Landsat (USGS/NASA).",
+ "sorular": [
+  [
+   "Which province lost the most green land?",
+   "Istanbul lost at least 433 km² between 1985 and 2026."
+  ],
+  [
+   "What replaced the green land?",
+   "Mostly construction: 3,017 km² became buildings, roads and industry. Reservoirs and lakes covered 1,460 km², and 387 km² turned into mines or bare soil."
+  ]
+ ],
+ "veri_donemi": "1985–2026"
+}

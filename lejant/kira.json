@@ -1,0 +1,23 @@
+{
+ "cip": 0,
+ "grup": [
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=maas][aria-pressed=true]", "o": [
+    ["yok", "", ["Yıl", "Years"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=kira][aria-pressed=true]", "o": [
+    ["yok", "", ["Kira, asgari ücretin yüzdesi", "Rent as % of minimum wage"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=artis][aria-pressed=true]", "o": [
+    ["yok", "", ["Yüzde artış, eksi ise ucuzladı", "Increase in %, minus means cheaper"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=kiraci][aria-pressed=true]", "o": [
+    ["yok", "", ["Kiracıların yüzdesi", "Renters, %"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=satis][aria-pressed=true]", "o": [
+    ["yok", "", ["İlin değeri", "The province’s value"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=yabanci][aria-pressed=true]", "o": [
+    ["yok", "", ["Satılan ev, b bin demek", "Homes sold, k means thousand"]]
+  ]}
+ ]
+}

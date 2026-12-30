@@ -1,0 +1,21 @@
+{
+ "ad": "Drying lakes",
+ "baslik": "Drying lakes",
+ "kisa": "Lakes",
+ "aciklama": "40 lakes in Turkey, year by year from satellites since 1984: which ones dried up, which are shrinking?",
+ "metin": "Lake Akşehir covered 294 square kilometers in 1984; in summer 2024 no water was left. 40 lakes, 43 years, from satellites.",
+ "seo_baslik": "Drying lakes of Turkey: satellite map",
+ "seo_aciklama": "40 lakes in Turkey from space since 1984: which dried up and which shrank? Water area lake by lake.",
+ "cevap": "Satellite measurements show that 40 lakes lost 1,201 km² of water surface between their first and last five years on record; 13 have almost completely dried up. The largest losses are at Lake Tuz (445 km²) and Lake Akşehir (287 km²). Source: Landsat (USGS/NASA), 1984–2026, end-of-summer measurements.",
+ "sorular": [
+  [
+   "Has Lake Akşehir dried up?",
+   "Yes, it appears dry in end-of-summer satellite measurements. It lost 287 km² of water surface."
+  ],
+  [
+   "How much has Lake Tuz shrunk?",
+   "Its end-of-summer water surface fell by 445 km², about 87%."
+  ]
+ ],
+ "veri_donemi": "1984–2026"
+}

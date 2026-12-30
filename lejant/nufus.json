@@ -1,0 +1,27 @@
+{
+ "leg": ["İlin rengi", "Province color"],
+ "cip": 0,
+ "grup": [
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=nufus][aria-pressed=true]", "o": [
+    ["yok", "", ["İlin nüfusu", "Province population"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=degisim][aria-pressed=true]", "o": [
+    ["yok", "", ["Önceki sayımdan beri yıllık değişim, %", "Yearly change since the last census, %"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=pay][aria-pressed=true]", "o": [
+    ["yok", "", ["Türkiye nüfusundaki payı", "Share of the country’s population"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=zirve][aria-pressed=true]", "o": [
+    ["yok", "", ["İlin en kalabalık olduğu yıl", "Year the province was most populous"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#kip [data-v=koy][aria-pressed=true]", "o": [
+    ["yok", "", ["Belde ve köyde yaşayanların payı", "Share living in towns and villages"]]
+  ]},
+  {"ne": ".sahne:has(#kip [data-v=degisim][aria-pressed=true]) #z:not([hidden]) input[aria-valuetext=\"1927\"]", "o": [
+    ["kare", "#c3c7b4", ["1927 ilk sayım, karşılaştırılacak yıl yok", "1927 was the first census, nothing to compare"]]
+  ]},
+  {"ne": ".sahne:has(#kip [data-v=nufus][aria-pressed=true]) #z:not([hidden]) input[aria-valuetext^=\"19\"],.sahne:has(#kip [data-v=degisim][aria-pressed=true]) #z:not([hidden]) input:not([aria-valuetext=\"1927\"])[aria-valuetext^=\"19\"],.sahne:has(#kip [data-v=pay][aria-pressed=true]) #z:not([hidden]) input[aria-valuetext^=\"19\"]", "o": [
+    ["yok", "", ["O yıl il olmayan yer, bağlı olduğu ilin renginde", "Places not yet provinces take their parent province’s color"]]
+  ]}
+ ]
+}

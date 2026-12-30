@@ -1,0 +1,20 @@
+{
+ "ad": "Scratch the sign",
+ "baslik": "Scratch the sign",
+ "kisa": "Signs",
+ "aciklama": "Scratch the paint off a road sign in Turkey and see the old name underneath. 19,352 villages, towns and mountains with known old names.",
+ "metin": "Find a village, scratch the paint off its road sign and the old name appears: 19,352 signs, from Mustafapaşa (Sinasos) to Güroymak (Norşin).",
+ "seo_baslik": "Scratch the sign: old names of Turkish villages",
+ "seo_aciklama": "Search your village and scratch the road sign to reveal its old name. 19,352 places with language, year and source.",
+ "cevap": "On this page you can scratch the road signs of 19,352 villages, towns, mountains and streams to reveal their old names. The signs are illustrative and real signs hide nothing; the names and their sources are real.",
+ "sorular": [
+  [
+   "How do I find the old name of my village?",
+   "Type its name in the search box or tap a place on the map, then scratch the sign."
+  ],
+  [
+   "Do real road signs hide the old name?",
+   "No. The sign here is illustrative; only the names and their sources are real."
+  ]
+ ]
+}

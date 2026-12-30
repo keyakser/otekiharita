@@ -1,0 +1,21 @@
+{
+ "ad": "Power plants",
+ "baslik": "Power plants",
+ "kisa": "Power plants",
+ "aciklama": "Coal, gas, water, wind, solar: location, capacity, owner and opening year of 3,556 power plants. Lawsuits, sales and abandoned projects.",
+ "metin": "Where does Turkey's electricity come from? Location, capacity, owner and opening year of 3,556 power plants; lawsuits and abandoned projects.",
+ "seo_baslik": "Turkey power plant map: coal, gas, hydro, wind",
+ "seo_aciklama": "3,556 power plants with capacity, owner, opening year, court cases and sales.",
+ "cevap": "The map has 3,556 plants totalling 114,293 MW; official capacity was 129,168 MW at the end of November 2026, and the gap is mostly small solar plants. Hydro (28,672 MW) and natural gas (27,989 MW) have the largest shares. Sources include Global Energy Monitor (March 2026).",
+ "sorular": [
+  [
+   "What is Turkey’s installed power capacity?",
+   "129,168 MW officially, at the end of November 2026."
+  ],
+  [
+   "Which province has the most capacity?",
+   "İzmir, with 6,822 MW in the plants on the map."
+  ]
+ ],
+ "veri_donemi": "list of March 2026; official capacity November 2026"
+}

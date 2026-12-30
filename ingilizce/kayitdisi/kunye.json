@@ -1,0 +1,25 @@
+{
+ "ad": "Off the books",
+ "baslik": "Off the books",
+ "kisa": "Uninsured",
+ "aciklama": "A drawer holds cards for 100 workers. How many lack the social security stamp? Unregistered work by region and year.",
+ "metin": "In 2025, 26 of every 100 workers were uninsured; in farming, 82. Sort the cards, then flip one without a stamp to read the back.",
+ "seo_baslik": "How many people work uninsured in Turkey?",
+ "seo_aciklama": "Unregistered employment in Turkey: 26 regions 2009-2021, by sex, farming and industry, with national figures to 2025.",
+ "cevap": "In 2025, 8.32 million people in Turkey, about 26 of every 100 workers, were not registered with social security for their job. The rate was 30.7% for women, 23.0% for men and 82% in farming. Regional data end in 2021: lowest in Istanbul (14%), highest in the region of Ağrı, Kars, Iğdır and Ardahan (65%).",
+ "sorular": [
+  [
+   "Which region has the most unregistered work?",
+   "In 2021, the region of Ağrı, Kars, Iğdır and Ardahan: 65 of every 100 workers. Data are not published by province."
+  ],
+  [
+   "What can a worker do about unreported past days?",
+   "Under Article 86 of Law No. 5510, they can go to labor court within five years after the end of the year they worked."
+  ],
+  [
+   "How common is uninsured work in farming?",
+   "82% in 2025, compared with 16% in nonfarm work."
+  ]
+ ],
+ "veri_donemi": "regions 2009-2021; national 2014-2025"
+}

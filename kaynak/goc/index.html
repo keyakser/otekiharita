@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Göç haritası</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#f4f6fd;--panel:#fff;--ton:#e4e9f8;--yazi:#141c3a;--ikincil:#535c7c;--cizgi:#ccd4ea;--vurgu:#c92a62;--deniz:#d3ddf4;--baslik:Sora,sans-serif;--gel:#08756f}
+.kimlik h1{font-size:clamp(32px,2.9vw,44px);letter-spacing:-.03em}.buyuk{letter-spacing:-.04em;font-size:40px}
+.gel{--vurgu:var(--gel)}
+.ramp{display:flex;height:10px;border-radius:2px;overflow:hidden;margin:7px 0 4px;width:210px}.ramp i{flex:1}.uc{display:flex;justify-content:space-between;font-size:13.5px}
+.akis{display:grid;grid-template-columns:auto 70px minmax(0,1fr);gap:0 14px;align-items:center;font-size:clamp(16px,1.4vw,19px)}.akis li{display:contents}ul.akis{list-style:none;padding:0;margin:0;max-width:760px}.akis span{padding:11px 0 9px;font-weight:600}.akis i{height:12px;background:var(--vurgu);position:relative;justify-self:center;clip-path:polygon(0 25%,calc(100% - 12px) 25%,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,calc(100% - 12px) 75%,0 75%)}.akis b{font-variant-numeric:tabular-nums;font-weight:500;color:var(--ikincil)}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Göç haritası</h1>
+  <p>Her insanın kütüğünün kayıtlı olduğu bir il var. Kaçı hâlâ orada yaşıyor, kalanlar nereye gitti?</p>
+  <div id="ara"></div>
+  <div class="sec" id="yon" role="group" aria-label="Yön"><button data-v="git" aria-pressed="true">Buradan gidenler</button><button data-v="gel" aria-pressed="false">Buraya gelenler</button></div>
+  <div class="sec" id="tur" role="group" aria-label="Ölçü"><button data-v="k25" aria-pressed="true">Kütüğe göre</button><button data-v="d25" aria-pressed="false">Doğum yerine göre</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu" id="leg"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>En kalabalık yollar</h2><p>Kütüğü bir ilde olup başka bir ilde yaşayanlar, 2025.</p><div id="yol"></div></section>
+<section class="alt ton"><h2>Neden taşınıyorlar?</h2><p id="neA"></p><div id="ne" style="max-width:760px"></div></section>
+<section class="alt"><h2>Bütün iller</h2><p>“Dışarıda” sütunu, kütüğü o ilde olup başka bir ilde yaşayanların oranıdır. “Gelen” sütunu, o ilde yaşayıp kütüğü başka ilde olanların oranıdır.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar"><li><a href="https://veriportali.tuik.gov.tr/">TÜİK, Adrese Dayalı Nüfus Kayıt Sistemi</a>: “İkamet edilen ile göre nüfus kütüğüne kayıtlı olunan il” (2008, 2025), “İkamet edilen il ve doğum yerine göre nüfus” (2014, 2025), “Yıllara göre il nüfusları” (2007–2025), “Göç etme nedeni ve eğitim durumuna göre iller arası göç” (2018, 2024).</li><li>Kabartma: Mapzen/AWS Terrain Tiles. İl sınırları: geoBoundaries (CC BY 4.0).</li></ul></section>
+</main>
+<script type="module">
+import{$,$$,harita,al,say,yuz,kacis,arama,cubuklar,cizgi,tablo,notlar,secenek,AZ}from'../ortak/harita.js';
+const D=await al('veri.json'),N=81;let yon='git',tur='k25',il=null;
+const m=(t,a,b)=>D[t][(a-1)*N+b-1]; // a: kütük/doğum ili, b: yaşadığı il
+const T={};for(const t of['k25','k08','d25','d14']){const g=Array(82).fill(0),l=Array(82).fill(0);for(let a=1;a<=N;a++)for(let b=1;b<=N;b++){const v=m(t,a,b);g[a]+=v;l[b]+=v}T[t]={g,l,top:g.reduce((a,b)=>a+b,0)}}
+const disi=(t,k)=>1-m(t,k,k)/T[t].g[k],gelen=(t,k)=>1-m(t,k,k)/T[t].l[k];
+const RG=['#fbe9ef','#f6c5d4','#ec94b0','#dc5a86','#c92a62','#8f1743'],RL=['#e6f3f0','#bfe0da','#86c5bd','#46a39b','#08756f','#054d49'];
+const renk=(R,v,e)=>R[e.findIndex((x,i)=>v<x)<0?R.length-1:e.findIndex(x=>v<x)];
+const EO=[.2,.35,.5,.6,.7],EN=[.0025,.005,.01,.03,.08];
+const deger=i=>!il?(yon==='git'?disi(tur,i.k):gelen(tur,i.k)):yon==='git'?m(tur,il,i.k)/T[tur].g[il]:m(tur,i.k,il)/T[tur].l[il];
+const R=()=>yon==='git'?RG:RL;
+let OK=[];function oklar(){const L=[];if(il){for(let k=1;k<=N;k++)if(k!==il){const v=yon==='git'?m(tur,il,k):m(tur,k,il);L.push(yon==='git'?[il,k,v]:[k,il,v])}L.sort((a,b)=>b[2]-a[2]);L.length=24}else{for(let a=1;a<=N;a++)for(let b=1;b<=N;b++)if(a!==b)L.push([a,b,m(tur,a,b)]);L.sort((a,b)=>b[2]-a[2]);L.length=70}
+ const en=L[0][2];OK=L.map(([a,b,v],j)=>{const p=H.il[a].m,q=H.il[b].m,dx=q[0]-p[0],dy=q[1]-p[1],u=Math.hypot(dx,dy),e=Math.min(.24,60/u+.12)*(dx<0?1:-1);return{a,b,v,g:Math.sqrt(v/en),p,q,c:[(p[0]+q[0])/2-dy*e,(p[1]+q[1])/2+dx*e],f:(j*.37)%1,u}}).reverse()}
+const H=await harita({el:$('#h'),ad:'Türkiye göç haritası. İl seçmek için soldaki aramayı kullanabilirsiniz.',yazitipi:'Overpass',pay:()=>innerWidth>860?{s:30,g:60,u:40,a:90}:{s:8,g:8,u:16,a:96},
+ renk:{deniz:'#d3ddf4',komsu:'#e3e8f5',kara:'#fff',sinir:'#fff',kabartma:.3,yazi:'#141c3a',hale:'#ffffffd8',vurgu:'#141c3a'},
+ ilRengi:i=>il===i.k?'#141c3a':renk(R(),deger(i),il?EN:EO),
+ etiketSira:i=>il?(i.k===il?1e12:yon==='git'?m(tur,il,i.k):m(tur,i.k,il)):T[tur].l[i.k],
+ ciz(c,H,t){H.ekranKur();const s=H.g.s,rk=yon==='git'?'#8f1743':'#054d49',es=innerWidth<700?.6:1;c.lineCap='round';for(const o of OK){const[x0,y0]=H.ekran(...o.p),[x1,y1]=H.ekran(...o.c),[x2,y2]=H.ekran(...o.q),w=(.8+o.g*9)*es;c.strokeStyle=rk;c.globalAlpha=.2+.35*o.g;c.lineWidth=w;c.beginPath();c.moveTo(x0,y0);c.quadraticCurveTo(x1,y1,x2,y2);c.stroke();c.globalAlpha=1;
+   const n=AZ?1:Math.max(1,Math.round(o.u*s/140)),h=AZ?.6:t*.09/(o.u*s+120);c.fillStyle='#fff';c.strokeStyle=rk;c.lineWidth=1.2;for(let i=0;i<n;i++){const u=(h+o.f+i/n)%1,q=1-u,x=q*q*x0+2*q*u*x1+u*u*x2,y=q*q*y0+2*q*u*y1+u*u*y2;c.beginPath();c.arc(x,y,(1.6+o.g*2.6)*es,0,7);c.fill();c.stroke()}}
+  if(il){const[x,y]=H.ekran(...H.il[il].m);c.fillStyle='#fff';c.strokeStyle='#141c3a';c.lineWidth=3;c.beginPath();c.arc(x,y,6,0,7);c.fill();c.stroke()}},
+ ipucu:o=>{const i=H.il[o.il];if(!il)return`<b>${i.n}</b>${yon==='git'?`${tur==='k25'?'Kütüğü burada olup':'Burada doğup'} başka ilde yaşayanlar: ${yuz(disi(tur,i.k)*100,0)}`:`Burada yaşayıp ${tur==='k25'?'kütüğü başka ilde olanlar':'başka ilde doğanlar'}: ${yuz(gelen(tur,i.k)*100,0)}`}`;if(i.k===il)return`<b>${i.n}</b>${say(m(tur,il,il))} kişi burada kaldı`;const g=yon==='git';return`<b>${g?H.il[il].n+' → '+i.n:i.n+' → '+H.il[il].n}</b>${say(g?m(tur,il,i.k):m(tur,i.k,il))} kişi`},
+ tikla:o=>o?.il?sec(o.il):sec(null)});
+$('.yuk').remove();
+const lejant=()=>{const r=R();$('#leg').innerHTML=`${il?(yon==='git'?`${H.il[il].n} kütüğündekilerin yaşadığı il`:`${H.il[il].n} ilinde yaşayanların geldiği il`):yon==='git'?'Memleketinin dışında yaşayanlar':'Başka ilden gelenlerin payı'}<div class="ramp">${r.map(x=>`<i style="background:${x}"></i>`).join('')}</div><div class="uc">${il?'<span>%0,25’ten az</span><span>%8 ve üzeri</span>':'<span>%20’den az</span><span>%70 ve üzeri</span>'}</div>`;if(tur==='d25'&&il)$('#leg').firstChild.textContent=yon==='git'?`${H.il[il].n} doğumluların yaşadığı il`:`${H.il[il].n} ilinde yaşayanların doğduğu il`};
+const gun=tur=>tur==='k25'?['k25','k08',2008]:['d25','d14',2014];
+function sec(k){il=k;H.secili=k;oklar();lejant();$('.sahne').classList.toggle('gel',yon==='gel');const[y,e,ey]=gun(tur),kut=tur==='k25',a=$('#a');
+ if(!k){const d=T[y].top-Array.from({length:N},(_,i)=>m(y,i+1,i+1)).reduce((a,b)=>a+b,0),L=H.iller.map(i=>({id:i.k,a:i.n,v:yon==='git'?disi(y,i.k)*100:gelen(y,i.k)*100})).sort((a,b)=>b.v-a.v);
+  a.innerHTML=`<p class="buyuk">${say(d/1e6,1)} milyon</p><p>kişi ${kut?'kütüğünün bulunduğu ilin':'doğduğu ilin'} dışında yaşıyor. Bu, her 100 kişiden ${say(d/T[y].top*100)}’${ek(Math.round(d/T[y].top*100))} demek.</p><h3>${yon==='git'?(kut?'En çok gurbette olan iller':'Doğanların en çok ayrıldığı iller'):'En çok göçle dolan iller'}</h3>${cubuklar(L.slice(0,12),{en:100,yaz:v=>yuz(v,0),tik:true})}`}
+ else{const i=H.il[k],git=yon==='git',top=git?T[y].g[k]:T[y].l[k],kal=m(y,k,k),L=H.iller.filter(q=>q.k!==k).map(q=>({id:q.k,a:q.n,v:git?m(y,k,q.k):m(y,q.k,k)})).sort((a,b)=>b.v-a.v),o=git?disi(y,k):gelen(y,k),oe=git?disi(e,k):gelen(e,k);
+  a.innerHTML=`<div class="bas"><h2>${i.n}</h2><button class="kapa" aria-label="Kapat">×</button></div><p class="buyuk">${yuz(o*100,0)}</p><p>${git?(kut?`${i.n} kütüğünde ${say(top)} kişi kayıtlı. ${say(top-kal)} kişi başka bir ilde yaşıyor.`:`${i.n} doğumlu ${say(top)} kişi var. ${say(top-kal)} kişi başka bir ilde yaşıyor.`):(kut?`${i.n} ilinde ${say(top)} kişi yaşıyor. ${say(top-kal)} kişinin kütüğü başka bir ilde.`:`${i.n} ilinde ${say(top)} kişi yaşıyor. ${say(top-kal)} kişi başka bir ilde doğdu.`)} ${ey} yılında bu oran ${yuz(oe*100,0)} idi.</p>${!git&&!kut&&D.yurtdisi[k-1]?`<p class="alt1">Yurt dışında doğan ${say(D.yurtdisi[k-1])} kişi bu hesapta yok.</p>`:''}
+  <h3>${git?'Nerede yaşıyorlar?':'Nereden geldiler?'}</h3>${cubuklar([{id:k,a:git?`${i.n} (kalanlar)`:`${i.n} (${kut?'kütüğü burada':'burada doğanlar'})`,v:kal,c:'var(--yazi)'},...L.slice(0,14)],{tik:true})}
+  <h3>İl nüfusu</h3>${cizgi(D.yil.map((q,j)=>[q,D.nuf[k-1][j]]),{ad:i.n+' nüfusu',alt:Math.min(...D.nuf[k-1])*.9})}`;$('.kapa').onclick=()=>sec(null)}
+ $$('#a .cubuk button').forEach(b=>b.onclick=()=>{sec(+b.dataset.v)});H.surekli(AZ?null:()=>true);H.kirlet()}
+function ek(n){const s=n%10;return s===0?{10:'u',20:'si',30:'u',40:'ı',50:'si',60:'ı',70:'i',80:'i',90:'ı',0:'ü'}[n%100]:['','i','si','ü','ü','i','sı','si','i','u'][s]}
+secenek($('#yon'),v=>{yon=v;sec(il)});secenek($('#tur'),v=>{tur=v;sec(il)});
+arama($('#ara'),{yer:'Memleketinizi arayın',ad:'İl ara',liste:()=>H.iller.map(i=>({a:i.n,b:say(T.k25.g[i.k])+' kayıtlı',v:i.k})),sec});
+{const L=[];for(let a=1;a<=N;a++)for(let b=1;b<=N;b++)if(a!==b)L.push([a,b,m('k25',a,b)]);L.sort((a,b)=>b[2]-a[2]);$('#yol').innerHTML=`<ul class="akis">${L.slice(0,15).map(([a,b,v])=>`<li><span>${H.il[a].n}</span><i style="width:${Math.max(18,v/L[0][2]*70)}px"></i><span>${H.il[b].n} <b>${say(v)}</b></span></li>`).join('')}</ul>`}
+{const a=D.neden[2024],T=D.nedenT;$('#neA').textContent=`2024’te 6 yaş ve üzeri ${say(T[2024])} kişi bir ilden başka bir ile taşındı. Bildirilen nedenler ve bütün taşınanlar içindeki payı:`;$('#ne').innerHTML=cubuklar(Object.entries(a).filter(([k])=>k!=='Diğer'&&k!=='Bilinmeyen').sort((x,y)=>y[1]-x[1]).map(([k,v])=>({a:k,v:v/T[2024]*100})),{yaz:v=>yuz(v)})+`<p style="margin-top:14px">Nedeni bilinmeyen ya da “diğer” olanlar: ${yuz((a['Diğer']+a['Bilinmeyen'])/T[2024]*100)}. 2018’den bu yana en çok artan neden konut ve yaşam koşulları: ${yuz(D.neden[2018]['Daha iyi konut ve yaşam koşulları']/T[2018]*100)} iken ${yuz(a['Daha iyi konut ve yaşam koşulları']/T[2024]*100)} oldu.</p>`}
+tablo($('#t'),{sutun:[{b:'İl',v:i=>i.n},{b:'Kütüğe kayıtlı',v:i=>T.k25.g[i.k],y:i=>say(T.k25.g[i.k]),sayi:1},{b:'Dışarıda',v:i=>disi('k25',i.k),y:i=>yuz(disi('k25',i.k)*100),sayi:1},{b:'2008’de',v:i=>disi('k08',i.k),y:i=>yuz(disi('k08',i.k)*100),sayi:1},{b:'İlde yaşayan',v:i=>T.k25.l[i.k],y:i=>say(T.k25.l[i.k]),sayi:1},{b:'Gelen',v:i=>gelen('k25',i.k),y:i=>yuz(gelen('k25',i.k)*100),sayi:1}],veri:()=>H.iller,sira:2,yon:-1,ilk:15,tikla:i=>{sec(i.k);scrollTo({top:0,behavior:AZ?'auto':'smooth'})}});
+$('#n').innerHTML=notlar([{b:'Bu bir akış değil, sonuç',m:'Harita insanların hangi yıl yola çıktığını değil, bugün nerede olduklarını gösterir. Kütüğü Sivas’ta olan biri İstanbul’da doğmuş ve Sivas’ı hiç görmemiş olabilir.'},{b:'Kütük değişebilir',m:'Nüfus kaydı, evlenen kadınlarda eşinin kütüğüne geçer. İsteyenler kaydını taşıyabilir. Bu yüzden “kütük” her zaman aile kökenini vermez; doğum yeri seçeneği başka bir açı sunar.'},{b:'Yurt dışı yok',m:'Tablolar yalnız Türkiye’de yaşayanları kapsar. Almanya’ya ya da başka ülkelere göçenler sayılmadı. Kütük tablosunda yabancı uyruklular da yer almıyor.'},{b:'Yeni iller',m:'Kütük ve doğum yeri bugünkü il sınırlarına göredir. Örneğin Batman 1990’da il oldu; daha önce doğanlar da Batman’da sayılır.'}]);
+sec(null);const q=/^#il=(\d+)/.exec(location.hash);if(q&&H.il[q[1]])sec(+q[1]);
+</script></body></html>

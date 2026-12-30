@@ -1,0 +1,25 @@
+{
+ "ad": "Two babies",
+ "baslik": "Two babies",
+ "kisa": "Two babies",
+ "aciklama": "Choose two provinces and watch two representative babies grow up: school, class size, work, income and lifespan, side by side.",
+ "metin": "Of 100 seventeen-year-olds, 82 are in school in Çorum and 43 in Şanlıurfa. Two lives, woven from the averages of where they began.",
+ "seo_baslik": "How much does your birthplace in Turkey matter?",
+ "seo_aciklama": "Choose two provinces: infant mortality, schooling, class size, jobs, income and life expectancy, side by side.",
+ "cevap": "The differences between provinces are large. In 2025 infant mortality was 2.8 per thousand in Tunceli and 13.7 in Şanlıurfa. Expected schooling is 18.6 years in Bayburt and 13.8 in Şanlıurfa; life expectancy is 80.8 years in Tunceli and 76.1 in Kilis. These are averages, not any one child’s future.",
+ "sorular": [
+  [
+   "Which province in Turkey has the highest infant mortality?",
+   "Şanlıurfa in 2025, at 13.7 per thousand live births. The average for Turkey is 7.8."
+  ],
+  [
+   "Where are primary school classes most crowded?",
+   "In İstanbul in 2025-2026, with 24.6 pupils per class on average. The fewest are in Kars, 9.3."
+  ],
+  [
+   "Where is life expectancy highest?",
+   "In Tunceli, at 80.8 years at birth, for 2021-2023."
+  ]
+ ],
+ "veri_donemi": "2025; schools 2025-2026, life expectancy 2021-2023"
+}

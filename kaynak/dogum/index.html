@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Doğduğundan beri</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Unbounded:wght@500;700&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#fbf8f3;--panel:#fffdf9;--ton:#f3e4d8;--yazi:#2a1a17;--ikincil:#66534c;--cizgi:#dccdc0;--vurgu:#b8432a;--deniz:#f3efe8;--baslik:Unbounded,sans-serif;--baslikKalin:700}
+.kimlik h1{font-size:clamp(28px,2.45vw,37px);letter-spacing:-.045em;line-height:1.12}
+.ayrinti h2{font-size:26px;letter-spacing:-.035em}.ayrinti h3,.alt h3{letter-spacing:-.02em;font-size:17.5px}.alt h2{letter-spacing:-.04em;font-size:clamp(25px,2.6vw,36px)}
+.buyuk{letter-spacing:-.05em;font-size:58px;margin:12px 0 8px}
+.cumle{font-size:21px;line-height:1.38;font-weight:600;text-wrap:pretty}.cumle+.cumle{margin-top:8px}
+.harita canvas{touch-action:pan-y}
+.tek{position:absolute;left:0;right:0;height:104px;touch-action:pan-y;cursor:grab;z-index:3;user-select:none;-webkit-user-select:none}.tek:active{cursor:grabbing}
+.harita .tek canvas{position:absolute;inset:0;width:100%;height:100%;cursor:inherit;touch-action:pan-y}
+.kunye1{position:absolute;left:0;right:0;text-align:center;font-weight:700;font-size:16px;pointer-events:none;z-index:3}
+.oy{position:absolute;right:16px;z-index:4;margin:0;background:var(--yazi);color:var(--zemin);border-color:var(--yazi);gap:9px;display:inline-flex}.oy svg{margin-top:-3px}.oy.kucuk span{display:none}.oy.kucuk{min-height:44px;width:44px;padding:3px 0 0;justify-content:center}
+#et{position:absolute;inset:0;pointer-events:none;z-index:2;overflow:hidden}
+#et div{position:absolute;left:0;top:0;white-space:nowrap;font-weight:700;font-size:15px;line-height:1.2;text-align:center}#et div.ana{font:700 21px/1.1 var(--baslik);letter-spacing:-.04em;padding-bottom:46px}#et div.ana::after{content:"";position:absolute;left:50%;bottom:0;width:2px;height:42px;background:var(--yazi)}#et b{font-variant-numeric:tabular-nums}
+#sur{position:absolute;left:18px;top:14px;z-index:3;pointer-events:none}#sur b{display:block;font:700 34px/1.05 var(--baslik);letter-spacing:-.05em;font-variant-numeric:tabular-nums}#sur span{font-weight:600;font-size:15px}
+.ikikol{width:100%;margin-top:6px}.ikikol td,.ikikol th{padding:9px 0 7px 12px}.ikikol td:first-child,.ikikol th:first-child{padding-left:0}
+.kusak{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-top:4px}.kusak b{display:block;font:700 27px/1.1 var(--baslik);letter-spacing:-.04em}.kusak span{font-size:15.5px;line-height:1.35;display:block}
+@media(max-width:860px){.kimlik h1{font-size:29px}.harita{height:min(66svh,540px)}.tek{height:84px}.oy{right:8px}#sur{left:12px;top:8px}#sur b{font-size:25px}#sur span{font-size:14px}#et div.ana{font-size:17px}#et div{font-size:14px}.kunye1{font-size:14.5px}.buyuk{font-size:52px}.cumle{font-size:20px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Doğduğundan beri</h1>
+  <p>Doğum yılınızı çevirin, memleketinizi seçin. O günden beri ne kadar ısındıysa maket o kadar eriyor.</p>
+  <div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Kuşak karşılaştırması"><button type="button" data-v="" aria-pressed="true">Yalnız ben</button><button type="button" data-v="anne" aria-pressed="false">Annemle</button><button type="button" data-v="cocuk" aria-pressed="false">Çocuğumla</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Maket donuyor…</div><div id="et" aria-hidden="true"></div><div id="sur" hidden></div>
+  <div class="kunye1" id="k1"></div><div class="tek" id="t1"></div><div class="kunye1" id="k0" hidden></div><div class="tek" id="t0" hidden></div>
+  <button type="button" class="dugme oy" id="oy"><svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M4 2l14 8-14 8z"/></svg><span>Yılları oynat</span></button></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2 id="tB">Bütün iller</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar"><li><a href="https://climateknowledgeportal.worldbank.org/" target="_blank" rel="noopener">ERA5, Dünya Bankası İklim Bilgi Portalı</a>: 1950–2025 yıllık ortalama sıcaklık, sıcak gün, sıcak gece ve don günü; 0,25 derece. Asıl veri: Copernicus İklim Değişikliği Servisi / ECMWF, ERA5 (CC BY 4.0). İl ortalamaları bu site için hesaplandı.</li><li>İl sınırları: geoBoundaries (CC BY 4.0). Kabartma: Mapzen/AWS Terrain Tiles.</li></ul></section>
+</main>
+<script type="module" src="dogum.js"></script>
+</body></html>

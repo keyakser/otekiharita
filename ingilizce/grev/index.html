@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Strikes and resistance</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#ffffff;--zemin:#fff4f2;--ton:#fde2de;--yazi:#2a0507;--ikincil:#6d3a3b;--cizgi:#efc3bd;--vurgu:#b8141b;--deniz:#7d0b10;--baslik:Oswald,sans-serif;--baslikKalin:700}
+.kimlik h1{font-size:clamp(40px,3.7vw,60px);line-height:1.02}.ayrinti h2{font-size:30px;line-height:1.12}#grup i{box-shadow:inset 0 0 0 1.5px #5e060a;border-radius:2px}.tur i{box-shadow:inset 0 0 0 1.5px #5e060a;border-radius:2px}.ne{margin:12px 0 4px;padding:9px 12px;font-weight:700;background:var(--ton);border-radius:4px}.ne.kazanim{background:#dff1e2;color:#12411e}.ne.yasak{background:#1b0405;color:#fff}.uc{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px 48px;max-width:1240px}.uc h3{margin:0 0 6px}.yz p{margin:0 0 12px}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Strikes and resistance</h1><p>Where have workers stopped work since 1862, and what did they want? Move through the years and click a marker.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Type"></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>How many strikes a year?</h2><p id="yiAlt"></p><div id="yi"></div></section>
+<section class="alt ton" id="yasak"><h2>Postponed strikes</h2><p id="yaAlt"></p><div id="ya"></div></section>
+<section class="alt" id="hep"><h2>All records</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="grev.js"></script></body></html>

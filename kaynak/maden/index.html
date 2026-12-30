@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Maden sahaları</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff;--zemin:#e8f3f0;--ton:#d3e7e1;--yazi:#10231f;--ikincil:#46625b;--cizgi:#b8d3cb;--vurgu:#0b7866;--deniz:#bcd2d6;--baslik:"Saira Semi Condensed",sans-serif;--baslikKalin:800}
+
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Maden sahaları</h1><p>Altından linyite, hangi maden nerede çıkarılıyor? Bir sahaya basın: madeni, işleteni, durumu açılsın.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Maden"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="ruhsat"><h2>Ne kadarı ruhsatlı?</h2><p id="ruAlt"></p><div id="ru"></div></section>
+<section class="alt ton" id="facia"><h2>Maden faciaları</h2><p id="faAlt"></p><div id="fa"></div></section>
+<section class="alt" id="altin"><h2>Altın ve maden üretimi</h2><p id="alAlt"></p><div id="al"></div></section>
+<section class="alt ton" id="hep"><h2>Bütün sahalar</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="maden.js"></script></body></html>

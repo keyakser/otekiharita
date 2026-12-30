@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Yüz yılın nüfusu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fbffe6;--zemin:#e4f78b;--ton:#d7f25a;--yazi:#1d2600;--ikincil:#4c5a1c;--cizgi:#b9d14b;--vurgu:#0d5c50;--deniz:#d7f25a;--baslik:Unbounded,sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(28px,2.35vw,37px);letter-spacing:-.045em;line-height:1.05}.ayrinti h2{font-size:25px;letter-spacing:-.03em}.ayrinti h3{font-size:16px;letter-spacing:-.02em}.alt h2{letter-spacing:-.04em}.buyuk{font-size:36px;letter-spacing:-.05em}.zaman output{font-size:20px;letter-spacing:-.04em}.iki2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:10px 56px}.iki2 h3{margin-top:0}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Yüz yılın nüfusu</h1><p>1927’den bugüne hangi il büyüdü, hangisi boşaldı? Yılı kaydırın, bir ile basın.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Görünüm"><button data-v="nufus" aria-pressed="true">Nüfus</button><button data-v="degisim" aria-pressed="false">Değişim</button><button data-v="pay" aria-pressed="false">Ülkedeki payı</button><button data-v="zirve" aria-pressed="false">En kalabalık yılı</button><button data-v="koy" aria-pressed="false">Köyde yaşayan</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yarim"><h2>Hangi iller boşaldı, hangileri doldu?</h2><p id="boAlt"></p><div id="bo"></div></section>
+<section class="alt ton" id="zirve"><h2>Nüfusu geçmişte daha kalabalık olan iller</h2><p id="ziAlt"></p><div id="zi"></div></section>
+<section class="alt" id="hep"><h2>Bütün iller</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="nufus.js"></script></body></html>

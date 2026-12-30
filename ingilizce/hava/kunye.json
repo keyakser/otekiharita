@@ -1,0 +1,21 @@
+{
+ "ad": "The air we breathe",
+ "baslik": "The air we breathe",
+ "kisa": "Air",
+ "aciklama": "How polluted is each city’s air? 332 monitoring stations, year by year from 2010.",
+ "metin": "Of the 282 stations that took measurements in 2025, only 3 had air at the level recommended by the World Health Organization. Look up your city.",
+ "seo_baslik": "Turkey air pollution map by province",
+ "seo_aciklama": "Which Turkish province has the most polluted air? Iğdır, Malatya, Osmaniye in 2025. 332 stations since 2010.",
+ "cevap": "In 2025 only 3 of 282 stations measuring PM10 met the WHO guideline of 15 µg/m³. Iğdır (118), Malatya (112) and Osmaniye (111) had the highest averages. Source: Ministry of Environment stations.",
+ "sorular": [
+  [
+   "Which province had the most polluted air in 2025?",
+   "Iğdır, with an average of 118 µg/m³ of PM10."
+  ],
+  [
+   "Which provinces had the cleanest air in 2025?",
+   "Kırklareli (23 µg/m³) and Artvin (24 µg/m³) had the lowest PM10 averages."
+  ]
+ ],
+ "veri_donemi": "2010–2026"
+}

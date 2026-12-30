@@ -1,0 +1,152 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Yollar",
+    "Roads"
+   ],
+   "ne": "#zk[hidden]",
+   "o": [
+    [
+     "cizgi",
+     "#4a4642",
+     [
+      "Otoyol",
+      "Motorway"
+     ]
+    ],
+    [
+     "ince",
+     "#4a4642",
+     [
+      "Öteki ana yollar",
+      "Other main roads"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Yolcuların yolu",
+    "Travelers’ routes"
+   ],
+   "ne": "#zk:not([hidden])",
+   "o": [
+    [
+     "<svg width=\"34\" height=\"14\" viewBox=\"0 0 34 14\"><path d=\"M2 7H32\" stroke=\"#23211f\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M3 7H32\" stroke=\"#ffe9b8\" stroke-width=\"1.400\" stroke-dasharray=\"5 5\"/></svg>",
+     "",
+     [
+      "Otobüs",
+      "Bus"
+     ]
+    ],
+    [
+     "<svg width=\"34\" height=\"14\" viewBox=\"0 0 34 14\"><path d=\"M2 7H32\" stroke=\"#7d1d2b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M3 7H32\" stroke=\"#fff3da\" stroke-width=\"2.200\" stroke-dasharray=\"5 5\"/></svg>",
+     "",
+     [
+      "Tren",
+      "Train"
+     ]
+    ],
+    [
+     "<svg width=\"34\" height=\"14\" viewBox=\"0 0 34 14\"><path d=\"M2 12Q17 -4 32 12\" fill=\"none\" stroke=\"#23211f\" stroke-opacity=\".55\" stroke-width=\"4.600\"/><path d=\"M2 12Q17 -4 32 12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.600\"/></svg>",
+     "",
+     [
+      "Uçak",
+      "Plane"
+     ]
+    ],
+    [
+     "ince",
+     "#b03a22",
+     [
+      "Atlı ulak",
+      "Mounted courier"
+     ]
+    ],
+    [
+     "<svg width=\"34\" height=\"14\" viewBox=\"0 0 34 14\"><path d=\"M3 7H32\" stroke=\"#8a4a16\" stroke-width=\"4.400\" stroke-linecap=\"round\" stroke-dasharray=\".1 6.400\"/></svg>",
+     "",
+     [
+      "Kervan",
+      "Caravan"
+     ]
+    ],
+    [
+     "<svg width=\"34\" height=\"14\" viewBox=\"0 0 34 14\"><path d=\"M3 7H32\" stroke=\"#1f5642\" stroke-width=\"3.600\" stroke-linecap=\"round\" stroke-dasharray=\".1 7.200\"/></svg>",
+     "",
+     [
+      "Yürüyen",
+      "Walker"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Yerler",
+    "Places"
+   ],
+   "ne": "#zk:not([hidden])",
+   "o": [
+    [
+     "daire",
+     "#b03a22",
+     [
+      "Kalkış",
+      "Start"
+     ]
+    ],
+    [
+     "daire",
+     "#23211f",
+     [
+      "Varış",
+      "Finish"
+     ]
+    ],
+    [
+     "<svg width=\"28\" height=\"20\" viewBox=\"0 0 28 20\"><path d=\"M2 19V8H9V3H19V8H26V19Z\" fill=\"#b98a4a\" stroke=\"#6e4c24\"/><path d=\"M11 19V13Q11.500 10 14 8.500Q16.500 10 17 13V19Z\" fill=\"#3a2616\"/></svg>",
+     "",
+     [
+      "Kervanın geceleyeceği han",
+      "Inn where the caravan sleeps"
+     ]
+    ],
+    [
+     "nokta",
+     "#23211f",
+     [
+      "Öteki iller",
+      "Other provinces"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Yerler",
+    "Places"
+   ],
+   "ne": "#zk[hidden]",
+   "o": [
+    [
+     "nokta",
+     "#23211f",
+     [
+      "İl merkezi",
+      "Province capital"
+     ]
+    ],
+    [
+     "nokta",
+     "#24567d",
+     [
+      "Ada",
+      "Island"
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Be a stork</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@800&family=Overpass:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#fbf1ea;--panel:#fffaf6;--ton:#f2d9c9;--yazi:#33211b;--ikincil:#6e5147;--cizgi:#e3c7b6;--vurgu:#b5391c;--deniz:#f2d9c9;--baslik:"Grandstander",sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(42px,3.9vw,60px);letter-spacing:-.03em;line-height:.95}.ayrinti h2{font-size:29px;letter-spacing:-.015em}
+.harita canvas#g{cursor:grab}.harita canvas#g:active{cursor:grabbing}.harita canvas#u{pointer-events:none}
+#dur{position:absolute;left:14px;top:14px;z-index:2;max-width:min(380px,calc(100% - 290px));pointer-events:none;padding:11px 16px 9px}
+#dur b{display:block;font:800 25px/1.08 var(--baslik)}#dur span{display:block;margin-top:3px;font-size:15.5px;font-variant-numeric:tabular-nums}
+#cumle{position:absolute;left:0;right:0;bottom:var(--alt,90px);z-index:2;margin:0 auto;width:fit-content;max-width:min(720px,calc(100% - 28px));text-align:center;font:800 clamp(22px,2.6vw,37px)/1.14 var(--baslik);text-wrap:balance;color:#fff;text-shadow:0 1px 2px #3a1d12,0 0 22px #3a1d12d9,0 0 5px #3a1d12a6;pointer-events:none}
+.harita canvas#kucuk{position:absolute;inset:14px 14px auto auto;z-index:2;width:236px;height:112px;border-radius:9px;background:var(--panel);box-shadow:0 1px 6px #0003;cursor:pointer;touch-action:manipulation}
+#dg{display:flex;flex-wrap:wrap;gap:6px}#dg button{min-height:46px;padding:3px 15px 0;border:0;border-radius:9px;background:var(--panel);font-weight:700;font-size:15.5px;box-shadow:0 1px 6px #0003;touch-action:manipulation;user-select:none;-webkit-user-select:none}#dg button[aria-pressed=true]{background:var(--yazi);color:#fff}
+.zaman output{min-width:4.1em}
+.aylar{list-style:none;margin:12px 0 4px;padding:0;display:grid;grid-template-columns:repeat(12,1fr);gap:4px;align-items:end;height:104px}.aylar li{display:flex;flex-direction:column;justify-content:flex-end;gap:5px;height:100%;text-align:center;font-size:14px;color:var(--ikincil)}.aylar i{display:block;background:var(--cizgi);border-radius:3px 3px 0 0;min-height:3px}.aylar .su{color:var(--yazi);font-weight:800}.aylar .su i{background:var(--vurgu)}
+.turl{line-height:1.65}.dms{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.yerl{list-style:none;margin:10px 0 0;padding:0}.yerl li{border-top:1px solid var(--cizgi)}.yerl button{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:44px;padding:9px 0 6px;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}.yerl b{font-weight:700}.yerl span{color:var(--ikincil);white-space:nowrap}
+@media(max-width:860px){.kimlik h1{font-size:44px}#dur{left:8px;top:8px;max-width:calc(100% - 190px);padding:8px 12px 6px}#dur b{font-size:19px}#dur span{font-size:14px}.harita canvas#kucuk{inset:8px 8px auto auto;width:166px;height:79px}.harita{height:min(76svh,640px)}#dg button{min-height:44px;padding:3px 11px 0;font-size:14.5px}.zaman output{font-size:20px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Be a stork</h1>
+  <p>Fly over Turkey like a stork. Press and hold on the map, and the stork turns that way. When you find rising warm air, circle to climb.</p>
+  <div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Flight"><button data-v="yol" aria-pressed="true">Follow the migration route</button><button data-v="ser" aria-pressed="false">Fly it myself</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">The stork is taking off…</div><div class="kutu" id="dur" hidden></div><canvas id="kucuk" role="img" aria-label="Small map: the stork’s position. Press a place to fly from there."></canvas><p id="cumle" hidden></p><div class="altlik"><div id="dg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>Where the birds land</h2><p>Press a place and the stork flies there.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="ky"></ul></section>
+</main>
+<script type="module" src="leylek.js"></script>
+</body></html>

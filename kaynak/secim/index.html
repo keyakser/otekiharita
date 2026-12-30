@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Seçim haritası</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@900&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff;--zemin:#fff;--ton:#eff2f5;--yazi:#111418;--ikincil:#535c66;--cizgi:#d6dce2;--vurgu:#0b57d0;--deniz:#e3e8ed;--baslik:"Libre Franklin",sans-serif;--baslikKalin:900}
+
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Seçim haritası</h1><p>1950’den bugüne il il seçim sonuçları. Seçimi değiştirin, bir ile basın.</p><div id="ara"></div>
+  <div class="sec" id="tur" role="group" aria-label="Seçim türü"></div><div class="sec" id="kip" role="group" aria-label="Görünüm"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="oylar"><h2>Oylar yıldan yıla</h2><p id="oyAlt"></p><div id="oy"></div></section>
+<section class="alt ton" id="katilim"><h2>Kaç kişi sandığa gitti?</h2><p id="kaAlt"></p><div id="ka"></div></section>
+<section class="alt" id="hep"><h2>Bütün iller</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="secim.js"></script></body></html>

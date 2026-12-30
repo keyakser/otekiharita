@@ -1,0 +1,72 @@
+{
+ "izle": "#a",
+ "leg": [
+  "Okullar ve bölgeler",
+  "Schools and regions"
+ ],
+ "cip": 0,
+ "grup": [
+  {
+   "b": [
+    "Öteki işaretler",
+    "Other marks"
+   ],
+   "o": [
+    [
+     "<svg width=\"26\" height=\"22\" viewBox=\"0 0 26 22\"><path d=\"M1.5 10.500L13.0 2L24.5 10.500H22V20H4V10.500Z\" fill=\"#d1462f\" stroke=\"#fffaf0\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M11.0 14h4v6h-4zM7 12.500h3v3H7zM16 12.500h3v3h-3z\" fill=\"#fffaf0\"/></svg>",
+     "",
+     [
+      "Yüksek Köy Enstitüsü",
+      "Higher Village Institute"
+     ]
+    ],
+    [
+     "<svg width=\"24\" height=\"18\" viewBox=\"0 0 24 18\"><path d=\"M12 5Q7 1 1.500 4V15Q7 12 12 16Q17 12 22.500 15V4Q17 1 12 5Z\" fill=\"#b07a12\" stroke=\"#fffaf0\" stroke-width=\"1.2\"/><path d=\"M12 5V16\" stroke=\"#fffaf0\" stroke-width=\"1.3\"/></svg>",
+     "",
+     [
+      "Mezun yazar ya da sanatçının doğduğu yer",
+      "Birthplace of a graduate writer or artist"
+     ]
+    ]
+   ]
+  },
+  {
+   "ne": "body:not(:has(#a .metin))",
+   "o": [
+    [
+     "kare",
+     "#fbf8ef",
+     [
+      "Boyasız: o yıl bölge yok",
+      "Unpainted: no region that year"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Seçilen okul",
+    "Chosen school"
+   ],
+   "ne": "#a .metin",
+   "o": [
+    [
+     "kare",
+     "#e58a6d",
+     [
+      "Öğrenci aldığı iller",
+      "Provinces its students came from"
+     ]
+    ],
+    [
+     "kesik",
+     "#8a2a18",
+     [
+      "Okulla mezununun doğduğu yer",
+      "School to a graduate’s birthplace"
+     ]
+    ]
+   ]
+  }
+ ]
+}

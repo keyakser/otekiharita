@@ -1,0 +1,21 @@
+{
+ "ad": "Femicides",
+ "baslik": "Femicides",
+ "kisa": "Femicides",
+ "aciklama": "Women killed by a husband, ex-husband, boyfriend or fiancé, by province and year. Laws, court cases and helpline numbers.",
+ "metin": "Between 2016 and 2025 at least 1,844 women were killed by a husband, ex-husband, boyfriend or fiancé. The state does not publish figures by province.",
+ "seo_baslik": "Femicide in Turkey: map by province",
+ "seo_aciklama": "At least 1,844 women were killed by partners or ex-partners in Turkey in 2016–2025. Figures by province and helplines.",
+ "cevap": "In 2016–2025 at least 1,844 women in Turkey were killed by a husband, ex-husband, boyfriend or fiancé, most in Istanbul (297), İzmir (127) and Ankara (107). Women killed by relatives, acquaintances or strangers are not included, so the real number is higher. Source: Dogan 2026, Laws.",
+ "sorular": [
+  [
+   "How many women were killed by partners in Turkey in 2016–2025?",
+   "At least 1,844, including those killed by ex-husbands and fiancés. The real number is higher."
+  ],
+  [
+   "Whom can I call in Turkey if I face violence?",
+   "Call 112 in an emergency and 183 for advice and support. The KADES app also sends a call for help to the police."
+  ]
+ ],
+ "veri_donemi": "2016–2025"
+}

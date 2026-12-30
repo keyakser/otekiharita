@@ -1,0 +1,25 @@
+{
+ "ad": "Tax in, spending out",
+ "baslik": "Tax in, spending out",
+ "kisa": "Tax",
+ "aciklama": "How much tax is collected in each province, and how much spending is recorded there? Turn the valve and let the money flow.",
+ "metin": "In 2025, 51% of the tax collected was recorded in İstanbul. Turn the valve: drops run into the pool, then out to the provinces.",
+ "seo_baslik": "Which province in Turkey collects the most tax?",
+ "seo_aciklama": "Tax collected and budget spending recorded in Turkey’s 81 provinces, in total and per person, 2007-2025.",
+ "cevap": "Istanbul: 5.61 trillion TL in 2025, or 50.8% of the national total. Ankara (10.4%), Kocaeli (8.9%) and Izmir (8.6%) follow. Tax is recorded where it is paid, so provinces with head offices, customs gates and refineries stand out.",
+ "sorular": [
+  [
+   "Where is the most tax recorded per person?",
+   "In Kocaeli: about 457,000 TL in 2025. The figure is high because customs and refinery taxes are recorded there."
+  ],
+  [
+   "Where is budget spending per person highest?",
+   "In Tunceli, at about 245,500 TL in 2025. It was lowest in Istanbul, at about 40,000 TL."
+  ],
+  [
+   "Is all budget spending divided among provinces?",
+   "No. In 2025, 60% of spending came from ministries’ central offices and is not split among provinces in the tables."
+  ]
+ ],
+ "veri_donemi": "2007-2025"
+}

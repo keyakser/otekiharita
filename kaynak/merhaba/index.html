@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Merhaba</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Overpass:wght@400;500;600;700;800&family=Noto+Sans+Georgian:wght@700&family=Noto+Sans+Armenian:wght@700&family=Noto+Sans+Syriac:wght@700&family=Noto+Sans+Arabic:wght@700&family=Noto+Sans:wght@700&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#bfe6dc;--panel:#f6fcf9;--ton:#a8d8cc;--yazi:#122a2b;--ikincil:#31504f;--cizgi:#86bfb1;--vurgu:#d4361f;--deniz:#bfe6dc;--baslik:'Baloo 2',sans-serif;--baslikKalin:800;--yazilar:'Baloo 2','Noto Sans Georgian','Noto Sans Armenian','Noto Sans Syriac','Noto Sans Arabic','Noto Sans',sans-serif}
+.kimlik h1{font-size:clamp(52px,5vw,76px);letter-spacing:-.03em;line-height:.86;padding-top:6px}.ayrinti h2{font-size:34px;letter-spacing:-.02em;line-height:1}
+.harita{cursor:grab}.harita canvas+canvas{pointer-events:none}
+#seslen{position:absolute;left:14px;top:14px;z-index:3;display:inline-flex;align-items:center;gap:11px;min-height:58px;padding:6px 24px 2px 18px;border:0;border-radius:14px;background:var(--vurgu);color:#fff;font:800 23px/1 var(--baslik);box-shadow:0 3px 0 #8f1f0e}
+#seslen:active{transform:translateY(2px);box-shadow:0 1px 0 #8f1f0e}#seslen svg{margin-top:-4px}#seslen.ac{background:var(--panel);color:var(--yazi);box-shadow:0 1px 6px #0003;font-size:17px;min-height:46px;padding:4px 16px 0 13px}
+#ipu{max-width:430px;font-weight:600;font-size:16px;transition:opacity .4s}#ipu.git{opacity:0}
+#hep{min-height:46px;background:var(--yazi);border-color:var(--yazi);color:#fff}#hep:hover{background:#234647}
+.selam{font:700 40px/1.25 var(--yazilar);margin-top:6px;overflow-wrap:anywhere}.selam[dir=rtl]{text-align:start}
+.dl{list-style:none;margin:10px 0 0;padding:0}.dl button{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:0 11px;width:100%;min-height:50px;align-items:center;border:0;border-top:1px solid var(--cizgi);background:none;text-align:start;padding:6px 0 4px}.dl li:first-child button{border-top:0}.dl button:hover b{text-decoration:underline}.dl i{width:14px;height:20px;border-radius:7px 7px 3px 3px}.dl b{font-weight:700;line-height:1.2}.dl small{display:block;font-size:14px;font-weight:400;color:var(--ikincil);line-height:1.25}.dl em{font:700 19px/1.2 var(--yazilar);text-align:end;max-width:190px}.dl em.yok{font:400 14px/1.2 Overpass;color:var(--ikincil)}
+.kay2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;border-top:1px solid var(--cizgi);padding:12px 0 10px;align-items:start}.kay2 .cal{width:48px;height:48px;border:0;border-radius:50%;background:var(--vurgu);color:#fff;display:grid;place-items:center}.kay2 .cal:hover{background:#b52a15}.kay2 b{font:700 24px/1.25 var(--yazilar)}.kay2 p{margin:0!important;font-size:15.5px;line-height:1.4}.kay2 p.kay{font-size:14px;margin-top:4px!important}
+#atif{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px 40px;font-size:15.5px}#atif b{font-family:var(--yazilar)}
+@media(max-width:860px){.harita{height:min(58svh,480px)}#seslen{left:8px;top:8px;min-height:52px;font-size:20px;padding:5px 18px 1px 14px}#seslen.ac{font-size:15px;min-height:44px}#ipu{font-size:14.5px}.kimlik h1{font-size:58px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Merhaba</h1>
+  <p id="oz">Türkiye’de konuşulan diller size selam veriyor. Birine dokunun: döner, el sallar, kendi dilinde seslenir.</p>
+  <div id="ara"></div>
+  <div class="sec" id="sec"><button type="button" id="hep">Hepsi birden selam versin</button><button type="button" id="sirala" aria-pressed="false">Sırayla dinle</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Herkes yerini alıyor…</div><button type="button" id="seslen" aria-pressed="false"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M3 9v6h4l6 5V4L7 9z" fill="currentColor"/><path id="sesy" d="M17 9l5 6M22 9l-5 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg><span>Sesi aç</span></button><div class="altlik"><div class="kutu" id="ipu">Birine dokunun, size kendi dilinde selam versin.</div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>Hangi ilde hangi diller sayıldı?</h2><p>İnsanların ana dilinin sorulup yayımlandığı son nüfus sayımı 1965’te yapıldı. Bugün hangi dili kaç kişinin konuştuğu bilinmiyor.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Seslerin sahipleri</h2><p>Bütün kayıtlar gerçek konuşanların, açık lisanslı kayıtları. Yapay ses yok. Kayıtların başındaki ve sonundaki sessizlik kesildi, ses düzeyleri eşitlendi, Ermenice kayıttaki elektrik uğultusu süzüldü; başka değişiklik yapılmadı. CC BY-SA lisanslı kayıtların kesilmiş hâlleri de aynı lisansla kullanılabilir.</p><ul id="atif"></ul></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="kayn"></ul></section>
+</main>
+<script type="module" src="merhaba.js"></script>
+</body></html>

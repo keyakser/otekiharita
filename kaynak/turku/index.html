@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Türküler</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fffef6;--zemin:#fbf9e6;--ton:#eff0c9;--yazi:#1f260a;--ikincil:#58622f;--cizgi:#d6d8a3;--vurgu:#5f7316;--deniz:#dfe6c8;--baslik:"Yeseva One",serif;--baslikKalin:400}
+.kimlik h1{font-size:clamp(46px,4.4vw,66px);line-height:1}.ayrinti h2{font-size:32px;line-height:1.1}.ayrinti h3{font-size:21px}.sec{margin-top:8px}#kip,#grup{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-18px;padding-right:18px}#kip button,#grup button{flex:none}.rep{list-style:none;padding:0;margin:6px 0 12px}.rep li{padding:8px 0;border-top:1px solid var(--cizgi);display:grid}.rep small{font-size:15px;color:var(--ikincil)}.gezi{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px 34px}.gezi li{border-top:2px solid var(--cizgi);padding-top:10px}.gezi b{font:400 24px var(--baslik)}.gezi p{margin:4px 0}.gezi small{font-size:15px;color:var(--ikincil)}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Türküler</h1><p>Hangi türkü nereden, kim derledi, hikâyesi ne? Bir ile ya da notaya basın.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Dil"></div><div class="sec" id="grup" role="group" aria-label="Konu"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="iller"><h2>Hangi ilden kaç kayıt?</h2><p id="iAlt"></p><div id="i"></div></section>
+<section class="alt ton" id="geziler"><h2>Derleme gezileri</h2><p id="gAlt"></p><div id="g"></div></section>
+<section class="alt" id="hep"><h2>Hikâyesi bilinenler</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="turku.js"></script></body></html>

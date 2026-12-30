@@ -1,0 +1,17 @@
+import{$,al,say,cubuklar,cizgi,kacis,kaynakBagi}from'../ortak/harita.js';
+import{noktaHaritasi,kv}from'../ortak/nokta.js';
+const D=await al('veri.json');
+const T={beyaz:{a:'Beyaz, salamura',c:'#2f6fb3'},tulum:{a:'Tulum',c:'#a8521c'},kasar:{a:'Kaşar',c:'#e09a00'},cokelek:{a:'Çökelek, lor',c:'#8b8f3a'},orgu:{a:'Örgü, telli',c:'#7a4fb0'},kuflu:{a:'Küflü',c:'#0f8a86'},otlu:{a:'Otlu',c:'#3c8d2f'},diger:{a:'Başka türler',c:'#6c6f72'}};
+// teker peynir: bir dilimi kesik daire
+const teker=(c,x,y,r,p)=>{const k=T[p.g].c,e=c.globalAlpha;if(p.az)c.globalAlpha=e*.62;c.beginPath();c.moveTo(x,y);c.arc(x,y,r,-.25,-1.15,false);c.closePath();c.fillStyle='#fffdf2';c.fill();c.lineWidth=Math.max(2.4,r*.42);c.lineJoin='round';c.strokeStyle='#fff';c.lineWidth+=2.2;c.stroke();c.lineWidth-=2.2;c.strokeStyle=k;c.stroke();c.globalAlpha=e;if(p.tes){c.beginPath();c.arc(x+r*.95,y-r*.95,Math.max(2.6,r*.34),0,7);c.fillStyle='#17301a';c.fill();c.lineWidth=1;c.strokeStyle='#fff';c.stroke()}};
+const N=D.noktalar,ciN=N.filter(p=>p.tes).length,az=N.filter(p=>p.az).length;
+const ozet=(G,S)=>{const il=Object.entries(S.SAY).map(([k,v])=>({id:k,a:S.H.il[k].n,v})).sort((a,b)=>b.v-a.v),t=G.filter(p=>p.tes);return`<p class="buyuk">${say(G.length)}</p><p>${S.grup?`${S.grup==='diger'?'peynir bu türlerin dışında kalıyor':T[S.grup].a.toLocaleLowerCase('tr')+' peyniri'}. ${t.length?say(t.length)+' tanesi':'Hiçbiri'} coğrafi işaretli${t.length?'':' değil'}.`:`yöresel peynir. ${say(t.length)} tanesi coğrafi işaretli, onların köşesinde koyu bir nokta var.`}</p><h3>En çok kayıt olan iller</h3>${cubuklar(il.slice(0,10),{tik:true})}${t.length?`<h3>Coğrafi işaretliler</h3>${S.liste(t.slice().sort((a,b)=>a.ad.localeCompare(b.ad,'tr')))}`:''}`};
+const kart=p=>`${kv([['Süt',p.sut],['Öteki adları',p.diger],['Olgunlaşma',p.olgun],['Yapıldığı iller',p.illerAd]])}<p class="metin">${kacis(p.metin||'')}</p>${p.ci?`<p class="uyari"><b>Coğrafi işaret:</b> ${kacis(p.ci)}</p>`:''}`;
+const S=await noktaHaritasi({D,noktalar:N,grup:T,simge:teker,boy:()=>6.4,yay:36,adet:'peynir',yer:'Peynir ya da il ara',ozet,kart,
+ harita:{ad:'Peynir haritası. Peynir seçmek için soldaki aramayı kullanabilirsiniz.',renk:{deniz:'#cbe2ea',komsu:'#e3ead9',kara:'#fbfdf6',sinir:'#5f7f5266',ilce:'#5f7f522e',kabartma:.42,yazi:'#17301a',hale:'#fffffff0',vurgu:'#17301a'},
+  ilRengi:(i,H,s)=>{const n=s[i.k]||0;return n?['#eef6de','#dfeec6','#cde3ab','#b7d58c'][n>9?3:n>5?2:n>2?1:0]:null},etiketSira:i=>i.k===34?1:0},
+ tablo:H=>({sutun:[{b:'Peynir',v:p=>p.ad,y:p=>kacis(p.ad)},{b:'İl',v:p=>H.il[p.il]?.n||''},{b:'Süt',v:p=>p.sut||'',y:p=>kacis(p.sut||'–')},{b:'Türü',v:p=>T[p.g].a},{b:'Coğrafi işaret',v:p=>p.ci?(p.tes?'Tescilli':'Başvuru'):'',y:p=>p.ci?(p.tes?'Tescilli':'Başvuru'):'–'}],sira:0,yon:1,ilk:15})});
+$('#trAlt').textContent=`Sütü bilinen ${say(D.sutlu)} peynirin kaçında hangi süt var? Birden çok sütle yapılan peynir her birinde sayılır. Kalan ${say(N.length-D.sutlu)} peynirin sütü kaynaklarda yazmıyor.`;
+$('#tr').innerHTML=cubuklar(D.sut.map(([a,v])=>({a:a[0].toLocaleUpperCase('tr')+a.slice(1)+' sütü',v})));
+{const a=D.uretim[0],b=D.uretim[D.uretim.length-1];$('#urAlt').textContent=`Süt işletmelerinin yaptığı inek peyniri ${a[0]}’te ${say(a[1])} tondu, ${b[0]}’te ${say(b[1])} ton. Köyde ve evde yapılan peynir bu sayının dışında.`;$('#ur').innerHTML=cizgi(D.uretim,{w:900,h:230,ad:'İnek peyniri üretimi, ton',yaz:v=>say(v)+' ton'})+kaynakBagi(D.uretimU)}
+$('#tAlt').textContent=`${say(N.length)} kayıt; ${say(az)} tanesinin yalnız adı ve yöresi biliniyor. Ada basınca haritada açılır.`;

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Works taken away</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fffaf0;--zemin:#fbf1dc;--ton:#f3e3c0;--yazi:#2b1b06;--ikincil:#6b5330;--cizgi:#e0c995;--vurgu:#a3500f;--deniz:#cfdcd8;--baslik:Cinzel,serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(32px,2.75vw,44px);letter-spacing:-.01em;line-height:1.04}.ayrinti h2{font-size:27px}#grup{margin-top:8px}.yol{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 14px}.yol div{display:grid;align-content:start;gap:3px;padding:10px 12px;border-left:4px solid var(--vurgu);background:var(--ton)}.yol span,.yol small{font-size:15px;color:var(--ikincil)}.yol b,.yol .bag{font:700 17px/1.25 Overpass,sans-serif;text-align:left}.yol .bag{color:var(--vurgu);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}.iki{max-width:900px}.sut{columns:2;column-gap:40px}.sut li{break-inside:avoid}@media(max-width:860px){.sut{columns:1}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Works taken away</h1><p>Works that left these lands for the world’s museums: from where, when and how did they go, and did they come back?</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="View"><button data-v="yer" aria-pressed="true">Taken from where?</button><button data-v="muze" aria-pressed="false">Where now?</button></div><div class="sec" id="grup" role="group" aria-label="Status"></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading the map…</div><div class="altlik"><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="muzeler"><h2>How many works in which museum?</h2><p id="muAlt"></p><div id="mu"></div></section>
+<section class="alt ton" id="donenler"><h2>Works that came back</h2><p id="dnAlt"></p><div id="dn"></div></section>
+<section class="alt" id="hep"><h2>All works</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="eserler.js"></script></body></html>

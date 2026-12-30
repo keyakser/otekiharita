@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Tax in, spending out</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@700;900&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#e9efe9;--panel:#fbfdf9;--ton:#dbe5df;--yazi:#062f34;--ikincil:#40605f;--cizgi:#b4c8c2;--vurgu:#c24e00;--vurguYazi:#fff;--deniz:#05343a;--turuncu:#ff8b26;--su:#74ead8;--baslik:"Hanken Grotesk",sans-serif;--baslikKalin:900}
+.kimlik h1{font-size:clamp(38px,3.7vw,58px);letter-spacing:-.045em;line-height:.9}
+.ayrinti h2{font-size:32px;letter-spacing:-.03em}.buyuk{font-size:76px;letter-spacing:-.055em;line-height:.86;color:var(--vurgu)}.ne{font-weight:600;font-size:18.5px;line-height:1.38}
+.ikili .buyuk{font-size:25px;letter-spacing:-.035em;white-space:nowrap;color:var(--vurgu)}.ikili>div:nth-child(even) .buyuk{color:#0b6f6a}.ikili p{font-size:15.5px;line-height:1.35}
+.alt h2{letter-spacing:-.035em}
+.harita{background:var(--deniz);grid-row:1/2;grid-row-end:3;margin-bottom:158px}
+.tesisat{grid-area:1/2/3/3;align-self:end;height:158px;background:#042a2f;color:#eef8f3;display:grid;grid-template-columns:150px minmax(230px,1fr) minmax(300px,1.15fr);gap:0 24px;align-items:center;padding:0 26px 0 14px;z-index:3;--cizgi:#2c6166;--panel:#0d454b;--ton:#14565c;--ikincil:#b6d3cd;--yazi:#eef8f3;--zemin:#042a2f;--vurgu:var(--turuncu);--vurguYazi:#062f34}
+#teker{width:150px;height:150px;touch-action:none;cursor:grab;display:block;border:0;background:none;padding:0;border-radius:50%}#teker:active{cursor:grabbing}#teker svg{display:block;width:100%;height:100%;overflow:visible}
+.hal b{display:block;font:900 23px/1.05 var(--baslik);letter-spacing:-.02em}.hal span{display:block;font-size:15.5px;line-height:1.35;color:var(--ikincil);margin-top:5px;min-height:2.7em}
+.hal input{width:100%;height:30px;margin:4px 0 0;accent-color:var(--turuncu)}
+.sagk{display:grid;gap:9px}.sagk .zaman{padding:0;background:none;box-shadow:none;flex:none}.sagk .zaman output{font-size:27px}
+.uy{font-size:15px;line-height:1.38}.uy b{color:var(--turuncu)}
+.dugme.ac{margin:0;background:var(--turuncu);border-color:var(--turuncu);color:#062f34;font-weight:800}
+.hal .satir{display:flex;gap:12px;align-items:center}.hal .satir input{flex:1;min-width:70px;margin:0}
+.kar{display:flex;height:26px;margin:10px 0 6px;border-radius:4px;overflow:hidden}.kar i{display:block}
+.karl{list-style:none;padding:0;margin:0;font-size:16px}.karl li{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:8px;align-items:baseline;padding:2px 0}.karl i{width:12px;height:12px;border-radius:50%;display:block}
+.damlasi{background:none;border:0;padding:0;color:inherit;text-align:start;font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:32px}
+@media(max-width:1180px) and (min-width:861px){.tesisat{grid-template-columns:120px minmax(180px,1fr) minmax(220px,1fr);gap:0 14px}#teker{width:120px;height:120px}.uy{font-size:14px}}
+@media(max-width:860px){.kimlik h1{font-size:42px}.harita{height:290px!important;margin:0}.harita .yakin{top:auto;bottom:8px}.tesisat{height:auto;grid-template-columns:132px minmax(0,1fr);gap:10px 12px;padding:12px 16px 16px 10px}#teker{width:132px;height:132px}.sagk{grid-column:1/-1;padding-left:6px}.hal b{font-size:20px}.hal span{font-size:15px;min-height:4.1em}.hal .satir{flex-wrap:wrap}.buyuk{font-size:68px}}
+@media(min-width:861px){.sahne.ljli.ljli>.tesisat{margin-bottom:var(--ljh,0px)}.sahne.ljli.ljli>.harita{margin-bottom:calc(158px + var(--ljh,0px))}}
+@media(min-width:861px) and (max-width:1300px){.ikili .buyuk{font-size:20px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Tax in, spending out</h1>
+  <p>Every drop of tax runs into one pool. Turn the valve and let the money flow out to the provinces.</p>
+  <div id="ara"></div>
+  <div class="sec" id="olcu" role="group" aria-label="What a drop shows"><button type="button" data-v="top" aria-pressed="true">Total money</button><button type="button" data-v="kis" aria-pressed="false">Per person</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Filling the pipes…</div></div>
+ <div class="tesisat">
+  <button type="button" id="teker" aria-label="Turn the valve"></button>
+  <div class="hal"><b id="hb"></b><span id="hs"></span><div class="satir"><button type="button" class="dugme ac" id="ac">Open the valve</button><input type="range" id="p" min="0" max="1000" value="0" aria-label="How far the valve is open"></div></div>
+  <div class="sagk"><div id="z"></div><p class="uy"><b>Keep in mind:</b> tax is recorded where it is paid, not where goods are used. Money shows up in the province of the head office, customs gate or refinery.</p></div>
+ </div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="nerede"><h2>Why is tax collected in so few provinces?</h2><p>Where a tax is recorded does not show who paid it. In 2025, some taxes passed almost entirely through a single province.</p><div id="s"></div></section>
+<section class="alt ton" id="hep"><h2>81 provinces</h2><p id="tp"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="veren.js"></script></body></html>

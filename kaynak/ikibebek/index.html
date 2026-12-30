@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>İki bebek</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{color-scheme:light;--zemin:#fdf1f0;--panel:#fffaf8;--ton:#f8e0df;--yazi:#17244a;--ikincil:#565a78;--cizgi:#e5c3c4;--vurgu:#a83c55;--vurguYazi:#fff;--deniz:#f6d9d9;--b1:#1d2d5c;--b2:#a83c55;--baslik:Nunito,sans-serif;--baslikKalin:900}
+.kimlik{gap:11px}.kimlik h1{font-size:clamp(42px,3.9vw,60px);letter-spacing:-.045em;line-height:.95}.ayrinti h2{font-size:29px;letter-spacing:-.025em}.ayrinti h3,.alt h3{font-size:20px;letter-spacing:-.01em}.alt h2{letter-spacing:-.035em;font-size:clamp(32px,3.6vw,50px)}
+.beb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;align-items:center}
+.beb>.kim{display:flex;align-items:center;gap:10px;min-height:44px;border:0;border-bottom:3px solid #0000;background:none;padding:3px 2px 0;font:900 21px/1.1 var(--baslik);letter-spacing:-.02em;text-align:start}.beb>.kim i{flex:none;width:17px;height:23px;border-radius:9px 9px 7px 7px;background:var(--r)}.beb>.kim[aria-pressed=true]{border-bottom-color:var(--r)}.beb>.kim:hover span{text-decoration:underline;text-underline-offset:4px}
+.beb .sec{gap:0;flex-wrap:nowrap}.beb .sec button{min-height:40px;padding:2px 10px 0;border-radius:0;margin-left:-1.5px;font-size:15px;background:var(--panel)}.beb .sec button:first-child{border-radius:8px 0 0 8px}.beb .sec button:last-child{border-radius:0 8px 8px 0}.beb .sec button[aria-pressed=true]{background:var(--r);border-color:var(--r);color:#fff}
+.harita canvas{cursor:grab;touch-action:pan-y}
+#leg{position:absolute;left:14px;top:14px;z-index:2;width:196px;font-size:15px;font-weight:600}#leg b{display:block;line-height:1.25}#leg .rm{display:flex;align-items:center;gap:8px;font-weight:600}#leg .rm i{flex:1;min-width:30px;height:11px;border-radius:0;background:linear-gradient(90deg,#fbe9e6,#e9a9ae,#8d5f86,#2b3a6d)}
+#ipu{position:absolute;right:14px;top:14px;z-index:2;max-width:270px;font-weight:700;pointer-events:none}
+.ne{font-weight:600;font-size:19px;line-height:1.38;margin-top:6px}
+.kars{width:100%;margin-top:14px;font-size:16px}.kars th,.kars td{padding:8px 0 6px;vertical-align:baseline}.kars th:first-child,.kars td:first-child{padding-right:10px}.kars td:nth-child(n+2),.kars thead th:nth-child(n+2){text-align:end;width:78px;padding-left:8px;font-weight:800;font-variant-numeric:tabular-nums}.kars td:nth-child(2),.kars th:nth-child(2){color:var(--b1)}.kars td:nth-child(3),.kars th:nth-child(3){color:var(--b2)}.kars tr[aria-current]{background:var(--ton)}.kars button{all:unset;cursor:pointer;display:block}.kars button:hover{text-decoration:underline}.kars button:focus-visible{outline:3px solid var(--vurgu)}.kars small{display:block;font-size:14.5px;color:var(--ikincil);font-weight:400;line-height:1.3}
+.cift{list-style:none;padding:0;margin:10px 0 0}.cift button{display:block;width:100%;text-align:start;border:0;border-top:1px solid var(--cizgi);background:none;padding:11px 0 9px;min-height:44px;line-height:1.35}.cift b{display:block;font:900 18px/1.25 var(--baslik)}.cift button:hover b{text-decoration:underline}.cift span{color:var(--ikincil);font-size:15.5px}
+@media(max-width:860px){.sahne>.harita{height:640px!important}#leg{left:8px;top:8px;width:250px;font-size:14px;padding:7px 10px}#ipu{right:8px;top:auto;bottom:8px;left:8px;max-width:none;font-size:14.5px}.beb .sec button{min-height:44px}.sahne>.kimlik>.beb{order:3}}
+@media(min-width:861px) and (max-height:820px),(min-width:861px) and (max-width:1200px){.kimlik{padding-top:14px;gap:7px}.kimlik h1{font-size:40px}.kimlik>p{font-size:16px;line-height:1.35}.beb>.kim{font-size:18px}.beb .sec button{padding:2px 7px 0;font-size:14px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>İki bebek</h1>
+  <p>Bugün iki ayrı ilde doğdular. Kilimi çekin, büyüsünler: okulları, işleri, ömürleri o illerin ortalamasıyla dokunuyor.</p>
+  <div class="beb" id="b1" style="--r:var(--b1)"></div>
+  <div class="beb" id="b2" style="--r:var(--b2)"></div>
+  <div id="ara"></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Kilim geriliyor…</div><div class="kutu ank" id="leg"></div><div class="kutu" id="ipu" hidden></div><div class="altlik"><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt ton" id="hep"><h2>81 ilin sayıları</h2><p>Bir ile basın, seçili bebek orada doğsun.</p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="ikibebek.js"></script></body></html>

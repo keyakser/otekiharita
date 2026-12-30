@@ -1,0 +1,18 @@
+{
+ "leg": ["İlin rengi","Province color"],
+ "cip": 0,
+ "grup": [
+  {"b":["Sayılan","What is counted"],"ne":".sahne:has(#dizi option[value=hafiza]:checked) #leg i","o":[
+   ["yok","",["Zorla kaybedilenler, Hafıza Merkezi","Forcibly disappeared, Memory Center"]]]},
+  {"b":["Sayılan","What is counted"],"ne":".sahne:has(#dizi option[value=tihv]:checked) #leg i","o":[
+   ["yok","",["Gözaltında kaybedilenler, TİHV","Disappeared in custody, TİHV"]]]},
+  {"b":["Sayılan","What is counted"],"ne":".sahne:has(#dizi option[value=tbmm]:checked) #leg i","o":[
+   ["yok","",["Faili meçhul siyasi cinayetler, Meclis raporu","Unsolved political killings, Parliament report"]]]},
+  {"b":["Tek tek kayıtlar","Single records"],"o":[
+   ["<svg width=\"14\" height=\"14\" viewBox=\"0 0 14 14\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"10\" height=\"10\" fill=\"#1f3d5c\" stroke=\"#fff\"/></svg>","",["AİHM kararı","European Court ruling"]],
+   ["<svg width=\"14\" height=\"14\" viewBox=\"0 0 14 14\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"7\" r=\"5.4\" fill=\"#9b1c1c\" stroke=\"#fff\"/></svg>","",["Cinayet","Killing"]],
+   ["<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 1L15 8L8 15L1 8Z\" fill=\"#7a4b00\" stroke=\"#fff\"/></svg>","",["Kayıp ve dava","Disappearance and trial"]],
+   ["<svg width=\"16\" height=\"15\" viewBox=\"0 0 16 15\" aria-hidden=\"true\"><path d=\"M1.5 13L8 1.5L14.5 13Z\" fill=\"#4a4540\" stroke=\"#fff\"/></svg>","",["Toplu mezar ve kazı","Mass grave and excavation"]],
+   ["<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"6\" fill=\"#fff\" stroke=\"#2f6b4a\" stroke-width=\"3\"/></svg>","",["Hafıza yeri","Memorial site"]]]}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ad": "Map of mine sites",
+ "baslik": "Mine sites",
+ "kisa": "Mines",
+ "aciklama": "Gold, coal, copper, boron: mine sites, known deposits, how much of each province is licensed, and mine disasters.",
+ "metin": "How much of your province is under mining license? Which mine is where, and who runs it? Excavated areas and disasters are on the map too.",
+ "seo_baslik": "Turkey mining map: gold, coal, boron",
+ "seo_aciklama": "1,141 mine sites and deposits, licensed share of each province and mine disasters.",
+ "cevap": "The map shows 1,141 mine sites and known deposits, 74 recorded as operating. On average about 15% of provincial land is licensed, 80% in Zonguldak. Licence data: MAPEG, 1 December 2026.",
+ "sorular": [
+  [
+   "Which province has the highest share of licensed land?",
+   "Zonguldak, where 80% of the land is under mining licences. Kütahya follows with 49.7%."
+  ],
+  [
+   "Is all licensed land mined?",
+   "No. Only a very small part of the licensed land is actually dug."
+  ]
+ ],
+ "veri_donemi": "licences, 1 December 2026"
+}

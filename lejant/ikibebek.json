@@ -1,0 +1,66 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Haritadaki kundaklar",
+    "Babies on the map"
+   ],
+   "o": [
+    [
+     "kare",
+     "#1d2d5c",
+     [
+      "1. bebeğin ili ve kilimi",
+      "Province and kilim of baby 1"
+     ]
+    ],
+    [
+     "kare",
+     "#a83c55",
+     [
+      "2. bebeğin ili ve kilimi",
+      "Province and kilim of baby 2"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "İllerin rengi, o yaştaki ölçü",
+    "Province colour, measure at that age"
+   ],
+   "ne": "#leg",
+   "o": [
+    [
+     "rampa",
+     [
+      "#fbe9e6",
+      "#e9a9ae",
+      "#8d5f86",
+      "#2b3a6d"
+     ],
+     [
+      "düşük|yüksek",
+      "low|high"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Kilim",
+    "Kilim"
+   ],
+   "o": [
+    [
+     "yok",
+     "",
+     [
+      "Boş ipler henüz yaşanmamış yıllar",
+      "Bare threads are years not yet lived"
+     ]
+    ]
+   ]
+  }
+ ]
+}

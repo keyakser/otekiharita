@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Efsaneler</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#0e4d3a;--zemin:#0a3b2c;--ton:#0d4534;--yazi:#eafbf1;--ikincil:#b4d9c6;--cizgi:#2f7a61;--vurgu:#ffd166;--vurguYazi:#1d2a10;--deniz:#062a20;--baslik:"Berkshire Swash",serif;--baslikKalin:400}
+.kimlik h1{font-size:clamp(46px,4.2vw,68px);line-height:1.1}.ayrinti h2{font-size:32px;line-height:1.2}.alt h2{line-height:1.2}.ayrinti h3,.alt h3{font-size:22px;line-height:1.3}.metin{font-size:18px;line-height:1.65}.ank .kr{display:inline-block;outline:1px solid #b4d9c680;border-radius:2px;width:18px;height:12px}.tur i{border-radius:50%}.anl{border-top:1px solid var(--cizgi);margin-top:18px;padding-top:12px;color:var(--ikincil);font-size:16px}.kun{margin:0;padding:0;list-style:none}.kun li{padding:7px 0;border-top:1px solid var(--cizgi);font-size:16px}.dal{margin:0 0 34px;break-inside:avoid}.dal p{margin:4px 0 10px;color:var(--ikincil)}.dallar{columns:2 420px;column-gap:56px}.dal button.cek{all:unset;cursor:pointer;font-weight:700;color:var(--vurgu);padding:10px 0;display:inline-block;text-decoration:underline;text-underline-offset:4px}.dal button.cek:focus-visible{outline:2px solid var(--vurgu);outline-offset:3px}.liste.cok{columns:3 300px;column-gap:44px}.liste.cok li{break-inside:avoid}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Efsaneler</h1><p>323 yerin anlatılan hikâyesi. Taş olan gelinler, köy yutan göller, ermişler, ejderhalar. Bunlar anlatıdır, tarih değildir.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Tür"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="ayni"><h2>Aynı hikâye, başka yer</h2><p id="moAlt"></p><div id="mo"></div></section>
+<section class="alt ton" id="taslar"><h2>Kim, neden taş oldu?</h2><p id="tsAlt"></p><div id="ts"></div></section>
+<section class="alt" id="kimden"><h2>Kimin anlatısı?</h2><p id="haAlt"></p><div id="ha"></div></section>
+<section class="alt ton" id="guven"><h2>Kaynak ne kadar sağlam?</h2><p id="gvAlt"></p><div id="gv"></div></section>
+<section class="alt" id="hep"><h2>Bütün efsaneler</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="efsane.js"></script></body></html>

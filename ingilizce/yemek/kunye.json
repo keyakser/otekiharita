@@ -1,0 +1,21 @@
+{
+ "ad": "Food map",
+ "baslik": "Food map",
+ "kisa": "Food",
+ "aciklama": "The dishes, desserts and breads of every region: 1,653 entries from 81 provinces. You can also browse by ingredient.",
+ "metin": "Where is bulgur cooked, where is fish? 1,653 dishes, desserts and breads from 81 provinces, with ingredients and documents.",
+ "seo_baslik": "Turkish food map: regional dishes by province",
+ "seo_aciklama": "1,653 regional foods, desserts and breads across 81 provinces, 1,209 with geographical indication.",
+ "cevap": "The map lists 1,653 regional foods; 1,209 have a registered geographical indication and the rest are applications. Antalya (118), Gaziantep (103), Konya (79) and Hatay (75) have the most. Source: Turkish Patent and Trademark Office. Many records show many applications, not a richer cuisine.",
+ "sorular": [
+  [
+   "Which province has the most food records?",
+   "Antalya, with 118 registered or pending records. Gaziantep follows with 103."
+  ],
+  [
+   "How many regional foods are registered?",
+   "1,209 of the 1,653 records on the map."
+  ]
+ ],
+ "veri_donemi": "geographical indication register, December 2026"
+}

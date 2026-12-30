@@ -1,0 +1,71 @@
+{
+ "cip": 0,
+ "grup": [
+  {
+   "b": [
+    "Geceleyin görünen ışık",
+    "Light seen at night"
+   ],
+   "ne": "#gor [data-v=t][aria-pressed=true]",
+   "o": [
+    [
+     "rampa",
+     [
+      "#07080c",
+      "#5e2c08",
+      "#c97a1c",
+      "#ffc04d",
+      "#fff5d1"
+     ],
+     [
+      "karanlık|çok parlak",
+      "dark|very bright"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Nüfusa bölünmüş ışık",
+    "Light divided by people"
+   ],
+   "ne": "#gor [data-v=k][aria-pressed=true]",
+   "o": [
+    [
+     "rampa",
+     [
+      "#07080c",
+      "#5e2c08",
+      "#c97a1c",
+      "#ffc04d",
+      "#fff5d1"
+     ],
+     [
+      "kişi başına az|kişi başına çok",
+      "little per person|much per person"
+     ]
+    ]
+   ]
+  },
+  {
+   "o": [
+    [
+     "cizgi",
+     "#ffd873",
+     [
+      "Seçilen il",
+      "Selected province"
+     ]
+    ],
+    [
+     "ince",
+     "#5b5d66",
+     [
+      "İl sınırı",
+      "Province border"
+     ]
+    ]
+   ]
+  }
+ ]
+}

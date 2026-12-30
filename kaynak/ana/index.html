@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Öteki Harita: Türkiye’nin öteki haritaları</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Türkiye haritaları: değişen köy adları, göç, deprem, seçim, nüfus, kira ve yöresel yemekler. Her haritanın kaynakları ve eksikleri sayfasında yazıyor.">
+<link rel="canonical" href="{{ADRES}}/">
+<link rel="alternate" hreflang="tr" href="{{ADRES}}/"><link rel="alternate" hreflang="en" href="{{ADRES}}/en/"><link rel="alternate" hreflang="x-default" href="{{ADRES}}/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{{MARKA}}"><meta property="og:url" content="{{ADRES}}/"><meta property="og:locale" content="tr_TR"><meta property="og:title" content="Öteki Harita: Türkiye haritaları"><meta property="og:description" content="Türkiye haritaları: değişen köy adları, göç, deprem, seçim, nüfus, kira ve yöresel yemekler."><meta property="og:image" content="{{ADRES}}/gorsel/paylas.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@otekiharita">
+<link rel="icon" href="simge.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap">
+<link rel="stylesheet" href="ana.css?s={{SURUM}}">
+</head>
+<body>
+<header>
+  <a class="dil" href="en/" hreflang="en" lang="en">English</a>
+  <div class="marka"><h1><span class="gizli">Öteki Harita: Türkiye haritaları</span><span aria-hidden="true">{{LOGO}}</span></h1>{{HESAP}}</div>
+  <p>Köyünüzün eski adı, gidenler, kaybolan yerler, sofradaki peynir, sandıktan çıkan oy. Türkiye’ye ayrı ayrı sorularla bakan {{SAYI}} harita.</p>
+  <input type="search" id="ara" autocomplete="off" spellcheck="false" aria-label="Harita ara" placeholder="Harita ara">
+  <nav aria-label="Haritalar">{{NAV}}<p role="status" hidden>Bu adla bir harita yok.</p></nav>
+</header>
+{{CANLI}}
+<nav class="liste" aria-label="{{LISTE}}"><div>{{NAV2}}</div></nav>
+<nav class="gruplar" aria-label="Bölümler">{{GRUPLAR}}</nav>
+<main>
+{{BOLUM}}
+</main>
+<footer>
+  <p>Haritaların hepsi herkese açık kaynaklardan hazırlandı. Her haritanın içinde kaynakları ve eksikleri yazıyor. Bir yanlış görürseniz X’ten yazın.</p>
+  <p>Hazırlayan: <b>Cihad İlbaş</b> · <a href="https://x.com/cihadilbas" target="_blank" rel="noopener">X (Twitter)</a> · <a href="https://www.linkedin.com/in/cihad-ilbas/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/hakkinda/">Hakkında</a></p>
+</footer>
+<script>(()=>{const $=(s,k=document)=>[...k.querySelectorAll(s)],g=document.getElementById('ara'),N=g.nextElementSibling,L=$('a',N),en=document.documentElement.lang==='en';let ek={};
+const sade=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i'),yol=a=>a.pathname.replace(/\/$/,'').split('/').pop();
+const suz=()=>{const q=sade(g.value.trim()),A=L.filter(a=>(' '+sade(a.textContent)).includes(' '+q)),M=!q?L:A.length?A:L.filter(a=>sade(a.textContent+' '+(ek[yol(a)]||'')).includes(q));for(const a of L)a.hidden=!M.includes(a);for(const d of $(':scope>div',N))d.hidden=!d.querySelector('a:not([hidden])');N.lastElementChild.hidden=!!M.length;document.body.classList.toggle('araniyor',!!q)};
+g.oninput=suz;g.addEventListener('focus',()=>fetch('/ortak/ara.json').then(r=>r.json()).then(j=>{ek=j[en?'en':'tr'];suz()}).catch(()=>{}),{once:true});
+g.onkeydown=e=>{if(e.key==='Enter'&&g.value.trim())L.find(a=>!a.hidden)?.click();if(e.key==='Escape'){g.value='';suz()}};
+const G=$('.gruplar a'),K=document.querySelector('.gruplar'),H=G.map(a=>document.getElementById(a.hash.slice(1)));let son=-1;
+const iz=()=>{let i=-1;H.forEach((h,j)=>{if(h.getBoundingClientRect().top<110)i=j});if(i===son)return;son=i;G.forEach((a,j)=>j===i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));const a=G[Math.max(0,i)];K.scrollTo({left:a.offsetLeft-20,behavior:'smooth'})};
+if(matchMedia('(max-width:820px)').matches)addEventListener('scroll',()=>requestAnimationFrame(iz),{passive:true})})()</script>
+<script src="/canli.js?s={{CANLIS}}" defer></script>
+</body>
+</html>

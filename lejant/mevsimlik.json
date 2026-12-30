@@ -1,0 +1,12 @@
+{
+ "cip": ["Renk: ürün", "Color: crop"],
+ "grup": [
+  {"b": ["İller", "Provinces"], "o": [
+    ["kare", "#f3c67c", ["O ay iş olan il", "Work there that month"]]
+  ]},
+  {"b": ["Bir il seçiliyken", "With a province selected"], "o": [
+    ["ok", "#7a3b10", ["Oradan gidiş", "Leaving it"]],
+    ["ok", "#17707a", ["Oraya geliş", "Coming to it"]]
+  ]}
+ ]
+}

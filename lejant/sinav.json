@@ -1,0 +1,48 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Formalar",
+    "Bibs"
+   ],
+   "o": [
+    [
+     "yok",
+     "",
+     [
+      "Üstündeki sayı ilin plakası",
+      "The number is the province’s licence plate code"
+     ]
+    ],
+    [
+     "rampa",
+     [
+      "#fffaeb",
+      "#ffc457",
+      "#263a6e"
+     ],
+     [
+      "önde başlayan|geride başlayan",
+      "starts ahead|starts behind"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Pist",
+    "Track"
+   ],
+   "o": [
+    [
+     "kalin",
+     "#ffffff",
+     [
+      "Başlangıç ve bitiş çizgisi",
+      "Start and finish line"
+     ]
+    ]
+   ]
+  }
+ ]
+}

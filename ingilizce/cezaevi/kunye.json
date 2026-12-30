@@ -1,0 +1,21 @@
+{
+ "ad": "Prison map",
+ "baslik": "Prisons",
+ "kisa": "Prisons",
+ "aciklama": "Turkey’s 402 prisons: where they are, what type, when they opened and how many they hold. Closed prisons and prisoner numbers are on the map too.",
+ "metin": "442,000 people in 402 prisons. How many prisons are in your province, when did they open, how many can they hold? Closed ones are on the map too.",
+ "seo_baslik": "Prisons in Turkey map: capacity and numbers",
+ "seo_aciklama": "402 prisons holding 442,327 people on 1 December 2026. Type, opening year and capacity by province.",
+ "cevap": "On 1 December 2026 there were 442,327 people in Turkey’s prisons against a capacity of 304,304 across 402 prisons, 145 per 100 places. Istanbul has 24, Adana and İzmir 20 each. Source: General Directorate of Prisons and Detention Houses.",
+ "sorular": [
+  [
+   "How many prisons are there in Turkey?",
+   "There are 402. Istanbul has 24, Adana and İzmir 20 each."
+  ],
+  [
+   "How many people are in prison in Turkey?",
+   "442,327 on 1 December 2026, against a capacity of 304,304."
+  ]
+ ],
+ "veri_donemi": "1 December 2026"
+}

@@ -1,0 +1,21 @@
+{
+ "ad": "Election map",
+ "baslik": "Elections",
+ "kisa": "Elections",
+ "aciklama": "General, presidential and mayoral elections and referendums since 1950, by province; recent years by district.",
+ "metin": "50 elections and referendums since 1950. Who came first in your province, and how many people went to vote?",
+ "seo_baslik": "Turkey election map: results by province",
+ "seo_aciklama": "Parliamentary, presidential, local elections and referendums by province, with district results for recent years.",
+ "cevap": "In the parliamentary election of 14 May 2023 the AKP won 268 seats with 35.6%, the CHP 169 with 25.4% and the MHP 50 with 10.1%; turnout was 88.9%. The map shows results since 1950. Main source: TurkStat.",
+ "sorular": [
+  [
+   "Which party came first in the most provinces in 2023?",
+   "The AKP in 58 provinces, the Green Left Party (YSP) in 13 and the CHP in 10."
+  ],
+  [
+   "What was the turnout in the 2023 election?",
+   "88.9% on 14 May 2023: 53,994,049 people voted."
+  ]
+ ],
+ "veri_donemi": "1950–2024"
+}

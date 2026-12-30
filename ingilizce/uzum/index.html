@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Vineyards</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#1b3a27;--zemin:#0f2417;--ton:#152f1f;--yazi:#f1f8e8;--ikincil:#aecaa9;--cizgi:#325f40;--vurgu:#c6e34a;--vurguYazi:#14240a;--deniz:#091810;--baslik:Bitter,serif;--baslikKalin:800}
+
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Vineyards</h1><p>Which province has how much vineyard, and which grapes grow there? Tap a province or a grape.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="View"><button data-v="alan" aria-pressed="true">Vineyard area</button><button data-v="sofralik" aria-pressed="false">Table</button><button data-v="kurutmalik" aria-pressed="false">Drying</button><button data-v="saraplik" aria-pressed="false">Wine</button><button data-v="cesit" aria-pressed="false">Grape varieties</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="tarih"><h2>How did the vineyards shrink?</h2><p id="taAlt"></p><div id="ta"></div></section>
+<section class="alt ton" id="cesit"><h2>Grapes</h2><p id="ceAlt"></p><div id="ce"></div></section>
+<section class="alt" id="hep"><h2>All provinces</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="uzum.js"></script></body></html>

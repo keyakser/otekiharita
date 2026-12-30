@@ -1,0 +1,21 @@
+{
+ "ad": "Folk songs",
+ "baslik": "Folk songs",
+ "kisa": "Folk songs",
+ "aciklama": "How many folk songs were collected in each province? 99 tunes with a known story: Turkish, Kurdish, Armenian, Zazaki, Arabic, Greek, Laz.",
+ "metin": "Collectors came back from Konya with 307 records between 1937 and 1955, and from Adıyaman with none. 99 tunes with a known story, in nine languages, on a map.",
+ "seo_baslik": "Turkish folk songs map: songs by province",
+ "seo_aciklama": "6,203 field recordings (1937–1955) and 99 songs with known stories, mapped by province.",
+ "cevap": "The map holds 6,203 records from the Ankara State Conservatory’s 1937–1955 collecting trips. Konya (307), Çorum (238) and Ankara (199) have the most. Few records do not mean few songs.",
+ "sorular": [
+  [
+   "Which province has the most recorded songs?",
+   "Konya, with 307 records. Few records do not mean that few songs were sung."
+  ],
+  [
+   "Where is the song “Acem Kızı” from?",
+   "The map places it in Kırşehir."
+  ]
+ ],
+ "veri_donemi": "1937–1955 recordings"
+}

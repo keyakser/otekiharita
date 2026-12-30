@@ -1,0 +1,21 @@
+{
+ "ad": "Rich district, poor district",
+ "baslik": "Rich district, poor district",
+ "kisa": "Districts",
+ "aciklama": "973 districts ranked by development. Search for your district; see the top and bottom district of your province and provincial income year by year.",
+ "metin": "In Ankara, Çankaya ranks 2nd of 973 districts and Bala 725th. Search for your district and see the gap within one province.",
+ "seo_baslik": "Turkey district development ranking map",
+ "seo_aciklama": "Şişli ranks first and Harran last among 973 districts in the official 2022 development index.",
+ "cevap": "In the Industry Ministry’s 2022 ranking of 973 districts, Şişli comes first, followed by Çankaya and Beşiktaş; Harran is last. The 121 lowest-tier districts are spread over 36 provinces.",
+ "sorular": [
+  [
+   "Which is Turkey’s most developed district?",
+   "Şişli in Istanbul, in the 2022 ranking."
+  ],
+  [
+   "Which district ranks last?",
+   "Harran in Şanlıurfa, 973rd in the 2022 ranking."
+  ]
+ ],
+ "veri_donemi": "2022"
+}

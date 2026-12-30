@@ -1,0 +1,20 @@
+{
+ "cip": ["Eserin bugünkü durumu", "Status today"],
+ "grup": [
+  {"b": ["Bir nokta, bir eser", "One dot, one artifact"], "ne": "#kip [data-v=\"yer\"][aria-pressed=true]", "o": [
+    ["<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.5\" fill=\"#b4531a\" stroke=\"#fff\" stroke-width=\"1.4\"/></svg>", "", ["Büyük: en bilinenler", "Large: the best known"]],
+    ["yok", "", ["Yeri: çıkarıldığı ya da götürüldüğü yer", "Position: where it was found or taken from"]]
+  ]},
+  {"b": ["Müzeler", "Museums"], "ne": "#kip [data-v=\"muze\"][aria-pressed=true]", "o": [
+    ["boy", "#b4531a", ["Büyüdükçe eser çok, içinde sayısı", "Larger circle, more artifacts; number inside"]],
+    ["yok", "", ["Kenardaki daire: müze harita dışında", "Circle at the edge: museum off the map"]]
+  ]},
+  {"b": ["Eserlerin yolu", "Route of the artifacts"], "ne": "#kip [data-v=\"muze\"][aria-pressed=true]", "o": [
+    ["nokta", "#5a2f08", ["Çıktığı yer", "Where it came from"]],
+    ["ince", "#8a4a12", ["Oradan müzeye", "From there to the museum"]]
+  ]},
+  {"ne": "#kip [data-v=\"muze\"][aria-pressed=true]", "o": [
+    ["kare", "#d99a3d", ["Türkiye", "Turkey"]]
+  ]}
+ ]
+}

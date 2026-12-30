@@ -1,0 +1,19 @@
+{
+ "leg": ["Suyun vardığı yer", "Where the water ends up"],
+ "cip": 0,
+ "grup": [
+  {"b": ["Harita", "Map"], "o": [
+    ["<svg width=\"40\" height=\"16\" viewBox=\"0 0 40 16\" aria-hidden=\"true\"><path d=\"M1 7.500L39 4.500V11.500L1 8.500Z\" fill=\"#c9d3dc\" stroke=\"#7f8f9b\" stroke-width=\".8\"/></svg>", "", ["Irmak, kalını daha büyük", "River, thicker is larger"]],
+    ["<svg width=\"24\" height=\"18\" viewBox=\"0 0 24 18\" aria-hidden=\"true\"><path d=\"M1 16L8 4l4 6 3-4 8 10z\" fill=\"#77805f\"/><path d=\"M8 4l3 4.500-2 1-1.500-1-1.500 1.200-1.300-.700zM15 6l2.700 3.400-2 .800-1.500-.700-1.200.500z\" fill=\"#fff\"/></svg>", "", ["Karlı dağ", "Snowy mountain"]]
+  ]},
+  {"b": ["Damla", "Drop"], "ne": ".sahne:has(#leg[hidden]):has(#kip [data-v=damla][aria-pressed=true])", "o": [
+    ["<svg width=\"28\" height=\"14\" viewBox=\"0 0 28 14\" aria-hidden=\"true\"><path d=\"M3 7H25\" stroke=\"#6f8797\" stroke-width=\"5.500\" stroke-linecap=\"round\"/><path d=\"M3 7H25\" stroke=\"#dcecf7\" stroke-width=\"3.600\" stroke-linecap=\"round\"/></svg>", "", ["Damlanın yolu", "Path of the drop"]]
+  ]},
+  {"b": ["Damlalar", "Drops"], "ne": "#kip [data-v=bulut][aria-pressed=true],.sahne:has(#leg:not([hidden])) #kip [data-v=damla][aria-pressed=true]", "o": [
+    ["yok", "", ["Her çizgi bir damlanın yolu", "Each line is one drop’s path"]]
+  ]},
+  {"b": ["Boyalı toprak", "Colored land"], "ne": "#kip [data-v=havza][aria-pressed=true]", "o": [
+    ["yok", "", ["Buraya yağan suyun vardığı yer", "Where rain falling here ends up"]]
+  ]}
+ ]
+}

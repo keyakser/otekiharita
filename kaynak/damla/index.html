@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Bir damla</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&family=Red+Hat+Display:wght@800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#eaf1f3;--panel:#f7fbfc;--ton:#d6e3e8;--yazi:#0f262e;--ikincil:#40585f;--cizgi:#b9cfd6;--vurgu:#0f5a70;--deniz:#b9cfd6;--baslik:"Red Hat Display",sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(40px,3.7vw,58px);letter-spacing:-.045em;line-height:.95}.ayrinti h2{font-size:30px;letter-spacing:-.03em}.buyuk{letter-spacing:-.04em}
+.harita canvas{cursor:crosshair}.harita canvas+canvas{pointer-events:none}
+.sirt{display:grid;gap:7px}.sirt>p{font-weight:700}.sirt .sec button{min-height:36px;font-size:15px}
+#dur{position:absolute;left:14px;top:14px;z-index:2;max-width:min(400px,calc(100% - 90px));pointer-events:none;padding:11px 16px 10px}
+#dur b{display:block;font:800 25px/1.08 var(--baslik);letter-spacing:-.03em;text-wrap:balance}#dur span{display:block;margin-top:4px;font-size:15.5px;font-variant-numeric:tabular-nums}
+#cumle{position:absolute;left:0;right:0;bottom:var(--alt,78px);z-index:2;margin:0 auto;width:fit-content;max-width:min(760px,calc(100% - 28px));text-align:center;font:800 clamp(23px,2.75vw,40px)/1.12 var(--baslik);letter-spacing:-.035em;text-wrap:balance;color:#fff;text-shadow:0 1px 2px #0a1f27,0 0 22px #0a1f27e6,0 0 5px #0a1f27b3;pointer-events:none}
+#hiz{display:flex;gap:6px;background:none;box-shadow:none;padding:0}#hiz button{min-height:44px;padding:3px 15px 0;border:0;border-radius:8px;background:var(--panel);font-weight:700;font-size:15.5px;box-shadow:0 1px 6px #0003}#hiz button[aria-pressed=true]{background:var(--yazi);color:#fff}
+#leg{display:flex;flex-wrap:wrap;gap:3px 14px;font-weight:600}#leg span{display:inline-flex;align-items:center;gap:7px}#leg i,.ynl i{width:18px;height:5px;border-radius:3px;display:inline-block;flex:none}
+.olay{list-style:none;margin:14px 0 0;padding:0 0 0 17px;border-left:3px solid var(--r,var(--vurgu))}.olay li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:5px 0 4px}.olay li:before{content:"";position:absolute;left:-24px;top:12px;width:8px;height:8px;border-radius:50%;background:var(--panel);border:3px solid var(--r,var(--vurgu))}.olay b{font-weight:700}.olay span{color:var(--ikincil);font-variant-numeric:tabular-nums;white-space:nowrap}.olay .il{color:var(--ikincil);font-weight:500}.olay .il:before{width:5px;height:5px;left:-22px;top:13px;border-width:2.5px}
+.dms{display:flex;flex-wrap:wrap;gap:8px}.ynl{border-top:1px solid var(--cizgi);margin-top:18px;padding-top:14px}.ynl h3{margin:0 0 4px;display:flex;gap:9px;align-items:center}
+@media(max-width:860px){.kimlik h1{font-size:44px}#dur{left:8px;top:8px;max-width:calc(100% - 165px);padding:8px 12px}#dur b{font-size:20px}#dur span{font-size:14px}.harita{height:min(70svh,600px)}#leg{gap:1px 10px;font-size:13.5px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Bir damla</h1>
+  <p>Haritada bir yere basın, oraya bir yağmur damlası düşsün. Hangi ırmağa karışacağını, hangi denize varacağını izleyin.</p>
+  <div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Ne bırakılsın"><button data-v="damla" aria-pressed="true">Bir damla</button><button data-v="bulut" aria-pressed="false">Bir bulut</button><button data-v="havza" aria-pressed="false">Nereye akıyor?</button></div>
+  <div class="sirt"><p>Sırtın üç yanı</p><div class="sec" id="ornek" role="group" aria-label="Su ayrımı örnekleri"><button data-o="0">Erzurum</button><button data-o="1">Sivas</button><button data-o="2">Kütahya</button><button data-o="3">Van</button></div></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Yağmur bekleniyor…</div><div class="kutu" id="dur" hidden></div><p id="cumle" hidden></p><div class="altlik"><div id="hiz" class="kutu" hidden></div><div class="kutu" id="leg" hidden></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>İllerin suyu nereye akıyor?</h2><p>Her ilin topraklarına düşen suyun, yeryüzünden akarsa vardığı yer. Oranlar ilin alanına göre. Bir ile basın, oradan en uzağa giden damlayı izleyin.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="ky"></ul></section>
+</main>
+<script type="module" src="damla.js"></script>
+</body></html>

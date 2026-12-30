@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Yemek haritası</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sansita:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff;--zemin:#fff3e6;--ton:#ffe1c4;--yazi:#33150a;--ikincil:#77503d;--cizgi:#f0c9a6;--vurgu:#c2390b;--deniz:#cfe3e4;--baslik:Sansita,serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(42px,4vw,60px);letter-spacing:-.015em}.urunsec{display:block;width:100%;margin-top:10px;min-height:44px;padding:0 12px;font:600 16px Overpass,sans-serif;color:var(--yazi);background:var(--panel);border:1.5px solid var(--cizgi);border-radius:8px}.mlz{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}.mlz button{font:600 15px Overpass,sans-serif;color:var(--yazi);background:var(--ton);border:0;border-radius:99px;padding:7px 13px;cursor:pointer}.mlz button:hover{background:var(--yazi);color:var(--zemin)}#ma{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px 34px}#ma>div{border-top:2px solid var(--cizgi);padding-top:10px}#ma h3{margin:0 0 4px}#ma h3 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}#ma h3 button:hover{text-decoration:underline}#ma p{margin:0;font-size:16px}@media(max-width:860px){#grup{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-18px;padding-right:18px}#grup button{flex:none}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Yemek haritası</h1><p>Her yörenin yemeği, tatlısı, ekmeği. Bir yemeğe basın ya da malzeme seçin: bulgur nerede pişiyor, balık nerede?</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Yemek türü"></div><select id="mal" class="urunsec" aria-label="Malzeme seçin"></select></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="malzeme"><h2>Ne nerede yeniyor?</h2><p id="maAlt"></p><div id="ma"></div></section>
+<section class="alt ton" id="yillar"><h2>Kayıtlar yıl yıl</h2><p id="yiAlt"></p><div id="yi"></div></section>
+<section class="alt" id="hep"><h2>Bütün yemekler</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="yemek.js"></script></body></html>

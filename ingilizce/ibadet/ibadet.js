@@ -1,0 +1,39 @@
+import{$,al,say,yuz,cubuklar,kacis,kaynakBagi}from'../ortak/harita.js';
+import{noktaHaritasi,kv,yukari}from'../ortak/nokta.js';
+const D=await al('veri.json'),N=D.noktalar;let top='';
+const T={a:{a:'Open for worship',c:'#f2c14e'},c:{a:'Became a mosque',c:'#4fc794'},m:{a:'Museum or cultural site',c:'#6fc7ee'},k:{a:'Closed or other use',c:'#f08a4b'},d:{a:'Still in place',c:'#e6e1d2'},y:{a:'Ruin',c:'#c79be0'},x:{a:'Destroyed',c:'#ff8b8b'},yok:{a:'Unknown',c:'#8fa3c9'}};
+const DD={v:'Wikidata record',o:'OpenStreetMap record',a:'The building’s name'};
+const TUR={kilise:'church','manastır':'monastery','şapel':'chapel',sinagog:'synagogue'};
+for(const p of N)p.u=[p.v,p.q&&'https://www.wikidata.org/wiki/'+p.q,p.o&&'https://www.openstreetmap.org/'+p.o].filter(Boolean);
+const ilkH=s=>s[0].toUpperCase()+s.slice(1),turAd=p=>ilkH(TUR[p.tur]||p.tur),turT=p=>(p.t?D.top[p.t]+' · ':'')+turAd(p);
+for(const p of N)p.alt2=turT(p);
+// kemerli pencere: ayaktaki yapı dolu, yıkıntı kırık, yıkılmış yalnız çizgi. Sinagog altı köşeli yıldız.
+const kemer=(c,x,y,r)=>{const w=r*.72;c.beginPath();c.moveTo(x-w,y+r);c.lineTo(x-w,y-r*.2);c.arc(x,y-r*.2,w,Math.PI,0);c.lineTo(x+w,y+r);c.closePath()};
+const yildiz=(c,x,y,r)=>{c.beginPath();for(let i=0;i<12;i++){const a=i*Math.PI/6-Math.PI/2,q=i%2?r*.62:r*1.12;c[i?'lineTo':'moveTo'](x+Math.cos(a)*q,y+Math.sin(a)*q)}c.closePath()};
+const kirik=(c,x,y,r)=>{const w=r*.72;c.beginPath();c.moveTo(x-w,y+r);c.lineTo(x-w,y-r*.2);c.arc(x,y-r*.2,w,Math.PI,Math.PI*1.55);c.lineTo(x-w*.15,y-r*.1);c.lineTo(x+w*.35,y+r*.15);c.lineTo(x+w,y+r*.45);c.lineTo(x+w,y+r);c.closePath()};
+const simge=(c,x,y,r,p,sec)=>{const k=T[p.g].c,ç=p.tur==='sinagog'?yildiz:p.g==='y'?kirik:kemer;ç(c,x,y,r);if(p.g==='x'&&r>2.6){c.fillStyle='#14274d';c.fill();c.lineWidth=Math.max(1.2,r*.24);c.strokeStyle=k;c.stroke();return}
+  c.fillStyle=k;c.fill();if(r>3.4||sec){c.lineWidth=1.1;c.strokeStyle='#0e1e3c';c.stroke()}
+  if(r>9&&p.tur!=='sinagog'&&p.g!=='y'){c.beginPath();c.moveTo(x,y-r*.92);c.lineTo(x,y+r);c.moveTo(x-r*.72,y+r*.15);c.lineTo(x+r*.72,y+r*.15);c.stroke()}};
+const boy=p=>p.metin?7.4:p.g==='yok'?3.8:p.g==='d'?4.4:5.4;
+const say1=(L,f)=>{const o={};for(const p of L){const k=f(p);o[k]=(o[k]||0)+1}return o};
+const durumlar=L=>{const o=say1(L,p=>p.g);return cubuklar(Object.keys(T).filter(g=>o[g]).map(g=>({a:T[g].a,v:o[g],c:T[g].c})))};
+const ozet=(G,S)=>{const g=S.grup,il=Object.entries(S.SAY).map(([k,v])=>({id:k,a:S.H.il[k].n,v})).sort((a,b)=>b.v-a.v),M=G.filter(p=>p.metin).sort((a,b)=>a.ad.localeCompare(b.ad,'en'));
+  return`<p class="buyuk">${say(G.length)}</p><p>${top?D.top[top]+' buildings':'churches, monasteries, chapels and synagogues'}${g?`, today: ${T[g].a.toLowerCase()}`:''}. ${M.length?`${say(M.length)} of the buildings have a written story; they are larger on the map.`:''}</p>${g?'':`<h3>Present status</h3>${durumlar(G)}`}${il.length?`<h3>Provinces with the most records</h3>${cubuklar(il.slice(0,8),{tik:true})}`:''}${M.length?`<h3>Buildings with a written story</h3>${S.liste(M,10)}`:''}`};
+const kart=p=>`${p.metin?`<p class="metin">${kacis(p.metin)}</p>`:''}${kv([['Type',turAd(p)],['Community',p.t?D.top[p.t]:'Not stated'],['Built',p.yil],['Other names',p.dg],['Source of the status',p.dd?DD[p.dd]:null]])}${p.oi?'<p class="alt1">Marked as a place of worship on OpenStreetMap; we could not verify whether services are held today.</p>':''}${p.g==='d'?'<p class="alt1">The record says the building or its remains are still there; it does not say what it is used for today.</p>':p.g==='yok'?'<p class="alt1">The sources we read do not give its present status.</p>':''}`;
+const E1=[1,10,25,50,80],R1=['#26437a','#2e4f8c','#385c9e','#4269af','#4e77bf'];
+const S=await noktaHaritasi({D,noktalar:N,grup:T,simge,boy,yay:0,adEsik:7,adet:'buildings',yer:'Search church, district or province',bagla:()=>{for(const h of document.querySelectorAll('#a h3'))if(h.textContent==='1 buildings')h.textContent='1 building'},ozet,kart,suz:p=>!top||p.t===top,
+  ilKart:(k,L)=>L.length?`<p class="buyuk">${say(L.length)}</p><p>recorded buildings.</p>${durumlar(L)}${saha(k)}`:saha(k),
+  harita:{ad:'Map of churches, monasteries and synagogues. Use the search on the left to pick a building.',ilCok:9,renk:{deniz:'#0e1e3c',komsu:'#16294e',kara:'#203b6d',sinir:'#8ea6d455',ilce:'#8ea6d422',kabartma:.4,yazi:'#f4f0e4',hale:'#0f2145e6',vurgu:'#ffffff'},ilRengi:(i,H,SAY)=>{const v=SAY[i.k];return v?R1[E1.filter(e=>v>=e).length-1]:null},etiketSira:i=>N.reduce((a,p)=>a+(p.il===i.k),0)},
+  tablo:H=>({sutun:[{b:'Building',v:p=>p.ad,y:p=>kacis(p.ad)},{b:'Province',v:p=>H.il[p.il].n},{b:'Community',v:p=>p.t?D.top[p.t]:'',y:p=>p.t?D.top[p.t]:'–'},{b:'Built',v:p=>p.ys??null,y:p=>kacis(p.yil||'–')},{b:'Today',v:p=>p.g==='yok'?'':T[p.g].a,y:p=>p.g==='yok'?'–':T[p.g].a}],sira:3,yon:1,ilk:15})});
+function saha(k){const s=D.saha.find(s=>s.il===+k);return s?`<h3>Searched on the ground</h3><p>${kacis(s.metin)}</p>${kaynakBagi(s.u)}`:''}
+const TS=Object.keys(D.top).map(t=>[t,N.filter(p=>p.t===t).length]).sort((a,b)=>b[1]-a[1]);
+$('#top').innerHTML='<option value="">All communities</option>'+TS.map(([t,n])=>`<option value="${t}">${D.top[t]} (${say(n)})</option>`).join('');$('#top').onchange=e=>{top=e.target.value;S.ozet()};
+$('#leg').innerHTML='<span>Large mark: has a story</span><span>Arch: church, monastery, chapel</span><span>Star: synagogue</span><span>Province color: number of recorded buildings</span>';
+{const o=say1(N,p=>p.g),bil=N.length-(o.yok||0);$('#duAlt').textContent=`Of ${say(N.length)} buildings, ${say(o.a)} appear to be open for worship and ${say(o.c)} are mosques. ${say(o.x)} have been destroyed and ${say(o.y)} are ruins. Each row is a community, each color a status.`;
+  const sat=(ad,L)=>{const s=say1(L,p=>p.g);return`<div><b>${ad}</b><p role="img" aria-label="${Object.keys(T).filter(g=>s[g]).map(g=>T[g].a+' '+s[g]).join(', ')}">${Object.keys(T).filter(g=>s[g]).map(g=>`<i style="flex:${s[g]};background:${T[g].c}" title="${T[g].a}: ${s[g]}"></i>`).join('')}</p><span>${say(L.length)}</span></div>`};
+  $('#du').innerHTML=`<ul class="anah">${Object.values(T).map(t=>`<li><i style="background:${t.c}"></i>${t.a}</li>`).join('')}</ul><div class="yigin">${TS.map(([t])=>sat(D.top[t],N.filter(p=>p.t===t))).join('')}${sat('Community not stated',N.filter(p=>!p.t))}</div>`}
+$('#saAlt').textContent='The Hrant Dink Foundation searched on the ground for Armenian, Greek and Jewish buildings mentioned in old sources. Schools and cemeteries were counted along with churches and monasteries. A filled window is a building that was found, an empty one a building with no trace.';
+$('#sa').innerHTML=`<div class="saha">${D.saha.map(s=>`<div><h3>${s.ad}${s.yil?`, ${s.yil}`:''}</h3>${s.bulunan?`<p><b>${say(s.bulunan)}</b> of ${say(s.toplam)} buildings found</p><div class="kare" role="img" aria-label="${s.bulunan} buildings found, ${s.bulunmayan} not found">${'<i></i>'.repeat(s.bulunan)}${'<i class="g"></i>'.repeat(s.gidilmeyen||0)}${'<i class="y"></i>'.repeat(s.bulunmayan)}</div>`:`<p><b>${say(s.toplam)}</b> buildings listed</p>`}<p>${kacis(s.metin)}</p>${s.gidilmeyen?`<p class="alt1">Faded window: ${s.gidilmeyen} buildings that could not be visited.</p>`:''}${s.not?`<p class="alt1">${kacis(s.not)}</p>`:''}${kaynakBagi(s.u)}</div>`).join('')}</div>`;
+{const L=S.H.iller.map(i=>({id:i.k,a:i.n,v:N.filter(p=>p.il===i.k).length})).sort((a,b)=>b.v-a.v),b=L.filter(x=>!x.v);$('#ilAlt').textContent=`The figures are records entered by volunteers, not the real number of buildings. ${b.length} provinces have no records at all: ${b.map(x=>x.a).join(', ')}.`;
+  $('#il').innerHTML=`<div class="not"><div>${cubuklar(L.slice(0,14),{tik:true})}</div><div>${cubuklar(L.slice(14,28),{tik:true,en:L[0].v})}</div></div>`;$('#il').onclick=e=>{const b=e.target.closest('[data-v]');if(b){S.ilAc(+b.dataset.v,1);yukari()}}}
+$('#tAlt').textContent=`${say(N.length)} buildings. Tap a name to open it on the map.`;

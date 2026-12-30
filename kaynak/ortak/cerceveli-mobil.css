@@ -1,0 +1,26 @@
+/* Eski Adı ve Altıgen İstanbul, telefon: harita ile menüler ayrı şeritlerde (cerceveli-mobil.js) */
+#mb-yer{display:none}
+@media(max-width:899px){
+ .mb-eski body{display:flex;flex-direction:column;height:100dvh}
+ .mb-eski #mb-yer{display:block;flex:1 1 0;min-height:0;order:2;pointer-events:none}
+ .mb-eski.mb-var canvas#sahne,.mb-eski.mb-var canvas#etiket{top:var(--mt);bottom:auto;height:var(--mh)}
+ .mb-eski header{position:relative;inset:auto;order:1;flex:none;padding:8px 10px;gap:8px;background:var(--koyu);border-bottom:1px solid var(--cizgi);z-index:6}
+ .mb-eski header h1{font-size:17px;padding:5px 10px 1px}.mb-eski header nav{gap:6px}.mb-eski header nav button{padding:4px 9px 0;font-size:14.5px;min-height:42px}.mb-eski header nav .dilS{display:none}.mb-eski .ara input{background:#0b3338;font-size:16px}
+ .mb-eski #mini{display:flex;position:static;order:3;flex:none;width:auto;height:auto;padding:0;border-radius:0;border-width:1px 0 0}.mb-eski #miniC{display:none}
+ .mb-eski #mini div{display:flex;gap:0}.mb-eski #mini button{height:46px;min-width:56px;border:0;border-inline-end:1px solid var(--cizgi);border-radius:0;background:none;font-size:25px;font-weight:400}.mb-eski #mini #tum{font-size:0;padding:0 16px}.mb-eski #mini #tum::after{content:'Bütün Türkiye';font-size:16px;font-weight:600}html[lang=en].mb-eski #mini #tum::after{content:'Whole map'}
+ .mb-eski #zamanC{position:static;order:4;flex:none;height:92px;border-radius:0;border-width:1px 0 0}
+ .mb-eski aside,.mb-eski body.zamanli aside{position:static;order:6;flex:none;width:auto;max-height:44dvh;border-radius:0;border-width:1px 0 0;background:var(--zemin)}.mb-eski .mercek button{min-height:50px;font-size:16px}
+ .mb-eski #kart{position:relative;inset:auto;order:5;flex:none;width:auto;height:46dvh;border-radius:0;border-width:1px 0 0;background:var(--zemin)}.mb-eski body.kartli aside{display:none}
+}
+@media(max-width:700px){
+ .mb-ist body{display:flex;flex-direction:column;height:100dvh}
+ .mb-ist #mb-yer{display:block;flex:1 1 0;min-height:0;order:2;pointer-events:none}
+ .mb-ist.mb-var #harita,.mb-ist.mb-var #etiketler,.mb-ist.mb-var #kagit{top:var(--mt);bottom:auto;height:var(--mh)}
+ .mb-ist #ust{position:relative;order:1;flex:none}.mb-ist.mb-var #atif{top:calc(var(--mt) + 4px)}
+ .mb-ist #ust2{position:static;order:3;flex:none;flex-direction:row;justify-content:space-between;gap:12px;padding:5px 12px;background:#16253d;border-top:1px solid #b98f48}.mb-ist #pusula{width:44px;height:44px}.mb-ist #kip{display:flex;flex-direction:row}.mb-ist #kip button{min-height:44px;font-size:15px;padding:5px 12px}
+ .mb-ist .panelAcik #ust2,.mb-ist .hikayede #ust2,.mb-ist .panelAcik#ust2{display:none}
+ .mb-ist #alt{position:static;order:4;flex:none;width:auto;max-height:34dvh;overflow:auto;pointer-events:auto;gap:0}.mb-ist #alt .pano{border-radius:0;box-shadow:none}
+ .mb-ist .panelAcik #detay{position:relative;inset:auto;order:5;flex:none;height:50dvh;border-radius:0}.mb-ist #hikaye{position:relative;inset:auto;order:5;flex:none;height:50dvh;border-radius:0}
+ .mb-ist #menu,.mb-ist .panelAcik #menu{position:relative;inset:auto!important;order:6;flex:none;box-shadow:none;border-top:2px solid #b98f48;border-radius:0}
+}
+@media(max-width:380px){.mb-eski header{gap:6px;padding-inline:8px}.mb-eski header h1{font-size:15px;padding-inline:6px}.mb-eski header nav{gap:4px}.mb-eski header nav button{padding-inline:6px;font-size:13.5px}}

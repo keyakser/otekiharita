@@ -1,0 +1,91 @@
+{
+ "gruplar": {
+  "Adlar ve diller": "Names and languages",
+  "Gelenler, gidenler": "Those who came, those who left",
+  "Kaybolan yerler": "Vanished places",
+  "Tarih": "History",
+  "Anlatılanlar": "Stories told",
+  "Doğa ve hava": "Nature and weather",
+  "Bağ ve sofra": "Vineyard and table",
+  "Hayat": "Everyday life",
+  "Emek ve para": "Work and money",
+  "Siyaset": "Politics",
+  "Şiddet ve adalet": "Violence and justice",
+  "Bir şehir": "One city",
+  "Eşitsizlik": "Inequality"
+ },
+ "html": [
+  [
+   "<html lang=\"tr\">",
+   "<html lang=\"en\">"
+  ],
+  [
+   "<title>Öteki Harita: Türkiye’nin öteki haritaları</title>",
+   "<title>Öteki Harita: interactive maps of Turkey</title>"
+  ],
+  [
+   "Türkiye haritaları: değişen köy adları, göç, deprem, seçim, nüfus, kira ve yöresel yemekler. Her haritanın kaynakları ve eksikleri sayfasında yazıyor.",
+   "Interactive maps of Turkey: renamed villages, migration, earthquakes, elections, population, rent and regional food. Each map lists its sources and gaps."
+  ],
+  [
+   "<link rel=\"canonical\" href=\"{{ADRES}}/\">",
+   "<link rel=\"canonical\" href=\"{{ADRES}}/en/\">"
+  ],
+  [
+   "<meta property=\"og:url\" content=\"{{ADRES}}/\"><meta property=\"og:locale\" content=\"tr_TR\"><meta property=\"og:title\" content=\"Öteki Harita: Türkiye haritaları\">",
+   "<meta property=\"og:url\" content=\"{{ADRES}}/en/\"><meta property=\"og:locale\" content=\"en_US\"><meta property=\"og:title\" content=\"Öteki Harita: maps of Turkey\">"
+  ],
+  [
+   "og:description\" content=\"Türkiye haritaları: değişen köy adları, göç, deprem, seçim, nüfus, kira ve yöresel yemekler.\"",
+   "og:description\" content=\"Interactive maps of Turkey: renamed villages, migration, earthquakes, elections, population, rent and regional food.\""
+  ],
+  [
+   "href=\"simge.svg\"",
+   "href=\"../simge.svg\""
+  ],
+  [
+   "href=\"ana.css?",
+   "href=\"../ana.css?"
+  ],
+  [
+   "<a class=\"dil\" href=\"en/\" hreflang=\"en\" lang=\"en\">English</a>",
+   "<a class=\"dil\" href=\"../\" hreflang=\"tr\" lang=\"tr\">Türkçe</a>"
+  ],
+  [
+   "Köyünüzün eski adı, gidenler, kaybolan yerler, sofradaki peynir, sandıktan çıkan oy. Türkiye’ye ayrı ayrı sorularla bakan {{SAYI}} harita.",
+   "“Öteki Harita” means “the other map”. Villages that lost their names, people who left, places under water, the cheese on the table, the votes in the ballot box: {{SAYI}} maps that each ask Turkey a different question."
+  ],
+  [
+   "<nav aria-label=\"Haritalar\">",
+   "<nav aria-label=\"Maps\">"
+  ],
+  [
+   "Haritaların hepsi herkese açık kaynaklardan hazırlandı. Her haritanın içinde kaynakları ve eksikleri yazıyor. Bir yanlış görürseniz X’ten yazın.",
+   "All maps are built from public sources. Each one lists its sources and its gaps. If you spot a mistake, write to me on X."
+  ],
+  [
+   "Hazırlayan:",
+   "Made by"
+  ],
+  [
+   "<a href=\"/hakkinda/\">Hakkında</a>",
+   "<a href=\"/en/about/\">About</a>"
+  ],
+  [
+   "aria-label=\"Harita ara\" placeholder=\"Harita ara\"",
+   "aria-label=\"Search maps\" placeholder=\"Search maps\""
+  ],
+  [
+   "Bu adla bir harita yok.",
+   "No map with this name."
+  ],
+  [
+   "aria-label=\"Bölümler\"",
+   "aria-label=\"Sections\""
+  ],
+  [
+   "<span class=\"gizli\">Öteki Harita: Türkiye haritaları</span>",
+   "<span class=\"gizli\">Öteki Harita: maps of Turkey</span>"
+  ]
+ ]
+}

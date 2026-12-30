@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The school race</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Sofia+Sans+Extra+Condensed:wght@700;800;900&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{color-scheme:light;--zemin:#fff;--panel:#fff;--ton:#f3eee6;--yazi:#1c1a17;--ikincil:#59534b;--cizgi:#ddd3c6;--vurgu:#b93420;--vurguYazi:#fff;--deniz:#b93420;--baslik:"Sofia Sans Extra Condensed",sans-serif;--baslikKalin:900}
+.kimlik{gap:10px}.kimlik h1{font-size:clamp(56px,5.2vw,80px);line-height:.84;letter-spacing:-.015em}.ayrinti h2{font-size:42px;line-height:.95}.ayrinti h3,.alt h3{font-size:25px;letter-spacing:0;line-height:1.1}.alt h2{font-size:clamp(44px,4.6vw,68px);line-height:.92;letter-spacing:-.01em}.buyuk{font-size:58px}
+.kimlik h2{font:800 22px/1.1 var(--baslik);margin:3px 0 -3px}
+#olc{gap:0 4px;display:grid;grid-template-columns:1fr}#olc button{display:flex;align-items:center;gap:11px;border:0;border-bottom:1px solid var(--cizgi);border-radius:0;background:none;color:var(--ikincil);text-align:start;padding:4px 2px 2px;min-height:37px;font-weight:500;font-size:16px}#olc button::before{content:"";flex:none;width:38px;height:21px;border-radius:11px;background:radial-gradient(circle at 10.5px 50%,#fff 7px,#0000 7.7px) #a79d90;transition:background-position .15s}#olc button[aria-pressed=true]{color:var(--yazi);font-weight:700}#olc button[aria-pressed=true]::before{background:radial-gradient(circle at 27.5px 50%,#fff 7px,#0000 7.7px) var(--vurgu)}#olc button:hover{text-decoration:underline;text-underline-offset:4px}
+#bit{gap:0}#bit button{border-radius:0;margin-left:-1px;font-size:15.5px;flex:1}#bit button:first-child{border-radius:6px 0 0 6px}#bit button:last-child{border-radius:0 6px 6px 0}
+.harita{background:#23683f}.harita canvas{touch-action:pan-y;cursor:pointer}
+#z .oynat{width:auto;padding:0 16px;gap:9px;display:inline-flex;align-items:center;font:800 23px/1 var(--baslik)}#z .oynat::after{content:"Start";padding-top:2px}#z .oynat[aria-label=Pause]::after{content:"Pause"}
+#ipu{position:absolute;right:14px;top:14px;z-index:2;max-width:250px;font-weight:700;pointer-events:none}
+.ne{font-weight:600;font-size:19px;line-height:1.36;margin-top:4px}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:12px 0 4px}.iki b{display:block;font:900 50px/.9 var(--baslik)}.iki span{font-size:16px;line-height:1.3;display:block}
+.kars{width:100%;margin-top:6px;font-size:16px}.kars th,.kars td{padding:8px 0 5px;vertical-align:baseline}.kars td:nth-child(n+2),.kars th:nth-child(n+2){text-align:end;padding-left:10px;font-variant-numeric:tabular-nums;white-space:nowrap}.kars td:last-child{font-weight:700}.kars tr.yok td{color:var(--ikincil);font-weight:400}
+.sr{list-style:none;padding:0;margin:6px 0 0}.sr button{display:flex;width:100%;justify-content:space-between;gap:10px;align-items:center;border:0;border-bottom:1px solid var(--cizgi);background:none;min-height:42px;padding:5px 0 2px;text-align:start}.sr b{font-weight:700}.sr span{font-variant-numeric:tabular-nums}.sr button:hover b{text-decoration:underline}
+#bul{position:relative;max-width:980px}#bul svg{display:block;width:100%;height:auto;overflow:visible}#bul circle{cursor:pointer}#bul text{font:600 15px Overpass,sans-serif;fill:var(--yazi)}
+@media(max-width:860px){.sahne>.harita{height:640px!important}.sahne>.kimlik>#olc{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px;order:3;margin:0 -16px;padding:0 16px}#olc button{flex:none}.sahne>.kimlik>#bit{order:3}#olc button{border:1px solid var(--cizgi);border-radius:22px;padding:3px 14px 0 8px;font-size:15px}.sahne>.kimlik>h2{order:3;margin:2px 0 -4px;font-size:20px}#ipu{right:8px;left:8px;top:8px;max-width:none;font-size:14.5px;padding:7px 11px}#bul text{font-size:24px}}
+@media(min-width:861px) and (max-height:820px),(min-width:861px) and (max-width:1200px){.kimlik{padding-top:12px;gap:6px}.kimlik h1{font-size:48px}.kimlik>p{font-size:15.5px;line-height:1.3}#olc button{min-height:31px;font-size:15px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>The school race</h1>
+  <p>81 provinces race through school, but not from the same line. Each condition pulls a province back a little.</p>
+  <h2 id="olb">What pulls them back</h2>
+  <div class="sec" id="olc" role="group" aria-labelledby="olb"></div>
+  <h2 id="bib">Measured at the finish</h2>
+  <div class="sec" id="bit" role="group" aria-labelledby="bib"></div>
+  <div id="ara"></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Preparing the track…</div><div class="kutu" id="ipu" hidden></div><div class="altlik"><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>Do those who start ahead finish ahead?</h2><p id="bulne"></p><div id="bul"></div></section>
+<section class="alt ton"><h2>81 provinces, start and finish</h2><p id="tne"></p><div id="t"></div></section>
+<section class="alt"><h2>Notes</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="sinav.js"></script></body></html>

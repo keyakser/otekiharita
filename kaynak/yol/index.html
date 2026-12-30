@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Bin yıllık yol</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#f7edda;--panel:#fff8ea;--ton:#eddcbb;--yazi:#23211f;--ikincil:#5d5143;--cizgi:#d9c39a;--vurgu:#8f3d1c;--deniz:#345b63;--baslik:"Fraunces",Georgia,serif;--baslikKalin:800}
+.sahne,.kimlik,.ayrinti{background:#e3b778}.kimlik,.ayrinti{--ikincil:#463721;--cizgi:#b98d50;--ton:#d3a462;--vurgu:#23211f;--vurguYazi:#fff3da;--zemin:#fff3da}
+.kimlik h1{font-size:clamp(40px,3.7vw,58px);line-height:.98;letter-spacing:-.015em}.ayrinti h2{font-size:31px;line-height:1.08}.ayrinti .kapa{float:right}.buyuk{font-size:25px;line-height:1.2;font-weight:800;margin:8px 0 2px;font-family:var(--baslik)}
+.kimlik .sec button,.ayrinti .dugme{border-color:#23211f}.ayrinti .dugme.ana{background:#23211f;color:#fff3da}.dugmeler{display:flex;flex-wrap:wrap;gap:0 8px}.ayrinti h3{margin:20px 0 2px}
+.harita canvas{cursor:grab}.harita canvas+canvas{pointer-events:none}
+#saat{position:absolute;left:22px;top:18px;z-index:2;pointer-events:none;color:#fff3da;text-shadow:0 2px 14px #000a,0 1px 3px #0009;font:800 clamp(44px,5.6vw,84px)/.95 var(--baslik);letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}#saat small{display:block;font:700 19px/1.3 Overpass,sans-serif;letter-spacing:0;margin-top:6px}
+#ipk{position:absolute;left:50%;transform:translateX(-50%);bottom:24px;z-index:3;background:#fff8ea;padding:10px 18px 7px;border-radius:8px;font-weight:700;font-size:17px;pointer-events:none;box-shadow:0 2px 14px #0005;text-align:center;max-width:calc(100% - 28px)}
+.zaman{--vurgu:#23211f;--cizgi:#cbb287;background:#fff8ea}.zaman output{font-size:19px;min-width:118px}
+.isr{top:-9px;height:auto}.isr i{width:14px;height:14px;border-radius:50%;border:2.5px solid #fff8ea;top:0;box-shadow:0 0 0 1px #23211f55}
+.yaris{list-style:none;margin:12px 0 0;padding:0}.yaris button{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:0 12px;width:100%;min-height:60px;text-align:start;border:0;border-top:1.5px solid #b98d50;background:none;padding:8px 0 6px;align-items:center}.yaris li:first-child button{border-top:0}.yaris button:not(:disabled):hover{background:#d8aa68}.yaris button[aria-pressed=true]{background:#f4d9a7}.yaris canvas{width:58px;height:36px;grid-row:1/3}.yaris b{font-weight:800;font-size:17.5px;line-height:1.2}.yaris strong{font:800 21px/1.1 var(--baslik);text-align:end;font-variant-numeric:lining-nums}.yaris span{grid-column:2/4;font-size:15px;line-height:1.3;color:#463721}.yaris button:disabled{cursor:default;opacity:.72}.yaris .bitti strong{color:#7a2a10}
+.ayrinti .liste button:hover{background:#d8aa68}.ayrinti .uyari{background:#f4d9a7}
+@media(max-width:860px){.kimlik h1{font-size:42px}.harita{height:min(72svh,600px)}#saat{left:12px;top:10px;font-size:42px}#saat small{font-size:15px;margin-top:3px}#ipk{bottom:14px;font-size:15.5px;padding:8px 14px 5px}.zaman output{min-width:0;font-size:17px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Bin yıllık yol</h1>
+  <p>Haritada bir şehirden ötekine çizgi çekin. Yürüyen, kervan, atlı ulak, otobüs, tren ve uçak aynı sabah yola çıksın.</p>
+  <div id="ara"></div>
+  <div class="sec" id="hazir" role="group" aria-label="Hazır yollar"></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Yollar açılıyor…</div>
+  <div id="saat" aria-hidden="true"><span></span><small></small></div>
+  <div id="ipk" hidden></div>
+  <div class="altlik" id="zk" hidden><div class="zaman"><button type="button" class="oynat" aria-label="Oynat"></button><output></output><div class="ray"><input type="range" min="0" max="1000" step="1" value="0" aria-label="Yolculuğun anı"><div class="isr" aria-hidden="true"></div></div></div></div>
+ </div>
+ <div class="ayrinti" id="a"></div>
+</section>
+<section class="alt"><h2 id="tb">Kaç günde varılır?</h2><p id="ta"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="yol.js"></script></body></html>

@@ -1,0 +1,21 @@
+{
+ "grup": [
+  {"ne": "#mod [data-v=\"yas\"][aria-pressed=true]", "o": [
+    ["yok", "", ["Renk basamakları: 2 bin, 10 bin, 50 bin, 150 bin, 1 milyon", "Color steps: 2,000, 10,000, 50,000, 150,000, 1 million"]]
+  ]},
+  {"b": ["Ülkeler", "Countries"], "ne": "#mod [data-v=\"yas\"][aria-pressed=true]", "o": [
+    ["kare", "#eef3f6", ["Ayrı sayı yok", "No separate figure"]],
+    ["kare", "#0f2538", ["Türkiye", "Turkey"]],
+    ["yok", "", ["Adın yanında: kişi", "Beside the name: people"]]
+  ]},
+  {"b": ["Oklar", "Arrows"], "ne": "#mod [data-v=\"git\"][aria-pressed=true]", "o": [
+    ["kalin", "#5b6b78", ["Kalınlık: o yıl giden kişi", "Width: people going that year"]],
+    ["cizgi", "#1b5f9e", ["1961–75: işçi", "1961–75: workers"]],
+    ["cizgi", "#d3311d", ["1985–94: iltica, 1995’ten beri: yerleşen", "1985–94: asylum, since 1995: settling"]]
+  ]},
+  {"b": ["Ülkeler", "Countries"], "ne": "#mod [data-v=\"git\"][aria-pressed=true]", "o": [
+    ["<svg width=\"26\" height=\"15\" viewBox=\"0 0 26 15\"><rect x=\"1\" y=\"1\" width=\"12\" height=\"13\" fill=\"#cfe2f3\"/><rect x=\"13\" y=\"1\" width=\"12\" height=\"13\" fill=\"#fbd9d2\"/><rect x=\"1\" y=\"1\" width=\"24\" height=\"13\" rx=\"2\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\".32\"/></svg>", "", ["O yıl gidilen; yanında kişi sayısı", "Destination that year, with number"]],
+    ["kare", "#f8fbfd", ["O yıl sayı yok", "No figure that year"]]
+  ]}
+ ]
+}

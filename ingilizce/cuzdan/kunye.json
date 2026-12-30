@@ -1,0 +1,25 @@
+{
+ "ad": "Her wallet, his wallet",
+ "baslik": "Her wallet, his wallet",
+ "kisa": "Her wallet",
+ "aciklama": "Pull the zipper: one pocket for women, one for men. Earnings, employment, unpaid family work, and housework in 26 regions.",
+ "metin": "Pull the zipper and watch the coins line up. Where a man earns TL 100, a woman earns TL 77, and she spends four times as long on housework.",
+ "seo_baslik": "How much less do women earn in Turkey?",
+ "seo_aciklama": "Women’s and men’s earnings, employment, unpaid family work, and housework in Turkey, by education, occupation, and region.",
+ "cevap": "In the 2026 survey, women earn TL 77 from their main job for every TL 100 men earn, with full-time and part-time workers counted together. In 2025, 32.1% of women and 66.4% of men aged 15 and over had a job. Women spend 3 hours 47 minutes a day on household and family care, men 56 minutes.",
+ "sorular": [
+  [
+   "Where is women’s employment lowest and highest?",
+   "In 2025 it was lowest in the region of Van, Muş, Bitlis, and Hakkâri (20.1%) and highest in Antalya, Isparta, and Burdur (40.0%)."
+  ],
+  [
+   "Does the earnings gap close among graduates?",
+   "No. In the 2026 survey, women with higher education earn TL 73 for every TL 100 earned by men with higher education."
+  ],
+  [
+   "How many women are unpaid family workers?",
+   "15.1% of working women in 2025. In the region of Ağrı, Kars, Iğdır, and Ardahan it is 51.3%."
+  ]
+ ],
+ "veri_donemi": "earnings 2006–2026, labor force 2014–2025, time use 2025"
+}

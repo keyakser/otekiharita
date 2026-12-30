@@ -1,0 +1,20 @@
+{
+ "ad": "Seasonal farmworkers’ routes",
+ "baslik": "Seasonal farmworkers’ routes",
+ "kisa": "Farmworkers",
+ "aciklama": "Which province do seasonal farmworkers go to from which, in which month and for which crop? 479 routes, a work calendar, daily wages and deaths.",
+ "metin": "Sugar beet, onions, apricots, hazelnuts, cotton: farmworkers move from province to province all year. Move the month and watch the arrows change; select a province to see where people go from there.",
+ "seo_baslik": "Seasonal farmworkers in Turkey: routes map",
+ "seo_aciklama": "Which routes do seasonal farmworkers in Turkey travel, when and for which crops? 479 routes, wages and deaths.",
+ "cevap": "The map shows 479 routes of seasonal farmworkers, a monthly work calendar for 47 receiving provinces, daily wages and deaths. The routes rely on a network map by the Development Workshop and a 2014 reply to a parliamentary question, so they are dated. The average daily wage in 2025 was TL 1,299.",
+ "sorular": [
+  [
+   "How many provinces receive seasonal farmworkers?",
+   "There are 47 receiving provinces on this map."
+  ],
+  [
+   "How much does a seasonal farmworker earn a day in Turkey?",
+   "TL 1,299 on average in 2025. Men earned TL 1,416 and women TL 1,193."
+  ]
+ ]
+}

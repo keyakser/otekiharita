@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Where can you afford to live?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{color-scheme:light;--zemin:#f1faf7;--panel:#ffffff;--ton:#d9f0ec;--yazi:#0f3338;--ikincil:#40646a;--cizgi:#a9cfca;--vurgu:#0f6f74;--vurguYazi:#ffffff;--deniz:#9fd3cf;--kum:#ecd5a2;--baslik:"Familjen Grotesk",sans-serif;--baslikKalin:700}
+.kimlik{gap:9px;padding-bottom:10px}.kimlik h1{font-size:clamp(38px,3.3vw,52px);letter-spacing:-.035em;line-height:.98}.buyuk{font-size:50px;letter-spacing:-.03em}.ayrinti h2{font-size:32px;letter-spacing:-.025em}.ayrinti h3,.alt h3{font-size:21px;letter-spacing:-.01em}.alt h2{letter-spacing:-.03em;font-size:clamp(32px,3.6vw,50px)}.ne{font-weight:600;font-size:20px;line-height:1.36}
+.gel{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:0 10px;border-bottom:2.5px solid var(--yazi)}.gel label{font-weight:600}.gel input{border:0;background:none;font:700 40px/1.1 var(--baslik);letter-spacing:-.03em;text-align:end;padding:4px 0 0;width:100%;font-variant-numeric:tabular-nums}.gel input:focus-visible{outline-offset:0}.gel span{font:700 22px/1 var(--baslik)}
+.kimlik .ray{height:30px}.kimlik .ray input{height:30px}
+.sec{gap:5px}.sec button{font-size:14.5px;min-height:37px;padding:3px 10px 0;background:var(--panel)}.sat2{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:center;gap:8px}.sat2>span{font-weight:600;font-size:15px;line-height:1.2}
+.harita canvas{touch-action:pan-y;cursor:pointer}.harita.yak canvas{touch-action:none;cursor:grab}.harita canvas.ust{pointer-events:none}
+.yakin{right:auto;left:14px}
+#cet{position:absolute;right:14px;top:14px;bottom:14px;width:122px;z-index:3;cursor:ns-resize;touch-action:none;user-select:none;-webkit-user-select:none}#cet canvas{touch-action:none;cursor:ns-resize}
+#ipu{position:absolute;left:14px;bottom:14px;z-index:2;pointer-events:none;font-weight:600;max-width:calc(100% - 150px)}
+#yok{position:absolute;inset:0;display:grid;place-content:center;padding:30px;text-align:center;gap:12px}
+#yil{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 24px}#yil figure{margin:0}#yil canvas{width:100%;aspect-ratio:2.05;display:block;background:#8fcac6;border-radius:4px}#yil figcaption{display:grid;grid-template-columns:1fr auto;gap:0 10px;margin-top:7px;line-height:1.3}#yil b{font:700 25px/1 var(--baslik)}#yil span{color:var(--ikincil);font-size:15px;grid-column:1/-1}
+#kac{margin-bottom:26px}
+.sirada{display:block;width:100%;text-align:start;border:0;border-top:1px solid var(--cizgi);background:none;padding:12px 0 10px;min-height:44px;margin-top:14px;line-height:1.4}.sirada b{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:860px){.harita{height:clamp(310px,84vw,430px)!important}.kimlik h1{font-size:40px}.kimlik .sec button{min-height:42px;font-size:15px}#hazir{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px}#hazir::-webkit-scrollbar{display:none}#hazir button{flex:none}#cet{width:66px;right:6px;top:8px;bottom:8px}.yakin{left:8px;right:auto}#ipu{left:8px;bottom:8px;font-size:14px;max-width:calc(100% - 88px)}#yil{grid-template-columns:1fr 1fr;gap:22px 14px}}
+@media(min-width:861px) and (max-height:820px),(min-width:861px) and (max-width:1200px){.kimlik{padding-top:16px;gap:7px}.kimlik h1{font-size:33px}.kimlik>p{font-size:15.5px;line-height:1.35}.gel input{font-size:32px}#hazir{flex-wrap:nowrap;overflow-x:auto;margin:0 -24px;padding:0 24px 6px;scrollbar-width:thin;scrollbar-color:var(--cizgi) transparent}#hazir button{flex:none}.sat2{grid-template-columns:62px minmax(0,1fr)}.sat2 .sec button{padding:3px 7px 0;font-size:14px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Where can you afford to live?</h1>
+  <p>The lower the income, the higher the water. Provinces with rents over budget end up underwater.</p>
+  <div class="gel"><label for="gelir">Monthly income</label><input id="gelir" type="text" inputmode="numeric" autocomplete="off" maxlength="9"><span>lira</span></div>
+  <div class="ray"><input id="kay" type="range" min="0" max="1000" step="1" aria-label="Monthly income"></div>
+  <div class="sec" id="hazir" role="group" aria-label="Preset incomes"></div>
+  <div class="sat2"><span>Rent share</span><div class="sec" id="oran" role="group" aria-label="Highest share of income spent on rent"></div></div>
+  <div class="sat2"><span>Home</span><div class="sec" id="m2" role="group" aria-label="Size of the home"></div></div>
+  <div id="ara"></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Filling the sea…</div><div id="cet" aria-hidden="true"></div><div class="kutu" id="ipu" hidden></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>Islands of the minimum wage</h2><p id="yilne"></p><div class="sec" id="kac" role="group" aria-label="Household income"></div><div id="yil"></div></section>
+<section class="alt ton" id="hep"><h2>Income needed in 74 provinces</h2><p id="tne"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="maas.js"></script></body></html>

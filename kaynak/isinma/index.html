@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Isınan şehirler</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff4ea;--zemin:#ffdcc2;--ton:#ffcfae;--yazi:#3b0d06;--ikincil:#7b3f2e;--cizgi:#efb08a;--vurgu:#c81e1e;--deniz:#c4d9e2;--baslik:Kanit,sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(38px,3.35vw,52px);letter-spacing:-.015em;line-height:1}.ayrinti h2{font-size:34px}.buyuk{font-size:66px;letter-spacing:-.02em}.srd{margin-top:14px}.srd svg{display:block;width:100%;height:96px}.srd p{display:flex;justify-content:space-between;font-size:14px;color:var(--ikincil);margin:4px 0 0!important}#tu .srd svg{height:clamp(150px,22vw,290px)}.ank i{border-radius:0}.once{width:100%;margin-top:8px}.once th{font-weight:400;color:var(--ikincil);font-size:15px;white-space:normal;vertical-align:bottom}.once td:first-child{padding-right:8px}.once tr:last-child td{border-bottom:0}#se{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:18px 20px}#se button{border:0;background:none;padding:0;text-align:start;display:grid;gap:4px}#se svg{width:100%;height:58px;display:block}#se span{display:flex;justify-content:space-between;gap:8px;font-weight:600;font-size:16px}#se b{font-weight:800}#se button:hover span{text-decoration:underline}.rk{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(4px,1vw,14px);max-width:900px}.rk>div{display:grid;gap:3px;text-align:center}.rk u{display:flex;align-items:flex-end;justify-content:center;height:190px;text-decoration:none}.rk small+u{height:92px;align-items:flex-start}.rk u i{display:grid;width:100%;font-style:normal;font-weight:700;font-size:15px;color:#fff;background:#c81e1e;padding-top:3px;align-content:start}.rk small+u i{background:#2b6ca3;align-content:end;padding:0 0 2px}.rk u i.az{color:var(--yazi);background:none;border-bottom:4px solid #c81e1e;align-content:end}.rk small+u i.az{border:0;border-top:4px solid #2b6ca3;align-content:start}.rk small{font-size:14px;white-space:nowrap}@media(max-width:700px){#se{grid-template-columns:1fr 1fr}.rk small{font-size:11.5px}.rk u i{font-size:13px}.buyuk{font-size:58px}#kip{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-18px;padding-right:18px}#kip button{flex:none}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Isınan şehirler</h1><p>1950’den bugüne Türkiye kaç derece ısındı? Bir ile basın, 76 yılını renk renk görün.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Görünüm"><button data-v="son" aria-pressed="true">Kaç derece ısındı?</button><button data-v="serit" aria-pressed="false">Şeritler</button><button data-v="yil" aria-pressed="false">Yıl yıl</button><button data-v="gun" aria-pressed="false">Sıcak günler</button><button data-v="gece" aria-pressed="false">Sıcak geceler</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="turkiye"><h2>Türkiye, yıl yıl</h2><p id="tuAlt"></p><div id="tu"></div></section>
+<section class="alt ton" id="seritler"><h2>81 ilin şeritleri</h2><p id="seAlt"></p><div id="se"></div></section>
+<section class="alt" id="rekorlar"><h2>Rekorlar ne zaman kırıldı?</h2><p id="reAlt"></p><div id="re"></div></section>
+<section class="alt ton" id="hep"><h2>Bütün iller</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="isinma.js"></script></body></html>

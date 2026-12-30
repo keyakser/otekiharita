@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Two Turkeys</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{color-scheme:light;--zemin:#fff7ec;--panel:#fffdf8;--ton:#fbe3c8;--yazi:#3a1608;--ikincil:#75452c;--cizgi:#e5bf99;--vurgu:#c2410c;--vurguYazi:#ffffff;--deniz:#8fd0ea;--baslik:"Bree Serif",serif;--baslikKalin:400}
+.kimlik{gap:10px}.kimlik h1{font-size:clamp(42px,3.9vw,60px);line-height:.95;letter-spacing:-.02em}.buyuk{font-size:58px;letter-spacing:-.02em}.ayrinti h2{font-size:29px}.ayrinti h3,.alt h3{font-size:20px}.ne{font-weight:600;font-size:19px;line-height:1.36}
+.yak2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.yak2 button{border:2px solid var(--cizgi);border-radius:10px;background:var(--panel);text-align:start;padding:9px 12px 6px;line-height:1.25;min-height:64px}.yak2 button[aria-pressed=true]{border-color:var(--yazi);background:var(--ton)}.yak2 span{display:block;font-size:14.5px;color:var(--ikincil)}.yak2 b{font:400 22px/1.1 var(--baslik)}
+.harita canvas{touch-action:pan-y;cursor:default}
+#uc{position:absolute;left:0;right:0;top:0;bottom:0}
+#kose{position:absolute;left:50%;bottom:84px;width:min(38%,400px);aspect-ratio:2.05;transform:translateX(-50%);z-index:2}#kose .yakin{display:none}#kose canvas{cursor:pointer}
+#ipu{position:absolute;left:50%;top:16px;transform:translateX(-50%);z-index:3;pointer-events:none;font-weight:600;text-align:center}
+.altlik{z-index:4}
+.cift{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-top:12px}.cift>div{border-top:3px solid var(--yazi);padding-top:8px}.cift b{display:block;font:400 25px/1.1 var(--baslik);font-variant-numeric:tabular-nums}.cift span{font-size:15px;color:var(--ikincil);display:block;line-height:1.35;margin-top:3px}
+#mak{display:grid;gap:3px;max-width:1000px}#mak button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:52px minmax(0,1fr) 62px;gap:14px;align-items:center;min-height:32px;width:100%}#mak button:hover b{text-decoration:underline}#mak button:focus-visible{outline:3px solid var(--vurgu)}#mak b{font:400 19px/1 var(--baslik)}#mak div{position:relative;height:24px;background:linear-gradient(90deg,#d9682b,#d9682b) 0/9% 100% no-repeat,#bfe3f1;overflow:hidden}#mak i{left:calc(9% + var(--o)*58%);position:absolute;top:0;bottom:0;right:0;background:#a8431a;font-style:normal;color:#fff;font-size:14px;font-weight:600;padding:3px 10px 0;white-space:nowrap}#mak em{font-style:normal;font-weight:700;text-align:end;font-variant-numeric:tabular-nums}
+@media(max-width:860px){.harita{height:max(62svh,480px)!important}#kose{width:62%;bottom:12px}#ipu{top:8px;font-size:14px;width:max-content;max-width:calc(100% - 16px)}.kimlik h1{font-size:40px}#mak button{grid-template-columns:42px minmax(0,1fr) 36px;gap:8px}#mak i{left:calc(9% + var(--o)*32%);padding:3px 6px 0}}
+@media(max-width:860px){.harita>.altlik{bottom:8px}.harita:has(>.altlik) #kose{bottom:76px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Two Turkeys</h1>
+  <p>The width of the canyon is the ratio of output per person in two provinces. Grab a cliff and pull.</p>
+  <div class="yak2" id="yak" role="group" aria-label="Which side should change"></div>
+  <div id="ara"></div>
+  <div class="sec" id="haz" role="group" aria-label="Preset pairs"></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Settling the rocks…</div><div id="uc"></div><div class="kutu" id="ipu" hidden></div><div id="kose"></div><div class="altlik"><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>The canyon year by year</h2><p id="yne"></p><div id="mak"></div></section>
+<section class="alt ton" id="hep"><h2>Closest country to each province</h2><p id="tne"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading notes</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="ucurum.js"></script></body></html>

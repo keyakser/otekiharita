@@ -1,0 +1,51 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Sokak",
+    "Street"
+   ],
+   "o": [
+    [
+     "<svg width=\"20\" height=\"22\" viewBox=\"0 0 20 22\" aria-hidden=\"true\"><path d=\"M1 8L10 1l9 7v13H1z\" fill=\"#efe3cf\"/><path d=\"M4 11h4v4H4zM12 11h4v4h-4z\" fill=\"#ffb52e\"/></svg>",
+     "",
+     [
+      "Işık yanıyor: yardım alan hane",
+      "Lit: household that received assistance"
+     ]
+    ],
+    [
+     "<svg width=\"20\" height=\"22\" viewBox=\"0 0 20 22\" aria-hidden=\"true\"><path d=\"M1 8L10 1l9 7v13H1z\" fill=\"#a79aa8\"/><path d=\"M4 11h4v4H4zM12 11h4v4h-4z\" fill=\"#3a3350\"/></svg>",
+     "",
+     [
+      "Işık yok: yardım almayan hane",
+      "Not lit: household without assistance"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Harita",
+    "Map"
+   ],
+   "o": [
+    [
+     "rampa",
+     [
+      "#efe6e1",
+      "#f1d9b0",
+      "#eebd70",
+      "#dd9440",
+      "#b9671f",
+      "#8a430f"
+     ],
+     [
+      "düşük oran|yüksek oran",
+      "low rate|high rate"
+     ]
+    ]
+   ]
+  }
+ ]
+}

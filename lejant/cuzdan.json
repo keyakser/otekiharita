@@ -1,0 +1,148 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Cüzdan",
+    "Wallet"
+   ],
+   "ne": "#mod [data-v=ucret][aria-pressed=true]",
+   "o": [
+    [
+     "<svg width=\"17\" height=\"17\" viewBox=\"0 0 17 17\" aria-hidden=\"true\"><circle cx=\"8.5\" cy=\"8.5\" r=\"7.3\" fill=\"#e8b53c\" stroke=\"#8a5507\" stroke-width=\"1.6\"/></svg>",
+     "",
+     [
+      "1 lira",
+      "TL 1"
+     ]
+    ],
+    [
+     "daire",
+     "#134f3a",
+     [
+      "Boş yer: 100 liraya kalan",
+      "Empty slot: missing from TL 100"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Cüzdan",
+    "Wallet"
+   ],
+   "ne": "#mod [data-v=is][aria-pressed=true]",
+   "o": [
+    [
+     "<svg width=\"17\" height=\"17\" viewBox=\"0 0 17 17\" aria-hidden=\"true\"><circle cx=\"8.5\" cy=\"8.5\" r=\"7.3\" fill=\"#e8b53c\" stroke=\"#8a5507\" stroke-width=\"1.6\"/></svg>",
+     "",
+     [
+      "100 kişiden işi olan biri",
+      "One person in 100 with a job"
+     ]
+    ],
+    [
+     "daire",
+     "#134f3a",
+     [
+      "Boş yer: 100’e kalan",
+      "Empty slot: the rest of 100"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Cüzdan",
+    "Wallet"
+   ],
+   "ne": "#mod [data-v=aile][aria-pressed=true]",
+   "o": [
+    [
+     "<svg width=\"17\" height=\"17\" viewBox=\"0 0 17 17\" aria-hidden=\"true\"><circle cx=\"8.5\" cy=\"8.5\" r=\"7.3\" fill=\"#e8b53c\" stroke=\"#8a5507\" stroke-width=\"1.6\"/></svg>",
+     "",
+     [
+      "Çalışan 100 kişiden ücretsiz biri",
+      "One unpaid worker in 100 who work"
+     ]
+    ],
+    [
+     "daire",
+     "#134f3a",
+     [
+      "Boş yer: 100’e kalan",
+      "Empty slot: the rest of 100"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Cüzdan",
+    "Wallet"
+   ],
+   "ne": "#mod [data-v=ev][aria-pressed=true]",
+   "o": [
+    [
+     "<svg width=\"17\" height=\"17\" viewBox=\"0 0 17 17\" aria-hidden=\"true\"><circle cx=\"8.5\" cy=\"8.5\" r=\"7.3\" fill=\"#dfe6e2\" stroke=\"#7e8d88\" stroke-width=\"1.6\"/></svg>",
+     "",
+     [
+      "10 dakika ev işi",
+      "10 minutes of housework"
+     ]
+    ],
+    [
+     "yok",
+     "",
+     [
+      "Her sıra 1 saat",
+      "Each row is 1 hour"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Küçük harita",
+    "Small map"
+   ],
+   "ne": "#mod [data-v=aile][aria-pressed=true]",
+   "o": [
+    [
+     "rampa",
+     [
+      "#f7e6c0",
+      "#eab36a",
+      "#c5652b",
+      "#6d2408"
+     ],
+     [
+      "Ücretsiz aile işçisi kadın %0|%55",
+      "Women in unpaid family work 0%|55%"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Küçük harita",
+    "Small map"
+   ],
+   "ne": "#mod button:not([data-v=aile])[aria-pressed=true]",
+   "o": [
+    [
+     "rampa",
+     [
+      "#f4e3b0",
+      "#b7cf8b",
+      "#4f9b6d",
+      "#0d4a35"
+     ],
+     [
+      "İşi olan kadın %18|%42",
+      "Women with a job 18%|42%"
+     ]
+    ]
+   ]
+  }
+ ]
+}

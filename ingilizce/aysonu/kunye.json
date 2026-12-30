@@ -1,0 +1,25 @@
+{
+ "ad": "Month’s end",
+ "baslik": "Month’s end",
+ "kisa": "Month’s end",
+ "aciklama": "Enter an income and tear off the calendar pages: after rent, food and bills, how far into the month does it last? 74 provinces.",
+ "metin": "After rent, food and bills, how far into the month does the money last? For two adults on one minimum wage in Ankara, it runs out on day 11.",
+ "seo_baslik": "How long does Turkey’s minimum wage last?",
+ "seo_aciklama": "After rent, food and bills, which day does the money run out? Choose income and home, see 74 provinces.",
+ "cevap": "For two adults in a 75 m² rental with an adequate diet and modest gas use, the minimum wage of TL 28,075 runs out on day 11 in Ankara, day 8 in İzmir and day 21 in Van. In İstanbul and Muğla, rent alone is more than the wage. It does not last 30 days in any of the 74 provinces with rent data.",
+ "sorular": [
+  [
+   "How much income do two people need to last the month in İstanbul?",
+   "TL 60,400 for a 75 m² rental, an adequate diet, electricity and some gas. Transport, clothing, water and phone are not included."
+  ],
+  [
+   "Do two minimum wages cover a family of four?",
+   "In a 100 m² rental, they last the month in 33 of 74 provinces. Money runs out on day 23 in Ankara and day 7 in İstanbul."
+  ],
+  [
+   "Where does the food cost come from?",
+   "From the cost of an adequate diet in Ankara estimated by TÜRK-İŞ in November 2026, adjusted with TurkStat’s regional price levels."
+  ]
+ ],
+ "veri_donemi": "prices of November 2026, rents of the third quarter of 2026"
+}

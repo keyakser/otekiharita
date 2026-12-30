@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Scratch the sign</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800;900&family=Roboto+Slab:wght@700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#dbe8ef;--panel:#f9fcfd;--ton:#c9dce6;--yazi:#14232e;--ikincil:#435560;--cizgi:#aec5d1;--vurgu:#a8431f;--deniz:#c3dbe6;--baslik:Overpass,sans-serif;--baslikKalin:900}
+.kimlik h1{letter-spacing:-.03em;line-height:1}.ayrinti h2{font-size:32px;letter-spacing:-.02em;overflow-wrap:anywhere}
+#h{user-select:none;-webkit-user-select:none}
+#gl{touch-action:pan-y;cursor:default;pointer-events:none}
+.kz{position:absolute;touch-action:none;cursor:grab;z-index:1;background:none;border:0;padding:0;border-radius:14px;-webkit-tap-highlight-color:transparent}.kz:focus-visible{outline:4px solid #fff;outline-offset:6px}
+#m{position:absolute;z-index:2;right:14px;bottom:14px;width:clamp(170px,23%,250px);aspect-ratio:2.05;border-radius:9px;overflow:hidden;box-shadow:0 1px 8px #0004;background:var(--deniz)}
+#mi{position:absolute;inset:0}#m .yakin{display:none}#buyut{position:absolute;inset:0;border:0;background:none;z-index:3;border-radius:9px;width:100%}#buyut:focus-visible{outline-offset:-4px}
+.haritada #m{inset:0;width:auto;aspect-ratio:auto;border-radius:0;box-shadow:none;z-index:1}.haritada #m .yakin{display:grid}.haritada #buyut,.haritada .kz,.haritada #ipu,.haritada #rast{display:none}
+#ipu{position:absolute;left:14px;top:14px;z-index:2;font-weight:700;font-size:17px;pointer-events:none;transition:opacity .4s}#ipu.git{opacity:0}
+#alt{right:calc(clamp(170px,23%,250px) + 24px)}.haritada #alt{right:14px}
+.sesd{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:4px 17px 1px;border:0;border-radius:9px;background:var(--yazi);color:#fff;font-weight:700;box-shadow:0 1px 6px #0003}.sesd:hover{background:#29414f}.sesd.ac{background:var(--panel);color:var(--yazi)}
+.sesd svg{margin-top:-3px}
+#say b{font-weight:900;font-variant-numeric:tabular-nums}
+.lev{position:relative;display:inline-block;max-width:100%;font-weight:800;font-size:18px;line-height:1.15;padding:8px 13px 4px;border-radius:6px;overflow-wrap:anywhere;text-align:start}
+.lev.m{background:#1f5fa8;color:#fff;box-shadow:inset 0 0 0 1.5px #1f5fa8,inset 0 0 0 3px #fff}.lev.e{background:#efe7cf;color:#1b1a17;box-shadow:inset 0 0 0 2px #1b1a17;font-family:'Roboto Slab',serif;font-weight:700}
+button.lev{border:0;min-height:44px}button.lev:hover{filter:brightness(1.12)}
+.levs{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}.levs li{display:flex;flex-direction:column;gap:2px;max-width:100%}.levs small{font-size:14px;color:var(--ikincil)}
+#a .once{color:var(--ikincil);margin-top:6px}#a .anlam{font-size:21px;font-weight:700;line-height:1.3;margin-top:12px}
+.eskiad{font-family:'Roboto Slab',serif!important;font-weight:800!important;font-size:38px!important;line-height:1.08!important}
+@media(max-width:860px){.harita{height:min(66svh,540px)}#ipu{left:8px;top:8px;font-size:15px;max-width:calc(100% - 16px)}.haritada #ipu{display:none}#m{right:8px;bottom:8px;width:118px}.harita:not(.haritada) #mi{inset:auto;left:0;top:0;width:200%;height:200%;transform:scale(.5);transform-origin:0 0}#alt{right:134px;gap:6px}.sesd{min-height:44px;padding:3px 12px 0;font-size:15px}#say{display:none}.haritada #alt{right:8px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Scratch the sign</h1>
+  <p id="oz">Thousands of villages, towns and mountains in Turkey were renamed. Find a place, scratch the paint off its road sign and see the old name underneath.</p>
+  <div id="ara"></div>
+  <div class="sec" id="mod" role="group" aria-label="View"><button data-v="tek" aria-pressed="true">One sign</button><button data-v="uc" aria-pressed="false">Three signs</button><button data-v="harita" aria-pressed="false">Map</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Putting up the signs…</div><canvas id="gl" aria-hidden="true"></canvas><div class="kutu" id="ipu">Scratch the paint. The old name is underneath.</div>
+  <div id="m"><div id="mi"></div><button type="button" id="buyut" aria-label="Open the map" title="Open the map"></button></div>
+  <div class="altlik" id="alt"><button type="button" class="sesd ac" id="rast">Another sign</button><button type="button" class="sesd" id="ses" aria-pressed="false"><svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><path d="M3 7.5v5h3.2L11 16.5v-13L6.2 7.5z" fill="currentColor"/><path id="sesy" d="M14 7l4 6M18 7l-4 6" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>Sound on</span></button><div class="kutu" id="say"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>How many signs can you scratch in each province?</h2><p>The number is how many places on this page have a known old name. Sort by any column, or press a province to see its signs.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar"><li>Old and new names: Turkish Wikipedia articles on villages and other places, OpenStreetMap (ODbL), GeoNames (CC BY 4.0) and each record’s own sources (the official village lists “Köylerimiz” of 1928, 1933 and 1968; the 1977 list; Nişanyan, <a href="https://www.tesev.org.tr/wp-content/uploads/rapor_Hayali_Cografyalar_Cumhuriyet_Doneminde_Degisen_Yeradlari.pdf">Hayalî Coğrafyalar</a>, TESEV 2011; studies of single provinces). Each sign’s own source is on its card.</li><li>All of the same data: <a href="../../eski-adi/?dil=en">the Former Names map</a>.</li><li>Skyline: Mapzen/AWS Terrain Tiles elevation data. Province borders: geoBoundaries (CC BY 4.0).</li></ul></section>
+</main>
+<script type="module" src="tabela.js"></script>
+</body></html>

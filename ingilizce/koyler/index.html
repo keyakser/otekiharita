@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Emptying villages</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Zilla+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#0a1020;--panel:#151f38;--ton:#121a30;--yazi:#eef1f8;--ikincil:#a7b2cc;--cizgi:#2c3a5c;--vurgu:#ffd27a;--vurguYazi:#241700;--deniz:#070b17;--baslik:"Zilla Slab",serif}
+.buyuk,.zaman output{font-variant-numeric:lining-nums tabular-nums}.kimlik h1{font-size:clamp(38px,3.5vw,54px);letter-spacing:-.02em}
+.ank{display:grid;gap:4px}.ank span{display:flex;gap:9px;align-items:center}.ank i{width:11px;height:11px;border-radius:50%;flex:none}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Emptying villages</h1><p>Each light is a village, as bright as its population. Move the year forward and watch the lights go out.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="View"><button data-v="isik" aria-pressed="true">Lights</button><button data-v="degis" aria-pressed="false">Change</button><button data-v="bos" aria-pressed="false">Under 50 people</button><button data-v="zor" aria-pressed="false">Emptied in the 1990s</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading villages…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="kirB"><h2>From village to city</h2><p id="kirAlt"></p><div id="kir"></div></section>
+<section class="alt ton"><h2>All provinces</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="koyler.js"></script></body></html>

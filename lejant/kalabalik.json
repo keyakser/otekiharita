@@ -1,0 +1,79 @@
+{
+ "leg": ["Paltonun rengi: memleketinin bölgesi","Coat color: home region"],
+ "grup": [
+  {
+   "o": [
+    [
+     "<svg width=\"12\" height=\"20\" viewBox=\"0 0 12 20\"><path d=\"M4 14V19.5M8 14V19.5\" stroke=\"#3a3530\" stroke-width=\"2.4\"/><path d=\"M1.6 9.6Q6 5.6 10.4 9.6L10.8 15.5H1.2Z\" fill=\"#2b7fb8\" stroke=\"#0005\" stroke-width=\".7\"/><circle cx=\"6\" cy=\"4\" r=\"3.1\" fill=\"#bd8763\"/><path d=\"M2.8 3.9A3.2 3.2 0 0 1 9.2 3.9Q6 1.9 2.8 3.9Z\" fill=\"#2a1c14\"/></svg>",
+     "",
+     ["Bir insan: 10.000 yurttaş","One person: 10,000 citizens"]
+    ]
+   ]
+  },
+  {
+   "b": ["İlin yanındaki sayı","Number beside a province"],
+   "ne": "body:has(#dur[hidden]) #duzen [data-v=\"yer\"][aria-pressed=true]",
+   "o": [
+    [
+     "yok",
+     "",
+     ["Orada yaşayanlar","People living there"]
+    ]
+   ]
+  },
+  {
+   "b": ["İlin yanındaki sayı","Number beside a province"],
+   "ne": "body:has(#dur[hidden]) #duzen [data-v=\"memleket\"][aria-pressed=true]",
+   "o": [
+    [
+     "yok",
+     "",
+     ["Nüfusuna kayıtlı olanlar","People registered there"]
+    ]
+   ]
+  },
+  {
+   "b": ["İl ya da kişi seçiliyken","With a province or person selected"],
+   "ne": "body:has(#dur:not([hidden])) #duzen",
+   "o": [
+    [
+     "<svg width=\"12\" height=\"20\" viewBox=\"0 0 12 20\"><path d=\"M4 14V19.5M8 14V19.5\" stroke=\"#3a3530\" stroke-width=\"2.4\"/><path d=\"M1.6 9.6Q6 5.6 10.4 9.6L10.8 15.5H1.2Z\" fill=\"#c3b8a6\" stroke=\"#0005\" stroke-width=\".7\"/><circle cx=\"6\" cy=\"4\" r=\"3.1\" fill=\"#bd8763\"/><path d=\"M2.8 3.9A3.2 3.2 0 0 1 9.2 3.9Q6 1.9 2.8 3.9Z\" fill=\"#a89d8c\"/></svg>",
+     "",
+     ["Soluk: seçimin dışındakiler","Faded: everyone else"]
+    ]
+   ]
+  },
+  {
+   "b": ["Yaş","Age"],
+   "ne": "#duzen [data-v=\"yas\"][aria-pressed=true]",
+   "o": [
+    [
+     "<svg width=\"8\" height=\"14\" viewBox=\"0 0 12 20\"><path d=\"M4 14V19.5M8 14V19.5\" stroke=\"#3a3530\" stroke-width=\"2.4\"/><path d=\"M1.6 9.6Q6 5.6 10.4 9.6L10.8 15.5H1.2Z\" fill=\"#2f8f5b\" stroke=\"#0005\" stroke-width=\".7\"/><circle cx=\"6\" cy=\"4\" r=\"3.1\" fill=\"#bd8763\"/><path d=\"M2.8 3.9A3.2 3.2 0 0 1 9.2 3.9Q6 1.9 2.8 3.9Z\" fill=\"#2a1c14\"/></svg>",
+     "",
+     ["Küçük boylu: çocuk","Small: child"]
+    ],
+    [
+     "<svg width=\"12\" height=\"20\" viewBox=\"0 0 12 20\"><path d=\"M4 14V19.5M8 14V19.5\" stroke=\"#3a3530\" stroke-width=\"2.4\"/><path d=\"M1.6 9.6Q6 5.6 10.4 9.6L10.8 15.5H1.2Z\" fill=\"#2f8f5b\" stroke=\"#0005\" stroke-width=\".7\"/><circle cx=\"6\" cy=\"4\" r=\"3.1\" fill=\"#bd8763\"/><path d=\"M2.8 3.9A3.2 3.2 0 0 1 9.2 3.9Q6 1.9 2.8 3.9Z\" fill=\"#2a1c14\"/></svg>",
+     "",
+     ["Yetişkin","Adult"]
+    ],
+    [
+     "<svg width=\"12\" height=\"20\" viewBox=\"0 0 12 20\"><path d=\"M4 14V19.5M8 14V19.5\" stroke=\"#3a3530\" stroke-width=\"2.4\"/><path d=\"M1.6 9.6Q6 5.6 10.4 9.6L10.8 15.5H1.2Z\" fill=\"#2f8f5b\" stroke=\"#0005\" stroke-width=\".7\"/><circle cx=\"6\" cy=\"4\" r=\"3.1\" fill=\"#bd8763\"/><path d=\"M2.8 3.9A3.2 3.2 0 0 1 9.2 3.9Q6 1.9 2.8 3.9Z\" fill=\"#e4e4e0\"/></svg>",
+     "",
+     ["Ak saçlı: yaşlı","White hair: older person"]
+    ]
+   ]
+  },
+  {
+   "b": ["Halkanın ortası","Center of the ring"],
+   "ne": "#duzen [data-v=\"hekim\"][aria-pressed=true]",
+   "o": [
+    [
+     "<svg width=\"12\" height=\"20\" viewBox=\"0 0 12 20\"><path d=\"M4 14V19.5M8 14V19.5\" stroke=\"#3a3530\" stroke-width=\"2.4\"/><path d=\"M1.6 9.6Q6 5.6 10.4 9.6L10.8 15.5H1.2Z\" fill=\"#fbfbfb\" stroke=\"#0005\" stroke-width=\".7\"/><circle cx=\"6\" cy=\"4\" r=\"3.1\" fill=\"#bd8763\"/><path d=\"M2.8 3.9A3.2 3.2 0 0 1 9.2 3.9Q6 1.9 2.8 3.9Z\" fill=\"#2a1c14\"/></svg>",
+     "",
+     ["Beyaz önlüklü: hekim","White coat: doctor"]
+    ]
+   ]
+  }
+ ]
+}

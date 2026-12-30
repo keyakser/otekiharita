@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Rich district, poor district</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fffaf0;--zemin:#fbf6e8;--ton:#efe6cf;--yazi:#2a2109;--ikincil:#6a5a30;--cizgi:#d8c99e;--vurgu:#8a6a12;--deniz:#cbd8d6;--baslik:'Playfair Display',serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(38px,3.3vw,52px);letter-spacing:-.01em;line-height:1}.ayrinti h2{font-size:31px}.buyuk{font-size:62px;font-variant-numeric:lining-nums tabular-nums}.ne{font-weight:600}.zaman output,.iki2 b{font-variant-numeric:lining-nums}h1,h2,h3{font-variant-numeric:lining-nums}.ank b{flex-basis:100%;font-weight:700}.srt1{display:block;width:100%;height:auto;margin-top:14px;overflow:visible}.srt1 text{font:400 14px Overpass,sans-serif;fill:var(--ikincil)}.ozt td{padding:7px 0 5px}.ozt td.n{padding-left:12px}.ic{border:0;background:none;padding:0;font-weight:700;text-decoration:underline;text-underline-offset:3px}.iki2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.iki2 button{border:0;border-radius:4px;background:var(--r);color:var(--y);padding:14px 14px 10px;text-align:start;display:grid;gap:2px}.iki2 b{font:800 38px/1 var(--baslik)}.iki2 span{font-weight:600}.ren{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:8px}#duz{padding:7px;gap:5px}#duz button{border-color:transparent}#duz button[aria-pressed=true]{background:var(--yazi);color:var(--zemin)}.kis .faz{display:none}.ucl>div{display:grid;grid-template-columns:150px minmax(0,1fr) 330px;gap:0 20px;align-items:center;min-height:34px}.ucl button{border:0;background:none;text-align:start;padding:4px 0 2px;font-weight:700;text-decoration:underline;text-underline-offset:3px}.ucl svg{width:100%;height:24px}.ucl span{font-size:15.5px}.agr{columns:2;column-gap:56px}.agr>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:7px 0;break-inside:avoid}.agr i{grid-column:1/-1;height:6px;margin-top:3px}@media(max-width:860px){.agr{columns:1}.ucl>div{grid-template-columns:minmax(0,1fr);padding:8px 0;gap:0}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Rich district, poor district</h1><p>973 districts ranked by development. Search for a district and see the gap within its province.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="View"><button data-v="ilce" aria-pressed="true">Districts</button><button data-v="ucurum" aria-pressed="false">Gap within a province</button><button data-v="fark" aria-pressed="false">Who moved up?</button><button data-v="gelir" aria-pressed="false">Province income</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div class="kutu sec" id="duz" role="group" aria-label="Year"><button data-v="22" aria-pressed="true">2022</button><button data-v="17" aria-pressed="false">2017</button><button data-v="04" aria-pressed="false">2004</button></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="ucurum"><h2>Top and bottom district of every province</h2><p id="ucAlt"></p><div id="uc"></div></section>
+<section class="alt ton" id="olcu"><h2>What does the index measure?</h2><p id="olAlt"></p><div id="ol"></div></section>
+<section class="alt" id="hep"><h2>All districts</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton" id="iller"><h2>All provinces</h2><p id="iAlt"></p><div id="i"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="ilce.js"></script></body></html>

@@ -1,0 +1,21 @@
+{
+ "ad": "Churches, monasteries, synagogues",
+ "baslik": "Churches, monasteries, synagogues",
+ "kisa": "Churches",
+ "aciklama": "2,000 churches, monasteries, chapels and synagogues in Turkey: which are open for worship, which became mosques or museums, which were destroyed?",
+ "metin": "2,000 churches, monasteries and synagogues on one map. Of the 387 Armenian and Greek buildings searched for in Kayseri, no trace was left of 206.",
+ "seo_baslik": "Churches, monasteries and synagogues in Turkey",
+ "seo_aciklama": "Map of 2,000 churches, monasteries, chapels and synagogues in Turkey: open, converted, museum or ruined.",
+ "cevap": "The map shows 2,000 churches, monasteries, chapels and synagogues in Turkey: 185 appear open for worship, 86 are mosques and 173 are recorded as demolished. Istanbul has the most records (309). The list rests on Wikidata (24 December 2026) and OpenStreetMap and is not complete.",
+ "sorular": [
+  [
+   "How many churches and synagogues in Turkey are open for worship?",
+   "185 of the 2,000 buildings on this map appear open. The list is incomplete, so this is not an exact national count."
+  ],
+  [
+   "Which province has the most records?",
+   "Istanbul, with 309 buildings."
+  ]
+ ],
+ "veri_donemi": "Wikidata records, 24 December 2026"
+}

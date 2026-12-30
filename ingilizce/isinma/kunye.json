@@ -1,0 +1,21 @@
+{
+ "ad": "Warming cities",
+ "baslik": "Warming cities",
+ "kisa": "Warming",
+ "aciklama": "Annual temperature of 81 provinces from 1950 to 2025, warming stripes, counts of hot days and hot nights.",
+ "metin": "Over the last ten years Turkey was 1.9 degrees warmer than the 1961–1990 average. The province that warmed most is Elazığ: 2.5 degrees.",
+ "seo_baslik": "Turkey climate change map: warming by province",
+ "seo_aciklama": "Turkey was 1.9°C warmer over the last decade. Elazığ warmed most. Warming stripes for 81 provinces, 1950–2025.",
+ "cevap": "In 2016–2025 Turkey was 1.9°C warmer than its 1961–1990 average. Elazığ (2.5°), Bayburt (2.4°) and Kilis (2.4°) warmed most; Istanbul and Yalova least (1.3°). Source: ERA5 reanalysis.",
+ "sorular": [
+  [
+   "How much has Turkey warmed?",
+   "The 2016–2025 average was 1.9°C above the 1961–1990 average."
+  ],
+  [
+   "Which province warmed most?",
+   "Elazığ, by 2.5°C in the same comparison."
+  ]
+ ],
+ "veri_donemi": "1950–2025"
+}

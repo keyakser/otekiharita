@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Ana dil haritası</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:wght@700&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#fbfcfa;--panel:#fff;--ton:#ecf0ec;--yazi:#1b2326;--ikincil:#57625f;--cizgi:#d3dad5;--vurgu:#1b2326;--deniz:#e3eaeb;--baslik:"Gentium Book Plus",serif}
+.kimlik h1{font-size:clamp(38px,3.6vw,56px);letter-spacing:-.015em}.ayrinti h2{font-size:32px}
+.cubuk button{padding-left:26px;position:relative}.cubuk.d button::before{content:"";position:absolute;left:0;top:10px;width:15px;height:15px;border-radius:50%;background:var(--r)}
+.ramp{display:flex;height:10px;border-radius:2px;overflow:hidden;margin:7px 0 4px;width:220px}.ramp i{flex:1}.uc{display:flex;justify-content:space-between;font-size:13.5px}
+#yil{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}#yil button{padding-inline:0;font-size:14.5px}
+.nok{display:flex;gap:8px;align-items:center}.nok i{width:7px;height:7px;border-radius:50%;background:#1b2326}
+.serit{display:grid;gap:14px;max-width:1000px}.serit div{display:grid;grid-template-columns:60px minmax(0,1fr);align-items:center;gap:12px}.serit b{font:700 24px var(--baslik)}.serit span{display:flex;height:34px;gap:2px}.serit i{min-width:1px}
+.yillik{display:grid;gap:7px}.yillik div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center}.yillik b{font-weight:600;font-size:15px}.yillik span{display:flex;height:16px;gap:1px;border-radius:2px;overflow:hidden}.yillik em{font-style:normal;font-size:14px;color:var(--ikincil)}
+.anahtar{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;list-style:none;padding:0;font-size:15.5px}.anahtar li{display:flex;gap:7px;align-items:center}.anahtar i{width:13px;height:13px;border-radius:50%}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Ana dil haritası</h1>
+  <p id="alt"></p><div id="ara"></div><div class="sec" id="yil" role="group" aria-label="Sayım yılı"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu" id="leg"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>Türkçe dışındaki ana diller</h2><p id="serAlt"></p><div id="ser"></div></section>
+<section class="alt ton"><h2>İl il sonuçlar</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="ana-dil.js"></script></body></html>

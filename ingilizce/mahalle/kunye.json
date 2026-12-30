@@ -1,0 +1,25 @@
+{
+ "ad": "Same city, two neighborhoods",
+ "baslik": "Same city, two neighborhoods",
+ "kisa": "Two neighborhoods",
+ "aciklama": "Drag the plan of İstanbul, Ankara or İzmir. It tears along the border between two very different neighbors.",
+ "metin": "Two neighborhoods side by side in Şişli, İstanbul: one has 74 households on aid per 1,000 people, the other 2. Drag the plan and find the border near you.",
+ "seo_baslik": "Istanbul neighborhoods side by side",
+ "seo_aciklama": "Aid, children, density and growth in neighboring areas of Istanbul, Ankara and Izmir, plus 973 districts.",
+ "cevap": "In 2025, Kuştepe in Istanbul’s Şişli district had 74.3 households receiving municipal cash aid per 1,000 residents, while neighboring Merkez had 2.0, a ratio of about 36. The two share a border of about 380 meters. Sources: Istanbul Metropolitan Municipality and TurkStat.",
+ "sorular": [
+  [
+   "Which neighboring areas of Istanbul differ most in municipal aid?",
+   "Kuştepe (74.3 households per 1,000 residents) and Merkez (2.0), both in Şişli, in 2025."
+  ],
+  [
+   "Where is the share of children most different in Izmir?",
+   "In Bornova: 13.7% of residents in Kazımdirik are under 18, and 33.8% in neighboring Yunus Emre (2025)."
+  ],
+  [
+   "Does the map cover all of Turkey?",
+   "Neighborhoods are shown for Istanbul, Ankara and Izmir. For all 81 provinces the map compares neighboring districts."
+  ]
+ ],
+ "veri_donemi": "2025; socioeconomic score 2016; development ranking 2022"
+}

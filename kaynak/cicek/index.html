@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Yalnız burada yetişen çiçekler</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fffdff;--zemin:#f7f1fe;--ton:#eadcfb;--yazi:#24093f;--ikincil:#5b4376;--cizgi:#d6c2ee;--vurgu:#5a1f9a;--deniz:#dccdf3;--baslik:'DM Serif Display',serif;--baslikKalin:400}
+.kimlik h1{font-size:clamp(34px,3vw,48px);line-height:1.02}.ayrinti h2{font-size:32px;line-height:1.05}#grup i{border:1px solid #24093f66}.tur i{border:1px solid #24093f66}.bil{font-style:italic;font-size:18px;margin:0}.ust{display:flex;align-items:center;gap:14px;margin:6px 0 10px}.tak{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin:8px 0 12px}.tak span{text-align:center;font-size:15px;font-weight:600;padding:5px 0;color:var(--ikincil);background:var(--ton)}.tak .v{background:var(--vurgu);color:#fff}.ayg{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(3px,1vw,14px);height:380px}.ayg button{display:flex;flex-direction:column;justify-content:flex-end;border:0;background:none;padding:0;height:100%;color:var(--yazi)}.ayg b{font-size:18px}.ayg .sut{display:flex;flex-direction:column;width:100%;outline:1.5px solid #24093f;flex:none}.ayg .sut i{display:block;min-height:0}.ayg em{font-style:normal;font-size:16px;padding-top:8px}.ayg button:hover em{text-decoration:underline}.rk{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px}.rk span{display:inline-flex;align-items:center;gap:8px}.rk i{width:15px;height:15px;border:1px solid #24093f}.onl{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:clamp(2px,.6vw,10px);height:300px;margin-bottom:12px}.onl div{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;height:100%}.onl i{display:block;background:#a98bcb;flex:none}.onl i.y{background:var(--vurgu)}.onl b{font-size:16px}.onl em{font-style:normal;font-size:15px;padding-top:6px}.obl{columns:4 230px;column-gap:34px}.obl div{break-inside:avoid;margin-bottom:18px}.obl h3{margin:0 0 2px;font-size:20px}.obl button{display:block;border:0;background:none;padding:5px 0;font-size:17px;text-align:start;color:var(--yazi)}.obl button:hover{text-decoration:underline}@media(max-width:700px){.ayg em{font-size:14px}.ayg b{font-size:14px}.ayg{height:320px}.onl b{font-size:0}.onl em{writing-mode:vertical-rl;font-size:14px;align-self:center}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Yalnız burada yetişen çiçekler</h1><p>Dünyada başka hiçbir ülkede kendiliğinden yetişmeyen çiçekler. Bir ay seçin, o ay nerede hangi bitkinin kaydedildiğini görün.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Bitki grubu"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="aylar"><h2>Hangi ay ne görülmüş?</h2><p id="ayAlt"></p><div id="ay"></div></section>
+<section class="alt ton" id="iller"><h2>Endemik bitkinin çok olduğu iller</h2><p id="ilAlt"></p><div id="il"></div></section>
+<section class="alt" id="yeniler"><h2>Çiçekler ne zaman bulundu?</h2><p id="yilAlt"></p><div id="yil"></div></section>
+<section class="alt ton" id="alanlar"><h2>Önemli bitki alanları</h2><p id="alAlt"></p><div id="al"></div></section>
+<section class="alt" id="hep"><h2>Bütün bitkiler</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul><details style="margin-top:18px"><summary style="cursor:pointer;font-weight:600;padding:8px 0">Bitki örneklerini paylaşan arşivler</summary><div id="km"></div></details></section>
+</main><script type="module" src="cicek.js"></script></body></html>

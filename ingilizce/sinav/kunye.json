@@ -1,0 +1,25 @@
+{
+ "ad": "The school race",
+ "baslik": "The school race",
+ "kisa": "School race",
+ "aciklama": "81 provinces on a running track. Classrooms, teachers, preschool and output set the start; the finish is staying in school.",
+ "metin": "If the best province in each of five conditions stood on the line, Tunceli would start 22 metres back and Şanlıurfa 95. Switch the conditions, then start the race.",
+ "seo_baslik": "Education inequality in Turkey: who starts where?",
+ "seo_aciklama": "Pupils per classroom and teacher, preschool and enrolment at 17: 81 provinces on one track, not one starting line.",
+ "cevap": "Provinces start from very different places. In 2025-2026 there were 11.7 primary and middle school pupils per classroom in Ardahan and 28.5 in Kilis. Enrolment at age 17 was 82.0% in Çorum and 42.5% in Şanlıurfa. The finish shows staying in school, not exam success.",
+ "sorular": [
+  [
+   "What does this race measure?",
+   "Staying in school: the share of 17-year-olds enrolled, or the years a child can expect to spend in school. Not exam results."
+  ],
+  [
+   "Which province has the lowest enrolment at age 17?",
+   "Şanlıurfa, at 42.5% in 2025-2026. The average for Turkey is 71.7%."
+  ],
+  [
+   "Where are there most pupils per teacher?",
+   "In middle schools, Şanlıurfa: 17.2. The fewest are in Tunceli, 7.6."
+  ]
+ ],
+ "veri_donemi": "school year 2025-2026; schooling and output 2025"
+}

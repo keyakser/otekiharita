@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The income ladder</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700;800&family=Paytone+One&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{color-scheme:dark;--zemin:#0f1a3c;--panel:#1a2750;--ton:#16224a;--yazi:#fdf3dc;--ikincil:#b9c3e2;--cizgi:#4a598c;--vurgu:#ffc53d;--vurguYazi:#1a1c33;--deniz:#141f48;--baslik:"Paytone One",sans-serif;--baslikKalin:400}
+body{font-family:Karla,sans-serif}.kimlik{gap:10px;padding-top:20px}.kimlik h1{font-size:clamp(38px,3.3vw,52px);line-height:1}.ayrinti h2{font-size:26px}.buyuk{font-size:56px;color:var(--vurgu)}.ne{font-weight:600;font-size:19px;line-height:1.38;margin-top:8px}.sec button,.kutu,.ara input{padding-top:0;padding-bottom:0}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}.form>.gel{grid-column:1/-1}.form label,.form .et0{display:block;font-weight:600;font-size:16px;margin-bottom:4px}
+.gel div{display:flex;align-items:center;border:2px solid var(--vurgu);border-radius:8px;background:#0a1230;padding:0 14px}.gel input{flex:1;width:100%;height:52px;border:0;background:none;font:400 27px/1 "Paytone One",sans-serif;color:var(--vurgu);outline:0;font-variant-numeric:tabular-nums}.gel div:focus-within{outline:3px solid var(--vurgu);outline-offset:2px}.gel span{color:var(--ikincil)}
+.say{display:flex;align-items:center;border:1.5px solid var(--cizgi);border-radius:8px;justify-content:space-between}.say button{width:44px;height:44px;border:0;background:none;font-size:25px;line-height:1;border-radius:7px}.say button:hover{background:var(--panel)}.say output{font:400 21px/1 "Paytone One",sans-serif}
+#hazir{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:4px}#hazir button{border:0;background:none;padding:6px 0;min-height:36px;text-decoration:underline;text-underline-offset:4px;font-size:16px;color:var(--ikincil)}#hazir button:hover{color:var(--yazi)}
+.harita canvas{touch-action:pan-y;cursor:default}#sah{position:absolute;inset:0}
+.bs{position:absolute;left:0;top:0;white-space:nowrap;pointer-events:none;display:flex;gap:10px;align-items:baseline;color:#b4c0ea;font-size:16px;transition:color .3s;font-variant-numeric:tabular-nums}.bs b{font:400 19px/1 "Paytone One",sans-serif;width:28px;text-align:right}.bs.on{color:#fff3cf;font-weight:700}.bs.on b{color:var(--vurgu)}
+.fen{position:absolute;left:0;top:0;width:76px;height:104px;margin:-26px 0 0 -38px;border:0;border-radius:18px;background:none;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}.fen:active{cursor:grabbing}
+#bh{position:absolute;right:26px;top:50%;transform:translateY(-56%);width:min(50%,600px);z-index:1}#bb{font:400 22px/1.25 "Paytone One",sans-serif;margin-bottom:12px;max-width:22em}.bhs{display:block;width:100%;height:auto;overflow:visible}.bhs path{stroke:#141f48;stroke-width:6;stroke-linejoin:round}.bhs g{cursor:pointer}.bhs g[data-j] path{transition:fill .35s}.bhs g:focus-visible{outline:3px solid var(--vurgu)}.bhs g[data-j]:hover path{stroke:#fff;stroke-width:14}.bhs .yok{fill:#2c3760}
+.olc{display:grid;grid-template-columns:repeat(10,1fr);gap:2px;margin-top:14px;max-width:440px}.olc i{height:12px;font-style:normal}.olc span{font-size:15px;color:var(--ikincil);text-align:center}
+#ses{position:absolute;right:26px;top:22px;z-index:2;font-weight:600;font-size:16px;padding:10px 14px;background:var(--vurgu);color:#1a1c33;pointer-events:none}
+.para{margin-top:14px}
+#kat{display:grid;margin-top:20px}#kat>div{display:grid;grid-template-columns:136px minmax(0,1fr);gap:14px;align-items:center;border-top:9px solid #8a5526;padding:8px 0 10px;min-height:54px}#kat>div.on{border-color:#e6a548}#kat h3{margin:0;white-space:nowrap;font-size:20px}#kat ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}#kat li button{border:0;background:none;padding:6px 0;min-height:36px;text-align:start;font-size:16px;text-decoration:underline;text-decoration-color:#6b7ab0;text-underline-offset:4px}#kat li button:hover{color:var(--vurgu)}#kat .bos{color:var(--ikincil)}
+.cizgi text{font-family:Karla,sans-serif}
+@media(max-width:860px){.kimlik h1{font-size:42px}.harita{height:auto!important;overflow:visible;background:var(--zemin)}#sah{position:relative;inset:auto;height:560px;overflow:hidden}#bh{position:relative;right:auto;top:auto;transform:none;width:auto;padding:20px 18px 8px}#bb{font-size:20px}#ses{left:8px;right:8px;top:auto;bottom:8px;text-align:center;font-size:15px}.bs{font-size:15px;gap:7px}.bs b{font-size:17px;width:24px}#kat>div{grid-template-columns:1fr;gap:4px}}
+@media(min-width:861px) and (max-height:800px){.kimlik{padding-top:14px;gap:8px}.kimlik h1{font-size:34px}}
+@media(min-width:861px) and (max-width:1150px){#bh{right:14px;width:min(43%,600px)}#bb{font-size:18px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>The income ladder</h1>
+  <p>Enter your household’s monthly income and see your place on a ladder with ten rungs.</p>
+  <div class="form"><div class="gel"><label for="gelir">Money coming into the household each month</label><div><input id="gelir" inputmode="numeric" autocomplete="off"><span>TL</span></div><div id="hazir" style="border:0;background:none;padding:0;outline:0"></div></div>
+   <div><span class="et0" id="ye">Aged 14 and over</span><div class="say" id="yet" role="group" aria-labelledby="ye"></div></div><div><span class="et0" id="ce">Younger children</span><div class="say" id="coc" role="group" aria-labelledby="ce"></div></div></div>
+  <div class="sec" id="para" role="group" aria-label="Which year’s money"><button type="button" data-v="bugun" aria-pressed="true">Today’s money</button><button type="button" data-v="eski" aria-pressed="false">2025 money</button></div>
+  <div id="ara"></div>
+ </div>
+ <div class="harita" id="h"><div id="sah"><div class="yuk">Setting up the ladder…</div><div class="kutu" id="ses" hidden></div></div><div id="bh"><div id="bb"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt ton"><h2>Same income, 26 ladders</h2><p id="kAlt"></p><div id="kat"></div></section>
+<section class="alt" id="hep"><h2>All regions</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="merdiven.js"></script></body></html>

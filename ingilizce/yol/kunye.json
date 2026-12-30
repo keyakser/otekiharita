@@ -1,0 +1,21 @@
+{
+ "ad": "A thousand years on the road",
+ "baslik": "A thousand years on the road",
+ "kisa": "Old roads",
+ "aciklama": "Draw a line between two cities. A walker, a caravan, an Ottoman courier, a bus, a train and a plane race along real routes.",
+ "metin": "A caravan needed about 43 days to get from İstanbul to Van. The bus takes 25 hours, the plane just over two.",
+ "seo_baslik": "How long did it take by caravan? Turkey road race",
+ "seo_aciklama": "Pick two cities and race a walker, caravan, courier, bus, train and plane along real routes.",
+ "cevap": "From Istanbul to Van a plane takes 2 hours 10 minutes and a bus 25 hours. By this page’s calculation a mounted courier would need 11 days, a caravan 43 and a walker 51. Distances are the highway authority’s intercity figures; historical times are estimates.",
+ "sorular": [
+  [
+   "How long would a caravan take from Istanbul to Van?",
+   "43 days, by this map’s calculation."
+  ],
+  [
+   "How long is the bus from Istanbul to Van?",
+   "About 25 hours. The flight takes 2 hours 10 minutes."
+  ]
+ ],
+ "veri_donemi": "December 2026 timetables"
+}

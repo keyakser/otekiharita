@@ -1,0 +1,29 @@
+/* Haritanın hemen altındaki lejant şeridi (ortak/lejant.js kurar, içeriği lejant/<harita>.json) */
+.lejant{background:var(--panel,#fff);color:var(--yazi,#17212b);border-top:1px solid var(--cizgi,#d5dbe3);padding:11px 18px 12px;display:flex;gap:0 26px;font-size:15px;line-height:1.35;z-index:3}
+.lejant h2{flex:none;font-family:var(--baslik,inherit);font-weight:var(--baslikKalin,700);font-size:19px;line-height:1.25;letter-spacing:0;margin:0;padding:0}
+.lj-ic{flex:1;display:flex;flex-wrap:wrap;gap:9px 34px;align-items:start}
+.lj-g{max-width:100%}.lj-g>b,.lejant .kutu.ank>b{display:block;flex-basis:100%;font-weight:700;margin:1px 0 4px}.lj-g[hidden]{display:none}
+.lj-o,.lejant .ank{display:flex;flex-wrap:wrap;gap:4px 17px;align-items:center;margin:0;padding:0;list-style:none}
+.lj-o li,.lejant .ank>span{display:inline-flex;align-items:center;gap:7px;min-height:22px}
+.lj-o svg,.lj-o i,.lejant .ank i{flex:none}.lj-o svg{display:block}
+.lj-o i{display:inline-block;width:12px;height:12px;border-radius:50%}
+.lejant .kutu{background:none!important;box-shadow:none!important;border:0!important;border-radius:0;padding:0!important;margin:0;max-width:none!important;font-size:15px;line-height:1.35;color:inherit}
+.lejant .ank i,.lj-o i{outline:1px solid color-mix(in srgb,var(--yazi,#17212b) 32%,transparent)}
+.lj-o li.lj-r{display:inline-grid;grid-template-columns:auto auto;gap:3px 14px;font-size:14.5px}.lj-r u{grid-column:1/-1;display:flex;width:230px;height:12px;border-radius:2px;overflow:hidden;outline:1px solid color-mix(in srgb,var(--yazi,#17212b) 32%,transparent)}.lj-r u i{flex:1;height:100%;width:auto;border-radius:0;outline:0}.lj-r span+span{text-align:end}
+@media(min-width:861px){
+ .sahne.ljli>.harita{margin-bottom:var(--ljh,0px)}.sahne.ljli>.lejant{grid-area:1/2/3/3;align-self:end;max-height:min(38vh,290px);overflow:auto;scrollbar-width:thin}
+}
+@media(max-width:860px){.lejant{flex-direction:column;gap:7px;padding:14px 18px 16px;border-bottom:1px solid var(--cizgi,#d5dbe3)}.lj-ic{gap:12px 28px}}
+/* geniş ekranda başlık maddelerle aynı satırda: şerit alçak kalsın, haritaya yer açılsın */
+@media(min-width:861px){.lj-ic{gap:7px 34px;padding-top:1px}.lj-g{display:flex;gap:0 14px}.lj-g[hidden]{display:none}.lj-g>b,.lejant .kutu.ank>b{flex:none;max-width:23em;margin:1px 0 0;line-height:1.4;padding-top:1px}.lj-g>:not(b){min-width:0}}
+/* ekranı kaplayan haritalar: çerçevenin altında koyu şerit */
+.lejant.tam{flex:none;--panel:#0b1220;--yazi:#fff;--cizgi:#33405a;font-family:Overpass,system-ui,sans-serif;max-height:min(30vh,150px);overflow:auto;scrollbar-width:thin;padding-block:9px 10px}.lejant.tam[hidden]{display:none}.lejant.tam h2{font:700 17px/1.35 Overpass,system-ui,sans-serif}
+@media(max-width:860px){.lejant.tam{flex-direction:row;gap:0 18px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding:8px 16px;white-space:nowrap}.lejant.tam .lj-ic,.lejant.tam .lj-o{flex-wrap:nowrap}.lejant.tam .lj-g{display:flex;gap:12px;max-width:none;flex:none}.lejant.tam .lj-g>b{margin:1px 0 0}.lejant.tam .lj-ic{gap:26px;flex:none}}
+/* emek ve borç sayfaları kendi düzenlerini kullanır */
+.lejant .leg{position:static;background:none;border:0;padding:0;margin:0;max-width:none;font-size:15px;color:inherit}.ljli>.mapw+.lejant{--panel:var(--bg);--yazi:var(--ink);--cizgi:var(--line)}.lejant .leg div i{min-width:38px}.lejant .leg div:not(.e){outline:1px solid var(--line)}
+.har+.lejant{--panel:transparent;--yazi:var(--ink);--cizgi:var(--line);padding-inline:0;margin-top:8px}.har+.lejant .leg i{width:18px;height:13px}
+@media(min-width:821px){.app.ljli{grid-template-rows:minmax(0,1fr) auto;height:calc(100vh - 162px)}.app.ljli>.side{grid-row:1/3}.app.ljli>.mapw{grid-area:1/2}.app.ljli>.lejant{grid-area:2/2;max-height:200px;overflow:auto}.app.ljli>.side.r{grid-column:3}}
+@media(max-width:1180px) and (min-width:821px){.app.ljli>.side.r{grid-column:auto}}
+@media(max-width:820px){.app.ljli>.lejant{order:1}}
+.lejant #leg{color:inherit}
+.lejant .anh{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;font-size:15px;color:inherit}

@@ -1,0 +1,20 @@
+{
+ "ad": "Works taken away",
+ "baslik": "Works taken away",
+ "kisa": "Artifacts",
+ "aciklama": "199 works that went from these lands to the world’s museums: from where, when and how they were taken, and which came back.",
+ "metin": "The Altar of Zeus is in Berlin, the sculptures of the Mausoleum at Halicarnassus are in London. The journeys of 199 works; 50 came back.",
+ "seo_baslik": "Artifacts taken from Turkey, museum by museum",
+ "seo_aciklama": "Which works were taken from Turkey, which museum holds them now and which came back: Louvre, British Museum, Pergamon. 199 records.",
+ "cevap": "The map records 199 works taken from what is now Turkey; 50 have returned. Among these records the most are at the Louvre in Paris (42), the British Museum in London (19) and the Ancient Near East collection of the Pergamon Museum in Berlin (15). The museums hold many more works than these.",
+ "sorular": [
+  [
+   "How many of the works have returned to Turkey?",
+   "50 of the 199 works recorded on the map have come back."
+  ],
+  [
+   "Where is Priam’s Treasure?",
+   "It was taken from Çanakkale in 1873 and is now in the Pushkin Museum in Moscow. Turkey is asking for its return."
+  ]
+ ]
+}

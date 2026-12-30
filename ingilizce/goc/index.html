@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Internal migration map</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#f4f6fd;--panel:#fff;--ton:#e4e9f8;--yazi:#141c3a;--ikincil:#535c7c;--cizgi:#ccd4ea;--vurgu:#c92a62;--deniz:#d3ddf4;--baslik:Sora,sans-serif;--gel:#08756f}
+.kimlik h1{font-size:clamp(32px,2.9vw,44px);letter-spacing:-.03em}.buyuk{letter-spacing:-.04em;font-size:40px}
+.gel{--vurgu:var(--gel)}
+.ramp{display:flex;height:10px;border-radius:2px;overflow:hidden;margin:7px 0 4px;width:210px}.ramp i{flex:1}.uc{display:flex;justify-content:space-between;font-size:13.5px}
+.akis{display:grid;grid-template-columns:auto 70px minmax(0,1fr);gap:0 14px;align-items:center;font-size:clamp(16px,1.4vw,19px)}.akis li{display:contents}ul.akis{list-style:none;padding:0;margin:0;max-width:760px}.akis span{padding:11px 0 9px;font-weight:600}.akis i{height:12px;background:var(--vurgu);position:relative;justify-self:center;clip-path:polygon(0 25%,calc(100% - 12px) 25%,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,calc(100% - 12px) 75%,0 75%)}.akis b{font-variant-numeric:tabular-nums;font-weight:500;color:var(--ikincil)}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Internal migration map</h1>
+  <p>In Turkey everyone’s family is registered in a province, in the civil registry. How many still live there, and where did the rest go?</p>
+  <div id="ara"></div>
+  <div class="sec" id="yon" role="group" aria-label="Direction"><button data-v="git" aria-pressed="true">Moved out</button><button data-v="gel" aria-pressed="false">Moved in</button></div>
+  <div class="sec" id="tur" role="group" aria-label="Measure"><button data-v="k25" aria-pressed="true">By family registry</button><button data-v="d25" aria-pressed="false">By birthplace</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu" id="leg"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>The busiest routes</h2><p>People registered in one province and living in another, 2025.</p><div id="yol"></div></section>
+<section class="alt ton"><h2>Why do they move?</h2><p id="neA"></p><div id="ne" style="max-width:760px"></div></section>
+<section class="alt"><h2>All provinces</h2><p>“Living away” is the share of people registered in the province who live in another one. “From elsewhere” is the share of the province’s residents who are registered in another province.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar"><li><a href="https://veriportali.tuik.gov.tr/">Turkish Statistical Institute (TÜİK), Address Based Population Registration System</a>. Tables: province of civil registration by province of residence (2008, 2025), population by province of residence and place of birth (2014, 2025), province populations by year (2007–2025), migration between provinces by reason and education (2018, 2024).</li><li>Relief: Mapzen/AWS Terrain Tiles. Province boundaries: geoBoundaries (CC BY 4.0).</li></ul></section>
+</main>
+<script type="module">
+import{$,$$,harita,al,say,yuz,kacis,arama,cubuklar,cizgi,tablo,notlar,secenek,AZ}from'../ortak/harita.js';
+const D=await al('veri.json'),N=81;let yon='git',tur='k25',il=null;
+const m=(t,a,b)=>D[t][(a-1)*N+b-1]; // a: kütük/doğum ili, b: yaşadığı il
+const T={};for(const t of['k25','k08','d25','d14']){const g=Array(82).fill(0),l=Array(82).fill(0);for(let a=1;a<=N;a++)for(let b=1;b<=N;b++){const v=m(t,a,b);g[a]+=v;l[b]+=v}T[t]={g,l,top:g.reduce((a,b)=>a+b,0)}}
+const disi=(t,k)=>1-m(t,k,k)/T[t].g[k],gelen=(t,k)=>1-m(t,k,k)/T[t].l[k];
+const RG=['#fbe9ef','#f6c5d4','#ec94b0','#dc5a86','#c92a62','#8f1743'],RL=['#e6f3f0','#bfe0da','#86c5bd','#46a39b','#08756f','#054d49'];
+const renk=(R,v,e)=>R[e.findIndex((x,i)=>v<x)<0?R.length-1:e.findIndex(x=>v<x)];
+const EO=[.2,.35,.5,.6,.7],EN=[.0025,.005,.01,.03,.08];
+const deger=i=>!il?(yon==='git'?disi(tur,i.k):gelen(tur,i.k)):yon==='git'?m(tur,il,i.k)/T[tur].g[il]:m(tur,i.k,il)/T[tur].l[il];
+const R=()=>yon==='git'?RG:RL;
+let OK=[];function oklar(){const L=[];if(il){for(let k=1;k<=N;k++)if(k!==il){const v=yon==='git'?m(tur,il,k):m(tur,k,il);L.push(yon==='git'?[il,k,v]:[k,il,v])}L.sort((a,b)=>b[2]-a[2]);L.length=24}else{for(let a=1;a<=N;a++)for(let b=1;b<=N;b++)if(a!==b)L.push([a,b,m(tur,a,b)]);L.sort((a,b)=>b[2]-a[2]);L.length=70}
+ const en=L[0][2];OK=L.map(([a,b,v],j)=>{const p=H.il[a].m,q=H.il[b].m,dx=q[0]-p[0],dy=q[1]-p[1],u=Math.hypot(dx,dy),e=Math.min(.24,60/u+.12)*(dx<0?1:-1);return{a,b,v,g:Math.sqrt(v/en),p,q,c:[(p[0]+q[0])/2-dy*e,(p[1]+q[1])/2+dx*e],f:(j*.37)%1,u}}).reverse()}
+const H=await harita({el:$('#h'),ad:'Map of migration within Turkey. Use the search box to choose a province.',yazitipi:'Overpass',pay:()=>innerWidth>860?{s:30,g:60,u:40,a:90}:{s:8,g:8,u:16,a:96},
+ renk:{deniz:'#d3ddf4',komsu:'#e3e8f5',kara:'#fff',sinir:'#fff',kabartma:.3,yazi:'#141c3a',hale:'#ffffffd8',vurgu:'#141c3a'},
+ ilRengi:i=>il===i.k?'#141c3a':renk(R(),deger(i),il?EN:EO),
+ etiketSira:i=>il?(i.k===il?1e12:yon==='git'?m(tur,il,i.k):m(tur,i.k,il)):T[tur].l[i.k],
+ ciz(c,H,t){H.ekranKur();const s=H.g.s,rk=yon==='git'?'#8f1743':'#054d49',es=innerWidth<700?.6:1;c.lineCap='round';for(const o of OK){const[x0,y0]=H.ekran(...o.p),[x1,y1]=H.ekran(...o.c),[x2,y2]=H.ekran(...o.q),w=(.8+o.g*9)*es;c.strokeStyle=rk;c.globalAlpha=.2+.35*o.g;c.lineWidth=w;c.beginPath();c.moveTo(x0,y0);c.quadraticCurveTo(x1,y1,x2,y2);c.stroke();c.globalAlpha=1;
+   const n=AZ?1:Math.max(1,Math.round(o.u*s/140)),h=AZ?.6:t*.09/(o.u*s+120);c.fillStyle='#fff';c.strokeStyle=rk;c.lineWidth=1.2;for(let i=0;i<n;i++){const u=(h+o.f+i/n)%1,q=1-u,x=q*q*x0+2*q*u*x1+u*u*x2,y=q*q*y0+2*q*u*y1+u*u*y2;c.beginPath();c.arc(x,y,(1.6+o.g*2.6)*es,0,7);c.fill();c.stroke()}}
+  if(il){const[x,y]=H.ekran(...H.il[il].m);c.fillStyle='#fff';c.strokeStyle='#141c3a';c.lineWidth=3;c.beginPath();c.arc(x,y,6,0,7);c.fill();c.stroke()}},
+ ipucu:o=>{const i=H.il[o.il];if(!il)return`<b>${i.n}</b>${yon==='git'?`${tur==='k25'?'Registered here':'Born here'}, living in another province: ${yuz(disi(tur,i.k)*100,0)}`:`Living here, ${tur==='k25'?'registered':'born'} in another province: ${yuz(gelen(tur,i.k)*100,0)}`}`;if(i.k===il)return`<b>${i.n}</b>${say(m(tur,il,il))} people stayed here`;const g=yon==='git';return`<b>${g?H.il[il].n+' → '+i.n:i.n+' → '+H.il[il].n}</b>${say(g?m(tur,il,i.k):m(tur,i.k,il))} people`},
+ tikla:o=>o?.il?sec(o.il):sec(null)});
+$('.yuk').remove();
+const lejant=()=>{const r=R();$('#leg').innerHTML=`${il?(yon==='git'?`Where people registered in ${H.il[il].n} live`:`Where residents of ${H.il[il].n} are registered`):yon==='git'?'Share living outside their home province':'Share of residents from another province'}<div class="ramp">${r.map(x=>`<i style="background:${x}"></i>`).join('')}</div><div class="uc">${il?'<span>under 0.25%</span><span>8% and over</span>':'<span>under 20%</span><span>70% and over</span>'}</div>`;if(tur==='d25'&&il)$('#leg').firstChild.textContent=yon==='git'?`Where people born in ${H.il[il].n} live`:`Where residents of ${H.il[il].n} were born`};
+const gun=tur=>tur==='k25'?['k25','k08',2008]:['d25','d14',2014];
+function sec(k){il=k;H.secili=k;oklar();lejant();$('.sahne').classList.toggle('gel',yon==='gel');const[y,e,ey]=gun(tur),kut=tur==='k25',a=$('#a');
+ if(!k){const d=T[y].top-Array.from({length:N},(_,i)=>m(y,i+1,i+1)).reduce((a,b)=>a+b,0),L=H.iller.map(i=>({id:i.k,a:i.n,v:yon==='git'?disi(y,i.k)*100:gelen(y,i.k)*100})).sort((a,b)=>b.v-a.v);
+  a.innerHTML=`<p class="buyuk">${say(d/1e6,1)} million</p><p>people live outside the province ${kut?'where they are registered':'where they were born'}. That is ${say(d/T[y].top*100)} of every 100 people.</p><h3>${yon==='git'?(kut?'Provinces with the most people living away':'Provinces most often left by those born there'):'Provinces filled most by newcomers'}</h3>${cubuklar(L.slice(0,12),{en:100,yaz:v=>yuz(v,0),tik:true})}`}
+ else{const i=H.il[k],git=yon==='git',top=git?T[y].g[k]:T[y].l[k],kal=m(y,k,k),L=H.iller.filter(q=>q.k!==k).map(q=>({id:q.k,a:q.n,v:git?m(y,k,q.k):m(y,q.k,k)})).sort((a,b)=>b.v-a.v),o=git?disi(y,k):gelen(y,k),oe=git?disi(e,k):gelen(e,k);
+  a.innerHTML=`<div class="bas"><h2>${i.n}</h2><button class="kapa" aria-label="Close">×</button></div><p class="buyuk">${yuz(o*100,0)}</p><p>${git?(kut?`${say(top)} people are registered in ${i.n}. ${say(top-kal)} of them live in another province.`:`${say(top)} people were born in ${i.n}. ${say(top-kal)} of them live in another province.`):(kut?`${say(top)} people live in ${i.n}. ${say(top-kal)} of them are registered in another province.`:`${say(top)} people live in ${i.n}. ${say(top-kal)} of them were born in another province.`)} In ${ey} the share was ${yuz(oe*100,0)}.</p>${!git&&!kut&&D.yurtdisi[k-1]?`<p class="alt1">${say(D.yurtdisi[k-1])} people born abroad are not counted here.</p>`:''}
+  <h3>${git?'Where do they live?':'Where did they come from?'}</h3>${cubuklar([{id:k,a:git?`${i.n} (stayed)`:`${i.n} (${kut?'registered here':'born here'})`,v:kal,c:'var(--yazi)'},...L.slice(0,14)],{tik:true})}
+  <h3>Province population</h3>${cizgi(D.yil.map((q,j)=>[q,D.nuf[k-1][j]]),{ad:i.n+' population',alt:Math.min(...D.nuf[k-1])*.9})}`;$('.kapa').onclick=()=>sec(null)}
+ $$('#a .cubuk button').forEach(b=>b.onclick=()=>{sec(+b.dataset.v)});H.surekli(AZ?null:()=>true);H.kirlet()}
+secenek($('#yon'),v=>{yon=v;sec(il)});secenek($('#tur'),v=>{tur=v;sec(il)});
+arama($('#ara'),{yer:'Search for your province',ad:'Search provinces',liste:()=>H.iller.map(i=>({a:i.n,b:say(T.k25.g[i.k])+' registered',v:i.k})),sec});
+{const L=[];for(let a=1;a<=N;a++)for(let b=1;b<=N;b++)if(a!==b)L.push([a,b,m('k25',a,b)]);L.sort((a,b)=>b[2]-a[2]);$('#yol').innerHTML=`<ul class="akis">${L.slice(0,15).map(([a,b,v])=>`<li><span>${H.il[a].n}</span><i style="width:${Math.max(18,v/L[0][2]*70)}px"></i><span>${H.il[b].n} <b>${say(v)}</b></span></li>`).join('')}</ul>`}
+{const a=D.neden[2024],T=D.nedenT;const NE={'Aileden birine bağlı taşınma':'Moving with a family member','Aile yanına ya da memlekete dönüş':'Returning to family or home province','Sağlık, bakım':'Health or care','Ev alınması':'Buying a home','Emeklilik':'Retirement','Tayin, iş değişikliği':'Job transfer or job change','Eğitim':'Education','İşe başlamak, iş bulmak':'Starting or finding a job','Medeni durum, aile':'Marital or family change','Daha iyi konut ve yaşam koşulları':'Better housing and living conditions'};$('#neA').textContent=`In 2024, ${say(T[2024])} people aged 6 and over moved from one province to another. Reasons given, as a share of everyone who moved:`;$('#ne').innerHTML=cubuklar(Object.entries(a).filter(([k])=>k!=='Diğer'&&k!=='Bilinmeyen').sort((x,y)=>y[1]-x[1]).map(([k,v])=>({a:NE[k]||k,v:v/T[2024]*100})),{yaz:v=>yuz(v)})+`<p style="margin-top:14px">Unknown or “other” reasons: ${yuz((a['Diğer']+a['Bilinmeyen'])/T[2024]*100)}. The reason that has grown most since 2018 is housing and living conditions: from ${yuz(D.neden[2018]['Daha iyi konut ve yaşam koşulları']/T[2018]*100)} to ${yuz(a['Daha iyi konut ve yaşam koşulları']/T[2024]*100)}.</p>`}
+tablo($('#t'),{sutun:[{b:'Province',v:i=>i.n},{b:'Registered',v:i=>T.k25.g[i.k],y:i=>say(T.k25.g[i.k]),sayi:1},{b:'Living away',v:i=>disi('k25',i.k),y:i=>yuz(disi('k25',i.k)*100),sayi:1},{b:'In 2008',v:i=>disi('k08',i.k),y:i=>yuz(disi('k08',i.k)*100),sayi:1},{b:'Residents',v:i=>T.k25.l[i.k],y:i=>say(T.k25.l[i.k]),sayi:1},{b:'From elsewhere',v:i=>gelen('k25',i.k),y:i=>yuz(gelen('k25',i.k)*100),sayi:1}],veri:()=>H.iller,sira:2,yon:-1,ilk:15,tikla:i=>{sec(i.k);scrollTo({top:0,behavior:AZ?'auto':'smooth'})}});
+$('#n').innerHTML=notlar([{b:'This is an outcome, not a flow',m:'The map does not show the year people set out, only where they are today. Someone registered in Sivas may have been born in İstanbul and never seen Sivas.'},{b:'Registration can change',m:'When a woman marries, her record moves to her husband’s family registry. People can also choose to transfer their record. So the registry province does not always show family origin; the birthplace option gives another angle.'},{b:'No one abroad',m:'The tables cover only people living in Turkey. Those who moved to Germany or other countries are not counted. The registry table also leaves out foreign nationals.'},{b:'New provinces',m:'Registry and birthplace follow today’s province boundaries. Batman, for example, became a province in 1990; people born there earlier are also counted under Batman.'}]);
+sec(null);const q=/^#il=(\d+)/.exec(location.hash);if(q&&H.il[q[1]])sec(+q[1]);
+</script></body></html>

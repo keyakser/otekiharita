@@ -1,0 +1,25 @@
+{
+ "ad": "A child’s room",
+ "baslik": "A child’s room",
+ "kisa": "The room",
+ "aciklama": "A room in watercolour. Choose an item and the homes that cannot afford it for their child fade. 2024 data on 13 needs.",
+ "metin": "In 23 of 100 homes with children, money does not stretch to a daily meal with meat, chicken or fish. In 11 there is no suitable place to study.",
+ "seo_baslik": "How many children in Turkey live in poverty?",
+ "seo_aciklama": "In 2024, 31.9% of children counted as poor. Books, toys, meat, holidays: how many homes cannot afford them?",
+ "cevap": "In 2024, 7,039,000 children in Turkey, 31.9% of all children, counted as poor. Of homes with a child aged 15 or under, 23.1% cannot afford a daily meal with meat, chicken or fish, 22.2% cannot afford a week’s holiday and 11.2% cannot provide a suitable place to study.",
+ "sorular": [
+  [
+   "What is the child poverty rate in Turkey?",
+   "31.9% in 2024: children in homes with less than 60 per cent of the country’s middle income."
+  ],
+  [
+   "How many homes have no place for a child to study?",
+   "In 2024, 11.2% of homes with children because of money and 10.3% for other reasons."
+  ],
+  [
+   "Are these figures available by province?",
+   "No. Item percentages exist only for the whole country; income and poverty for 26 regions."
+  ]
+ ],
+ "veri_donemi": "2024; regional income from the 2025 survey"
+}

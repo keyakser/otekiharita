@@ -1,0 +1,32 @@
+// Merdiven sahnesi (three.js): gece mavisi duvar, ahşap merdiven, asılı fener. Işık fenerden gelir.
+import*as T from'./three.module.min.js';
+const tuval=(w,h,f,renkli=true)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);if(renkli)t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t};
+const rs=t=>()=>{t=t+0x6D2B79F5|0;let x=Math.imul(t^t>>>15,1|t);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296};
+export const ARA=.62;const N=10,EG=-.1;// basamak aralığı, eğim
+export function sahneKur(cv,tel){
+ const g=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});g.shadowMap.enabled=true;g.shadowMap.type=T.PCFSoftShadowMap;g.toneMapping=T.ACESFilmicToneMapping;g.toneMappingExposure=1.15;
+ const s=new T.Scene,k=new T.PerspectiveCamera(24,1,.1,80);s.background=new T.Color('#101a40');s.add(new T.HemisphereLight('#b4bfea','#5a5a80',1.5));const ay=new T.DirectionalLight('#8fa6ff',.55);ay.position.set(-5,6,7);s.add(ay);
+ // duvar: sıva
+ const siva=tuval(1024,1024,(c,w)=>{c.fillStyle='#808080';c.fillRect(0,0,w,w);const r=rs(3);for(let i=0;i<2600;i++){const x=r()*w,y=r()*w,a=r()*3.1,l=20+r()*90;c.strokeStyle=r()>.5?`rgba(255,255,255,${.03+r()*.05})`:`rgba(0,0,0,${.03+r()*.05})`;c.lineWidth=2+r()*12;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+Math.cos(a)*l,y+Math.sin(a)*l,x+Math.cos(a+.6)*l*1.6,y+Math.sin(a+.6)*l*1.6);c.stroke()}for(let i=0;i<9000;i++){c.fillStyle=r()>.5?'#ffffff14':'#00000018';c.fillRect(r()*w,r()*w,2,2)}},false);siva.wrapS=siva.wrapT=T.MirroredRepeatWrapping;siva.repeat.set(6,4);
+ const duvar=new T.Mesh(new T.PlaneGeometry(40,24),new T.MeshStandardMaterial({color:'#4a5488',roughness:.95,bumpMap:siva,bumpScale:5}));duvar.receiveShadow=true;s.add(duvar);
+ const zem=new T.Mesh(new T.BoxGeometry(40,.4,6),new T.MeshStandardMaterial({color:'#8a5a3c',roughness:.75}));zem.position.set(0,-3.95,3);zem.receiveShadow=true;s.add(zem);const sup=new T.Mesh(new T.BoxGeometry(40,.42,.09),new T.MeshStandardMaterial({color:'#e8dcc0',roughness:.6}));sup.position.set(0,-3.54,.045);sup.receiveShadow=true;s.add(sup);
+ // ahşap
+ const ah=tuval(256,1024,(c,w,h)=>{c.fillStyle='#c98645';c.fillRect(0,0,w,h);const r=rs(8);for(let i=0;i<150;i++){const x=r()*w;c.strokeStyle=r()>.4?`rgba(92,48,14,${.08+r()*.28})`:`rgba(255,214,150,${.1+r()*.22})`;c.lineWidth=.6+r()*3;c.beginPath();c.moveTo(x,0);for(let y=0;y<=h;y+=64)c.lineTo(x+Math.sin(y*.006+i)*5+r()*2,y);c.stroke()}for(let i=0;i<5;i++){const x=r()*w,y=r()*h;for(let q=9;q>0;q--){c.strokeStyle=`rgba(80,38,10,${.35-q*.025})`;c.lineWidth=1.6;c.beginPath();c.ellipse(x,y,q*2,q*5,0,0,7);c.stroke()}}});
+ const M=new T.MeshStandardMaterial({map:ah,roughness:.62,bumpMap:ah,bumpScale:.6}),grup=new T.Group;s.add(grup);const yb=i=>(i-(N-1)/2)*ARA+.12,en=y=>.86-(y+3.2)*.03;
+ const boyR=7.35;for(const q of[-1,1]){const m=new T.Mesh(new T.BoxGeometry(.13,boyR,.2),M);const y0=.12;m.position.set(q*en(y0),y0,0);m.rotation.z=q*.03;m.castShadow=m.receiveShadow=true;grup.add(m)}
+ const ahY=ah.clone();ahY.rotation=Math.PI/2;ahY.center.set(.5,.5);const BM=[];for(let i=0;i<N;i++){const y=yb(i),w=en(y)*2+.26,mm=new T.MeshStandardMaterial({map:ah,roughness:.55,emissive:'#ff9d2e',emissiveIntensity:0});const m=new T.Mesh(new T.CylinderGeometry(.062,.062,w,20),mm);m.rotation.z=Math.PI/2;m.position.set(0,y,.02);m.castShadow=m.receiveShadow=true;grup.add(m);BM.push(mm);
+  for(const q of[-1,1]){const v=new T.Mesh(new T.CylinderGeometry(.022,.022,.02,12),new T.MeshStandardMaterial({color:'#d9b36a',metalness:.9,roughness:.35}));v.rotation.x=Math.PI/2;v.position.set(q*en(y),y+.0,.105);grup.add(v)}}
+ grup.rotation.x=EG;grup.position.z=.95;
+ // fener: kendi ışığında patlamasın diye maden parçalar ışıktan bağımsız
+ const mat=(a,b,c_)=>new T.MeshMatcapMaterial({matcap:tuval(128,128,(c)=>{const q=c.createRadialGradient(50,38,3,64,64,66);q.addColorStop(0,a);q.addColorStop(.45,b);q.addColorStop(1,c_);c.fillStyle=q;c.fillRect(0,0,128,128)})});
+ const F=new T.Group,met=mat('#ff6a4a','#c92f1c','#5e0f0a'),pir=mat('#ffe9a8','#d79a35','#5e3a10'),al=new T.MeshBasicMaterial({color:new T.Color('#ffd874').multiplyScalar(2.4)}),cam=new T.MeshBasicMaterial({color:'#ffc24a',transparent:true,opacity:.42,depthWrite:false});
+ const ek=(geo,m,x,y,z,gol)=>{const o=new T.Mesh(geo,m);o.position.set(x,y,z);o.castShadow=!!gol;F.add(o);return o},L=p=>new T.LatheGeometry(p.map(a=>new T.Vector2(...a)),40);
+ ek(new T.TorusGeometry(.15,.012,10,40,Math.PI),pir,0,-.2,0);ek(new T.TorusGeometry(.04,.014,10,24),pir,0,-.03,0).rotation.y=Math.PI/2;
+ ek(L([[0,-.2],[.05,-.2],[.06,-.24],[.13,-.27],[.155,-.31],[.13,-.32]]),met,0,0,0);ek(L([[.1,-.32],[.145,-.4],[.15,-.47],[.12,-.56],[.1,-.6]]),cam,0,0,0);ek(L([[.11,-.6],[.15,-.61],[.17,-.68],[.185,-.71],[.17,-.735],[0,-.735]]),met,0,0,0);for(const q of[-1,1])ek(new T.CylinderGeometry(.011,.011,.42,8),pir,q*.168,-.5,0);
+ const alev=ek(L([[0,-.6],[.034,-.56],[.042,-.52],[.026,-.45],[0,-.37]]),al,0,0,0);
+ const hale=tuval(256,256,(c,w)=>{const q=c.createRadialGradient(128,128,4,128,128,128);q.addColorStop(0,'rgba(255,205,110,.5)');q.addColorStop(.25,'rgba(255,180,70,.2)');q.addColorStop(1,'rgba(255,160,50,0)');c.fillStyle=q;c.fillRect(0,0,w,w)}),hl=new T.Sprite(new T.SpriteMaterial({map:hale,blending:T.AdditiveBlending,depthWrite:false,transparent:true}));hl.scale.setScalar(2.2);hl.position.set(0,-.48,.1);F.add(hl);
+ const isik=new T.PointLight('#ffb95a',13,0,1.55);isik.castShadow=true;isik.shadow.mapSize.setScalar(1024);isik.shadow.bias=-.004;isik.shadow.normalBias=.03;isik.shadow.radius=4;isik.position.set(0,-.48,.42);F.add(isik);const dol=new T.PointLight('#ffb95a',15,0,1.5);dol.position.set(0,-.48,1.3);F.add(dol);s.add(F);
+ let W=1,H=1;const z0=p=>.95+Math.sin(EG)*(yb(p))+.12;
+ return{boy(w,h,d,kay){W=w;H=h;g.setPixelRatio(d);g.setSize(w,h,false);k.aspect=w/h;const u=(7.7/2)/Math.tan(k.fov*Math.PI/360)+1;k.position.set(0,.1,u);k.lookAt(0,-.05,0);k.setViewOffset(w,h,-kay,0,w,h);k.updateProjectionMatrix()},
+  fener(p,sal,ti){const y=yb(p)*Math.cos(EG);F.position.set(0,y-.03,z0(p));F.rotation.z=sal;isik.intensity=13*(1+ti*.05);alev.scale.set(1+ti*.1,1+ti*.16,1);BM.forEach((m,i)=>m.emissiveIntensity=Math.max(0,1-Math.abs(i-p))*.32)},
+  nokta(p,x=0){const v=new T.Vector3(x,yb(p)*Math.cos(EG),z0(p)-.1).project(k);return[(v.x+1)/2*W,(1-v.y)/2*H]},enYari:p=>en(yb(p))+.13,ciz(){g.render(s,k)}}}

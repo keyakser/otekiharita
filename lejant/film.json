@@ -1,0 +1,49 @@
+{
+ "cip": 0,
+ "grup": [
+  {
+   "o": [
+    [
+     "kare",
+     "#242220",
+     [
+      "Kayıt yok",
+      "No records"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Klaketin rengi",
+    "Clapperboard color"
+   ],
+   "o": [
+    [
+     "<svg width=\"24\" height=\"20\" viewBox=\"0 0 24 20\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"10.500\" rx=\"1\" fill=\"#ff3b30\" stroke=\"#141414\"/><path d=\"M2.500 6.200L19.500 1.500L20.600 4.700L3.600 9Z\" fill=\"#f5f1ea\" stroke=\"#141414\"/><path d=\"M6 5.300L9.500 7.300M11 3.900L14.500 5.900M16 2.500L19 4.500\" stroke=\"#141414\" stroke-width=\"1.800\"/></svg>",
+     "",
+     [
+      "Türkiye filmi",
+      "Turkish film"
+     ]
+    ],
+    [
+     "<svg width=\"24\" height=\"20\" viewBox=\"0 0 24 20\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"10.500\" rx=\"1\" fill=\"#ffd23f\" stroke=\"#141414\"/><path d=\"M2.500 6.200L19.500 1.500L20.600 4.700L3.600 9Z\" fill=\"#f5f1ea\" stroke=\"#141414\"/><path d=\"M6 5.300L9.500 7.300M11 3.900L14.500 5.900M16 2.500L19 4.500\" stroke=\"#141414\" stroke-width=\"1.800\"/></svg>",
+     "",
+     [
+      "Yabancı yapım",
+      "Foreign production"
+     ]
+    ],
+    [
+     "<svg width=\"24\" height=\"20\" viewBox=\"0 0 24 20\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"10.500\" rx=\"1\" fill=\"#5cc8f5\" stroke=\"#141414\"/><path d=\"M2.500 6.200L19.500 1.500L20.600 4.700L3.600 9Z\" fill=\"#f5f1ea\" stroke=\"#141414\"/><path d=\"M6 5.300L9.500 7.300M11 3.900L14.500 5.900M16 2.500L19 4.500\" stroke=\"#141414\" stroke-width=\"1.800\"/></svg>",
+     "",
+     [
+      "Dizi",
+      "Series"
+     ]
+    ]
+   ]
+  }
+ ]
+}

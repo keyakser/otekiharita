@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+node_modules/
+yayin/
+site/
+ham/
+kimlik/
+venv/
+.wrangler/
+.dev.vars
+.env*
+araclar/out/
+araclar/ajan-onbellek.json
+araclar/kucuk-gorsel/

@@ -1,0 +1,68 @@
+{
+ "grup": [
+  {
+   "b": ["Daire","Circle"],
+   "ne": "#kip [data-v=\"hepsi\"][aria-pressed=true]",
+   "o": [
+    [
+     "boy",
+     "#d2887d",
+     ["Büyüdükçe deprem de büyük","Larger circle, larger earthquake"]
+    ]
+   ]
+  },
+  {
+   "b": ["Daire","Circle"],
+   "ne": "#kip [data-v=\"kayip\"][aria-pressed=true]",
+   "o": [
+    [
+     "boy",
+     "#d2887d",
+     ["Büyüdükçe can kaybı artar","Larger circle, more deaths"]
+    ]
+   ]
+  },
+  {
+   "b": ["Depremin büyüklüğü","Magnitude"],
+   "o": [
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"7\" fill=\"#d6a899\" stroke=\"#9c0f14\" stroke-width=\"0.8\"/></svg>",
+     "",
+     ["6’dan küçük","Below 6"]
+    ],
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"7\" fill=\"#d6a899\" stroke=\"#9c0f14\" stroke-width=\"2\"/></svg>",
+     "",
+     ["Kalın kenar: 6–6,9","Thick edge: 6–6.9"]
+    ],
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.5\" fill=\"#d2887d\" stroke=\"#9c0f14\" stroke-width=\"2\"/></svg>",
+     "",
+     ["Koyu: 7 ve üzeri","Darker: 7 or more"]
+    ],
+    [
+     "daire",
+     "#ffb400",
+     ["Yıllar oynarken yeni olan","New while the years play"],
+     "#7a2b00"
+    ]
+   ]
+  },
+  {
+   "b": ["Diri fay","Active fault"],
+   "ne": "#fay:checked",
+   "o": [
+    [
+     "ince",
+     "#3a1512",
+     ["Fay çizgisi","Fault line"]
+    ],
+    [
+     "cizgi",
+     "#3a1512",
+     ["Yılda 5 mm’den hızlı kayan","Slips over 5 mm a year"]
+    ]
+   ]
+  }
+ ]
+}

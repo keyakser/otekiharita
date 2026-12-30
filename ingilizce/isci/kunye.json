@@ -1,0 +1,21 @@
+{
+ "ad": "Deaths at work",
+ "baslik": "Deaths at work",
+ "kisa": "Work deaths",
+ "aciklama": "Workers in Turkey who died while working, by province and by year. İSİG Assembly and SGK (Social Security Institution) data side by side.",
+ "metin": "At least 2,105 workers died while working in 2025. By province, by year and by sector.",
+ "seo_baslik": "Workplace deaths in Turkey 2025: province map",
+ "seo_aciklama": "At least 2,105 workers died at work in 2025. By province, sector and cause, from İSİG and SGK data.",
+ "cevap": "According to the İSİG Council at least 2,105 workers died at work in 2025, 5.8 a day. Istanbul (277), İzmir (75) and Antalya (71) lead; construction and road work had 493.",
+ "sorular": [
+  [
+   "How many workers died at work in Turkey in 2025?",
+   "At least 2,105. This is the minimum the İSİG Council could establish."
+  ],
+  [
+   "What were the leading causes?",
+   "Traffic and shuttle accidents (466), then crushing and collapse (374)."
+  ]
+ ],
+ "veri_donemi": "2025"
+}

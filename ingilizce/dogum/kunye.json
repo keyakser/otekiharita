@@ -1,0 +1,21 @@
+{
+ "ad": "Since you were born",
+ "baslik": "Since you were born",
+ "kisa": "Birth year",
+ "aciklama": "Turn the wheel to your birth year and pick a province. The more it has warmed since then, the more the model of Turkey melts.",
+ "metin": "If you were born in 1984, Turkey has warmed 2.1 degrees since then. Turn to your birth year and watch your province melt.",
+ "seo_baslik": "How much has Turkey warmed since you were born?",
+ "seo_aciklama": "Pick your birth year and province to see the warming since then. 81 provinces, ERA5 data.",
+ "cevap": "For someone born in 1984, Turkey warmed 2.1°C between 1984–1993 and 2016–2025. Bayburt (2.9°) and Şırnak (2.8°) warmed most. Source: ERA5.",
+ "sorular": [
+  [
+   "Which province has warmed most since 1984?",
+   "Bayburt, by 2.9°C from the 1984–1993 average to the 2016–2025 average."
+  ],
+  [
+   "How is the warming calculated?",
+   "The average of the ten years starting with your birth year is compared with the 2016–2025 average."
+  ]
+ ],
+ "veri_donemi": "1950–2025"
+}

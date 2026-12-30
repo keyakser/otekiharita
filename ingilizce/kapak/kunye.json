@@ -1,0 +1,20 @@
+{
+ "ad": "The dam gate",
+ "baslik": "The dam gate",
+ "kisa": "Dam gate",
+ "aciklama": "Turn the wheel to close the gate: the valley fills and villages go under one by one. Open it and they come back.",
+ "metin": "The Ilısu Dam began filling in 2019. Turn the wheel to close the gate, then dive and wander through the lost villages.",
+ "seo_baslik": "Close the dam gate: how Turkish villages flooded",
+ "seo_aciklama": "Shut the gate and fill the valley: places lost under Ilısu, Atatürk, Keban and other reservoirs.",
+ "cevap": "The Ilısu Dam began filling in 2019. A 2008 expert committee report projected 199 affected settlements (83 wholly, 116 partly) and 54–55 thousand people displaced. In this model you can close the gate and see the order in which villages go under at Ilısu, Yusufeli, Atatürk, Keban and other dams.",
+ "sorular": [
+  [
+   "How many settlements did the Ilısu Dam affect?",
+   "A 2008 estimate, made before the dam, gave 199: 83 wholly and 116 partly. This model lists 82 places with a source."
+  ],
+  [
+   "Which reservoir covers old Hasankeyf?",
+   "The reservoir of the Ilısu Dam, which began filling in 2019."
+  ]
+ ]
+}

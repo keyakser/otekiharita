@@ -1,0 +1,21 @@
+{
+ "ad": "Village Institutes",
+ "baslik": "Village Institutes",
+ "kisa": "Village Institutes",
+ "aciklama": "Where did the 21 village institutes open, which provinces did they take students from, which writers came out of them, and what state are their buildings in today?",
+ "metin": "From 1940 to 1954, 17,341 teachers came out of 21 schools. Press a school to see which provinces’ village children it took.",
+ "seo_baslik": "Village Institutes of Turkey: map of 21 schools",
+ "seo_aciklama": "Where were the 21 Village Institutes, which provinces sent students, and what stands there now? 1940–1954.",
+ "cevap": "Turkey’s 21 Village Institutes trained village children as teachers. They produced 17,341 teachers: 1,398 women and 15,943 men. They were set up under Law 3803, passed in 1940.",
+ "sorular": [
+  [
+   "How many Village Institutes were there?",
+   "There were 21. The map shows where each one stood and which provinces sent students."
+  ],
+  [
+   "How many teachers did the Village Institutes train?",
+   "17,341 teachers: 1,398 women and 15,943 men."
+  ]
+ ],
+ "veri_donemi": "1936–1954"
+}

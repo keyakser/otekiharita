@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>You cut the cake</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gluten:wght@700;800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{color-scheme:light;--zemin:#fffaf0;--panel:#ffffff;--ton:#e3eefb;--yazi:#17294d;--ikincil:#4a5a7c;--cizgi:#c3d3ea;--vurgu:#c41e3a;--vurguYazi:#ffffff;--deniz:#8fb8e6;--baslik:Gluten,sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(40px,3.5vw,56px);line-height:.98;letter-spacing:-.01em}.ayrinti h2{font-size:31px}.ayrinti h3,.alt h3{font-size:21px}.buyuk{font-size:58px;color:var(--vurgu)}.ne{font-weight:600;font-size:20px;line-height:1.36;margin-top:8px}
+.goster{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;border:0;border-radius:10px;background:var(--vurgu);color:#fff;font:700 20px/1.2 Overpass,sans-serif;padding:5px 16px 2px}.goster:hover{background:#a3142d}
+.harita{display:block}.harita canvas{touch-action:pan-y;cursor:default}
+#sah{position:absolute;inset:0}
+.et{position:absolute;left:0;top:0;pointer-events:none;text-align:center;line-height:1;color:#3a1420;white-space:nowrap;will-change:transform}.et b{display:block;font:800 34px/1 Gluten,sans-serif}.et span{font-weight:700;font-size:15px}
+.et.dis{color:#17294d;background:#fff;border-radius:9px;padding:7px 10px 5px;box-shadow:0 1px 5px #0003}.et.dis b{font-size:26px}
+.kes{position:absolute;left:0;top:0;width:46px;height:46px;margin:-23px 0 0 -23px;padding:0;border:3px solid #fff;border-radius:50%;background:var(--vurgu);color:#fff;touch-action:none;cursor:grab;display:grid;place-items:center;box-shadow:0 2px 7px #0005;user-select:none;-webkit-user-select:none}.kes:active{cursor:grabbing;background:#8d1027}.kes[hidden]{display:none}
+#bh{position:absolute;right:14px;bottom:82px;width:min(330px,34%);padding:10px 12px 8px;z-index:2}#bh b{display:block;font-weight:700;margin-bottom:3px}.bhs{display:block;width:100%;height:auto;overflow:visible}.bhs path{stroke:#fff;stroke-width:8;stroke-linejoin:round}.bhs g{cursor:pointer}.bhs g:focus-visible{outline:3px solid var(--yazi)}.bhs g[data-j]:hover path{stroke:var(--yazi);stroke-width:22}.bhs .yok{fill:#d5d8de}
+.olc{display:flex;align-items:center;gap:8px;font-size:14px;margin-top:4px}.olc i{flex:1;height:9px}
+#ses{position:absolute;left:14px;top:14px;z-index:2;font-weight:600;max-width:min(400px,60%);pointer-events:none;font-size:16px}
+.karsi{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:3px 11px;align-items:center;margin-top:14px;font-variant-numeric:tabular-nums}.karsi>b{grid-row:span 2;font:800 19px/1 Gluten,sans-serif}.karsi i{height:13px;border-radius:0 4px 4px 0;background:var(--vurgu);display:block}.karsi i.s{background:#7ea9dc}.karsi span{font-size:15px;line-height:1.15;font-weight:600}
+#kek{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:26px 20px}#kek{align-items:start}#kek button{all:unset;display:block;width:100%;box-sizing:border-box;cursor:pointer;text-align:center;line-height:1.3;font-size:15px}#kek button:focus-visible{outline:3px solid var(--vurgu);outline-offset:4px}#kek svg{display:block;width:min(100%,150px);margin:0 auto 8px}#kek b{display:block;font:800 25px/1.1 Gluten,sans-serif;color:var(--vurgu)}#kek button:hover span{text-decoration:underline}
+@media(max-width:860px){.altlik{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;padding:10px 12px 4px}.altlik .zaman{box-shadow:none}.kimlik h1{font-size:43px}.harita{height:auto!important;overflow:visible;background:var(--zemin)}#sah{position:relative;inset:auto;height:clamp(350px,98vw,440px);overflow:hidden}#bh{position:relative;right:auto;bottom:auto;width:auto;padding:12px 18px 6px;box-shadow:none;border-radius:0;background:none}.et b{font-size:25px}.et span{font-size:14px}.et.dis{padding:5px 7px 3px}.et.dis b{font-size:21px}#ses{left:8px;top:8px;max-width:calc(100% - 16px);font-size:15px}.karsi{gap:3px 9px}}
+@media(min-width:861px) and (max-height:760px){.kimlik{padding-top:16px;gap:8px}.kimlik h1{font-size:36px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>You cut the cake</h1>
+  <p>A country’s income for one year is a cake, and five people are at the table. Drag the cuts and divide it the way you find fair.</p>
+  <button type="button" class="goster" id="gos">Now show the real one</button>
+  <div class="sec" id="mod" role="group" aria-label="Cut"><button type="button" data-v="ben" aria-pressed="true">My cut</button><button type="button" data-v="gercek" aria-pressed="false">The real cut</button></div>
+  <div id="ara"></div>
+ </div>
+ <div class="harita" id="h"><div id="sah"><div class="yuk">Bringing the cake…</div><div class="kutu" id="ses" hidden></div></div><div class="kutu" id="bh"><b id="bb"></b></div><div class="altlik"><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>26 regions, 26 cakes</h2><p id="kekAlt"></p><div id="kek"></div></section>
+<section class="alt ton" id="hep"><h2>All regions</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="pasta.js"></script></body></html>

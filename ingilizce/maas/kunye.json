@@ -1,0 +1,21 @@
+{
+ "ad": "Where can you afford to live?",
+ "baslik": "Where can you afford to live?",
+ "kisa": "Affordable",
+ "aciklama": "Enter your income and the water rises: provinces with rents over budget sink. The income needed to rent 50, 75 or 100 m² in 74 provinces.",
+ "metin": "As income falls, the water rises and provinces that are too expensive sink. On one minimum wage, no province stays above water for a 100 m² home. Enter your own income.",
+ "seo_baslik": "Where can you afford rent in Turkey?",
+ "seo_aciklama": "Enter your income and see which provinces go under. Income needed for 50, 75 and 100 m² in 74 provinces.",
+ "cevap": "To keep rent under a third of income, a 100 m² home needs TL 142,600 a month in Istanbul, TL 115,100 in Muğla and TL 33,400 in Ağrı. On two minimum wages, TL 56,151, such a home is affordable in 44 of 74 provinces. Rents are from Central Bank data for July–September 2026.",
+ "sorular": [
+  [
+   "What income do you need to rent a 100 m² home in Istanbul?",
+   "TL 142,600 a month, if rent is to stay under a third of income."
+  ],
+  [
+   "Which province needs the lowest income for rent?",
+   "Ağrı, at TL 33,400 a month for 100 m²."
+  ]
+ ],
+ "veri_donemi": "rents of July–September 2026"
+}

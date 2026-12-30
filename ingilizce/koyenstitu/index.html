@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Village Institutes</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@700;800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fffaf0;--zemin:#f4efe2;--ton:#e8e0cb;--yazi:#1f3a24;--ikincil:#52624f;--cizgi:#cfc6ac;--vurgu:#c23c26;--deniz:#bfd3d3;--baslik:"Rokkitt",serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(42px,3.8vw,60px);line-height:.95}.ank .ok{border-radius:2px;width:18px;height:13px}.olay{list-style:none;margin:0;padding:0;max-width:900px}.olay li{display:grid;grid-template-columns:190px 1fr;gap:4px 28px;padding:16px 0 14px;border-top:1.5px solid var(--cizgi)}.olay b{font:800 24px/1.15 var(--baslik)}.olay p{max-width:36em}.liste.cok{columns:3 300px;column-gap:44px}.liste.cok li{break-inside:avoid}@media(max-width:700px){.olay li{grid-template-columns:1fr}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Village Institutes</h1><p>From 1940 to 1954, 21 schools trained village children to be village teachers. Press a school to see which provinces it took students from.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Type"></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading the map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>How much did it grow in ten years?</h2><p id="yiAlt"></p><div id="yi"></div></section>
+<section class="alt ton" id="donum"><h2>Turning points</h2><p id="doAlt"></p><div id="do"></div></section>
+<section class="alt" id="yazarlar"><h2>Writers from the village</h2><p id="yaAlt"></p><div id="ya"></div></section>
+<section class="alt ton" id="hep"><h2>All records</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="koyenstitu.js"></script></body></html>

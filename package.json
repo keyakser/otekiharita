@@ -1,0 +1,8 @@
+{
+ "name": "oteki-harita",
+ "private": true,
+ "type": "commonjs",
+ "devDependencies": {
+  "playwright-core": "1.66.1"
+ }
+}

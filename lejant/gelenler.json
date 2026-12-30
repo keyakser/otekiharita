@@ -1,0 +1,21 @@
+{
+ "grup": [
+  {"b": ["Oklar", "Arrows"], "ne": "#mod [data-v=\"yil\"][aria-pressed=true]", "o": [
+    ["kalin", "currentColor", ["Kalınlık: yılda gelen kişi", "Width: people arriving per year"]],
+    ["<svg width=\"28\" height=\"14\" viewBox=\"0 0 28 14\"><path d=\"M2 7H26\" stroke=\"currentColor\" stroke-width=\"5\" opacity=\".55\" stroke-linecap=\"round\"/><circle cx=\"8\" cy=\"7\" r=\"2.7\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"20\" cy=\"7\" r=\"2.7\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>", "", ["Noktalar geliş yönüne akar", "Dots flow toward Turkey"]]
+  ]},
+  {"b": ["Ülkeler", "Countries"], "ne": "#mod [data-v=\"yil\"][aria-pressed=true]", "o": [
+    ["kare", "#7a4350", ["O yıl göç gelen", "Source that year"]],
+    ["kare", "#fdeee6", ["Türkiye", "Turkey"]],
+    ["yok", "", ["Adın yanında: gelen kişi", "Beside the name: people who came"]]
+  ]},
+  {"ne": "#mod [data-v=\"bug\"][aria-pressed=true]", "o": [
+    ["yok", "", ["Renk basamakları: bin, 10 bin, 40 bin, 120 bin, 300 bin", "Color steps: 1,000, 10,000, 40,000, 120,000, 300,000"]]
+  ]},
+  {"b": ["Ülkeler", "Countries"], "ne": "#mod [data-v=\"bug\"][aria-pressed=true]", "o": [
+    ["kare", "#3a2136", ["Ayrı sayı yok", "No separate figure"]],
+    ["kare", "#fdeee6", ["Türkiye", "Turkey"]],
+    ["yok", "", ["Adın yanında: kişi (5 bin ve üzeri)", "Beside the name: people (5,000 or more)"]]
+  ]}
+ ]
+}

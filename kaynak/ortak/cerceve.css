@@ -1,0 +1,23 @@
+/* Ekranı kaplayan iki haritanın çerçevesi (Eski Adı, Altıgen İstanbul): menü + harita + sayfanın yazısını gösteren panel. kur.py cerceve() */
+.cerceve *{box-sizing:border-box}
+.cerceve{margin:0;font-family:"Overpass",system-ui,sans-serif}
+.cerceve .hs-serit{flex:none}.cerceve .hs-serit[hidden]{display:none}
+.hs-metin{flex:none;align-self:center;height:32px;padding:2px 13px 0;border:1px solid #51607d;border-radius:7px;background:none;color:#fff;font:600 15px/1 Overpass,system-ui,sans-serif;cursor:pointer}.hs-metin:hover{background:#1c2940}.hs-metin:focus-visible{outline:2px solid #ff7a1a}.hs-metin .kisa{display:none}
+#hs-oku{--zemin:#fff;--yazi:#14181f;--ikincil:#454d55;--cizgi:#d0d6de;--line:#d0d6de;--ton:#f2f5f8;background:#fff;color:#14181f;font-size:17px;line-height:1.55}
+#hs-oku main{padding:26px 34px 34px}#hs-oku h1{margin:0 56px 20px 0;font-size:clamp(28px,3vw,36px);line-height:1.12;font-weight:800;text-wrap:balance}#hs-oku h2{margin:34px 0 8px;font-size:23px;line-height:1.25}#hs-oku h3{margin:20px 0 4px;font-size:18px;line-height:1.3}#hs-oku p{margin:0 0 12px}
+#hs-oku a{color:#0b4aa2}#hs-oku .cevap{padding:0;border:0}#hs-oku .cv{display:block}#hs-oku .cv h2{margin-top:0}
+#hs-oku .tab{overflow-x:auto;margin:10px 0 18px}#hs-oku table{border-collapse:collapse;width:100%;font-size:16px}#hs-oku th,#hs-oku td{text-align:start;padding:8px 14px 6px 0;border-bottom:1px solid #d0d6de;vertical-align:top}#hs-oku .hs-alt{padding:22px 34px 34px;border-top:1px solid #d0d6de}
+#hs-oku .kapa{display:none}
+@media(scripting:enabled){
+ .cerceve,html:has(>.cerceve){height:100%;overflow:hidden;background:#0b1220}.cerceve{display:flex;flex-direction:column;height:100vh;height:100dvh}
+ .cerceve iframe{flex:1;width:100%;border:0;display:block;min-height:0}
+ #hs-oku{position:fixed;z-index:80;inset:0 0 0 auto;width:min(760px,100%);overflow:auto;overscroll-behavior:contain;box-shadow:-18px 0 50px #0009}#hs-oku:not(.acik){display:none}
+ #hs-oku .kapa{display:grid;place-items:center;position:sticky;float:right;top:10px;margin:10px 12px 0 0;z-index:2;width:46px;height:46px;padding:0;border:1px solid #aeb7c3;border-radius:8px;background:#fff;color:#14181f;font:400 30px/1 Overpass,system-ui,sans-serif;cursor:pointer}#hs-oku .kapa:hover{background:#eef1f5}#hs-oku :focus-visible{outline:3px solid #0b4aa2;outline-offset:2px}
+ #hs-oku .mb-son{border-radius:0}
+}
+@media(scripting:none){.cerceve iframe,.cerceve .hs-metin{display:none}#hs-oku{max-width:900px;margin:auto}}
+@media(max-width:860px){#hs-oku main{padding:22px 18px 26px}#hs-oku .hs-alt{padding:0 16px 28px;border:0}.hs-metin{height:44px;border:0;padding:3px 9px 0}.hs-metin .kisa{display:inline}.hs-metin span:first-child{display:none}}
+@media(max-width:380px){.hs-metin{padding-inline:5px}}
+@media(max-width:480px){.cerceve .hs-bas{gap:0;padding-inline:12px 0}.cerceve .hs-serit .hs-hesap{width:36px}.cerceve .hs-serit .hs-dil,.hs-metin{padding-inline:6px}.cerceve .hs-ac{padding-inline:6px;gap:6px}}
+@media(max-width:380px){.cerceve .hs-ac svg{display:none}}
+@media(max-width:350px){.cerceve .hs-serit .hs-hesap{display:none}}

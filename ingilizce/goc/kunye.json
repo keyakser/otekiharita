@@ -1,0 +1,21 @@
+{
+ "ad": "Internal migration map",
+ "baslik": "Internal migration",
+ "kisa": "Migration",
+ "aciklama": "Who is from where, and where do they live? Population movement among Turkey’s 81 provinces, with 2025 TÜİK data.",
+ "metin": "In Turkey, 45 of every 100 people live outside the province where their family is registered. Pick a home province and see who went where.",
+ "seo_baslik": "Internal migration map of Turkey by province",
+ "seo_aciklama": "Where do people from each Turkish province live? 37.6 million live outside their registered province (TurkStat 2025).",
+ "cevap": "According to TurkStat 2025, 37.6 million people live outside the province where they are registered, 45 in every 100. The share is 86% for Ardahan and 78% for Bayburt. The largest route is Sivas to Istanbul: 758,939 people.",
+ "sorular": [
+  [
+   "Which out-of-province group is largest in Istanbul?",
+   "People registered in Sivas: 758,939 of them live in Istanbul."
+  ],
+  [
+   "Which province has the highest share of its people living elsewhere?",
+   "Ardahan. 86% of the people registered there live in another province."
+  ]
+ ],
+ "veri_donemi": "2025"
+}

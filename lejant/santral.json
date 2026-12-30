@@ -1,0 +1,8 @@
+{
+ "leg": ["İşaret","Marker"],
+ "cip": ["Enerji kaynağı","Energy source"],
+ "grup": [
+  {"ne":"#kip [data-v=\"var\"][aria-pressed=true]","o":[
+   ["nokta","#5fe3cd",["Küçük rüzgâr ve su santralleri nokta","Small wind and hydro plants are dots"]]]}
+ ]
+}

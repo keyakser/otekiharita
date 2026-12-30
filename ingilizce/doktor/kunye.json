@@ -1,0 +1,21 @@
+{
+ "ad": "How many people per doctor?",
+ "baslik": "How many people per doctor?",
+ "kisa": "Doctors",
+ "aciklama": "How many people per doctor, nurse and dentist in 81 provinces? Hospital and intensive care beds, year by year from 2007 to 2024.",
+ "metin": "In Ankara there are 219 people per doctor, in Şırnak 833. Tap your province and see how it has changed since 2007.",
+ "seo_baslik": "Doctors per capita in Turkey: province map",
+ "seo_aciklama": "387 people per doctor in 2024: 219 in Ankara, 833 in Şırnak. Nurses, dentists and beds, 2007–2024.",
+ "cevap": "In 2024 there were 387 people per doctor in Turkey: 219 in Ankara and 833 in Şırnak. Doctors rose from 108,402 in 2007 to 232,315 in 2025. Sources: TurkStat, Ministry of Health.",
+ "sorular": [
+  [
+   "Which province has the most people per doctor?",
+   "Şırnak, with 833 people per doctor in 2024."
+  ],
+  [
+   "How many doctors are there in Turkey?",
+   "232,315 in 2025, up from 108,402 in 2007."
+  ]
+ ],
+ "veri_donemi": "2007–2025; province figures 2024"
+}

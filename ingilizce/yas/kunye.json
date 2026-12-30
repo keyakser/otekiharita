@@ -1,0 +1,21 @@
+{
+ "ad": "How many children, how many elderly?",
+ "baslik": "How many children, how many elderly?",
+ "kisa": "Young, old",
+ "aciklama": "Share of children and elderly, median age, children per woman, births and deaths in 81 provinces. A year-by-year map from 1935 to 2025.",
+ "metin": "In Sinop there are 148 elderly people for every 100 children, in Şanlıurfa 12. In 2025 the elderly outnumber children in 20 provinces.",
+ "seo_baslik": "Turkey age map: elderly and children by province",
+ "seo_aciklama": "Sinop is the oldest province; Şırnak and Şanlıurfa the youngest. Median age, births and deaths, 1935–2025.",
+ "cevap": "In 2025 there were 55 older people per 100 children, and in 20 provinces older people outnumber children: 148 in Sinop, 12 in Şırnak. Births fell from 1,351,088 in 2014 to 895,374 in 2025. Source: TurkStat.",
+ "sorular": [
+  [
+   "Which is Turkey’s oldest province?",
+   "Sinop, with 148 older people for every 100 children in 2025."
+  ],
+  [
+   "How much have births fallen in Turkey?",
+   "From 1,351,088 in 2014 to 895,374 in 2025, a drop of 34%."
+  ]
+ ],
+ "veri_donemi": "1935–2025"
+}

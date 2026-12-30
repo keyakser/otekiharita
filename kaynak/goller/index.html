@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Kuruyan göller</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff;--zemin:#fdeeea;--ton:#f8dcd5;--yazi:#2b1512;--ikincil:#74504a;--cizgi:#ecc6bd;--vurgu:#1f86b0;--deniz:#c3dfe6;--baslik:Gloock,serif;--baslikKalin:400}
+.kimlik h1{font-size:clamp(42px,4.1vw,62px);letter-spacing:-.01em;line-height:1}.ayrinti h2{font-size:34px}.ayrinti h3,.alt h3{font-size:21px}.buyuk{font-size:58px}.oncesi{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 14px}.oncesi div{display:grid;gap:1px;padding:10px 14px;border-radius:8px;background:#f3d3cb}.oncesi div+div{background:#cfe6ee}.oncesi span,.oncesi small{font-size:15px;color:var(--ikincil)}.oncesi b{font:400 30px/1.1 var(--baslik);white-space:nowrap}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Kuruyan göller</h1><p>1984’ten bugüne, yıl yıl uydudan. Bir göle basın, zamanı oynatın, suyun çekilişini görün.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Durum"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>Yıl yıl çekilen su</h2><p id="siAlt"></p><div id="si"></div></section>
+<section class="alt ton" id="hep"><h2>Bütün göller</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="goller.js"></script></body></html>

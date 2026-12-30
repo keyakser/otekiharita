@@ -1,0 +1,21 @@
+{
+ "ad": "Forest fire map",
+ "baslik": "Forest fires",
+ "kisa": "Forest fires",
+ "aciklama": "Where Turkey burned, year by year: satellite records since 2000, official figures since 1937, 102 large fires.",
+ "metin": "In 2021, 139,503 hectares of forest burned, the most since 1945. Move through the years and see where.",
+ "seo_baslik": "Turkey wildfire map, 2000–2025",
+ "seo_aciklama": "81,473 hectares of forest burned in 2025. Burned areas year by year, major fires and causes, from official and satellite data.",
+ "cevap": "The General Directorate of Forestry recorded 3,224 forest fires and 81,473 hectares of forest burned in 2025. Satellites saw 162,188 hectares burned including fields and pasture.",
+ "sorular": [
+  [
+   "How many forest fires did Turkey have in 2025?",
+   "3,224 fires, which burned 81,473 hectares of forest (General Directorate of Forestry)."
+  ],
+  [
+   "What was the largest fire of 2025?",
+   "In these records, the Seferihisar–Menderes fire in İzmir, with 9,979 hectares."
+  ]
+ ],
+ "veri_donemi": "2000–2025; official record from 1937"
+}

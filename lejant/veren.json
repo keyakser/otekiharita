@@ -1,0 +1,76 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Damlalar",
+    "Drops"
+   ],
+   "o": [
+    [
+     "daire",
+     "#ff8b26",
+     [
+      "Toplanan vergi",
+      "Tax collected"
+     ]
+    ],
+    [
+     "daire",
+     "#74ead8",
+     [
+      "İlde yazılan harcama",
+      "Spending recorded in the province"
+     ]
+    ],
+    [
+     "halka",
+     "#ff8b26",
+     [
+      "İlde toplanan verginin büyüklüğü",
+      "Size of tax collected there"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Havuz",
+    "Pool"
+   ],
+   "o": [
+    [
+     "daire",
+     "#f4e6c2",
+     [
+      "Öbür gelirler ve borç",
+      "Other income and borrowing"
+     ]
+    ],
+    [
+     "daire",
+     "#d98cb3",
+     [
+      "Faiz",
+      "Interest"
+     ]
+    ],
+    [
+     "daire",
+     "#a9c4e6",
+     [
+      "Karşılıksız aktarımlar",
+      "Transfers"
+     ]
+    ],
+    [
+     "daire",
+     "#8fa9a6",
+     [
+      "Öbür merkez ödemeleri",
+      "Other central payments"
+     ]
+    ]
+   ]
+  }
+ ]
+}

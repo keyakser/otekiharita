@@ -1,0 +1,10 @@
+{
+ "cip": ["Peynirin türü","Type of cheese"],
+ "grup": [
+  {"b":["İşaretin görünüşü","How marks look"],"o":[
+   ["<svg width=\"20\" height=\"18\" viewBox=\"0 0 20 18\"><path d=\"M8 10L13.7 8.5A6 6 0 1 1 10.5 4.6Z\" fill=\"#fffdf2\" stroke=\"#8b8f3a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"15.5\" cy=\"3.5\" r=\"2.8\" fill=\"#17301a\" stroke=\"#fff\"/></svg>","",["Köşesi noktalı: coğrafi işaretli","Dark dot: geographical indication"]],
+   ["<svg width=\"18\" height=\"18\" viewBox=\"0 0 18 18\" opacity=\".55\"><path d=\"M8 10L13.7 8.5A6 6 0 1 1 10.5 4.6Z\" fill=\"#fffdf2\" stroke=\"#8b8f3a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg>","",["Soluk: yalnız adı ve yöresi biliniyor","Faded: only name and area known"]]]},
+  {"b":["İldeki peynir sayısı","Cheeses in the province"],"o":[
+   ["kare","#fbfdf6",["Kayıt yok","None"]],["kare","#eef6de",["1–2","1–2"]],["kare","#dfeec6",["3–5","3–5"]],["kare","#cde3ab",["6–9","6–9"]],["kare","#b7d58c",["10 ve üstü","10 or more"]]]}
+ ]
+}

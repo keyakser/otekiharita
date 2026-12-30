@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Grab a shovel</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Rowdies:wght@700&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#f3e3cb;--panel:#fff8ec;--ton:#e9d0ab;--yazi:#2b1608;--ikincil:#644527;--cizgi:#d8b98d;--vurgu:#9c3f1c;--deniz:#c98f5a;--baslik:Rowdies,sans-serif;--baslikKalin:700}
+.kimlik h1{line-height:1.02}.buyuk{font-size:40px;line-height:1.04}.ayrinti h2{font-size:29px}
+.harita canvas+canvas{pointer-events:none}
+#kesit{position:absolute;right:14px;top:172px;bottom:14px;width:226px;max-height:620px;z-index:3;display:grid;grid-template-rows:repeat(11,minmax(0,1fr)) minmax(0,.7fr);border-radius:9px;overflow:hidden;box-shadow:0 1px 6px #0004}
+#kesit canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:auto;cursor:auto}
+#kesit button{position:relative;border:0;background:none;padding:2px 8px 0 12px;display:grid;grid-template-columns:minmax(0,1fr) 38px;grid-template-rows:auto auto;align-content:center;column-gap:4px;text-align:start;line-height:1.12;font-size:15px;font-weight:700;color:#fff8ec;min-height:0}
+#kesit button small{font-size:14px;font-weight:500;grid-column:1;white-space:nowrap}#kesit button img{grid-area:1/2/3/3;width:38px;height:38px;align-self:center;opacity:0;transform:scale(.4);transition:transform .35s cubic-bezier(.3,1.6,.6,1),opacity .2s}#kesit button.var img{opacity:1;transform:none}
+#kesit button.acik{color:#2b1608}#kesit button:hover{background:#ffffff26}#kesit button[aria-current=true]{background:#ffffff38}#kesit button:focus-visible{outline-offset:-3px}
+#kesit button{z-index:1}#kesit .kaya{position:relative;align-self:center;padding:2px 12px 0;font-size:14px;font-weight:700;color:#2b1608}
+#derin{position:absolute;z-index:0;opacity:.85;left:-2px;right:0;top:0;height:0;border-top:3px solid #fff8ec;pointer-events:none;will-change:transform}#derin::before{content:"";position:absolute;left:0;top:-9px;border:8px solid transparent;border-left-color:#fff8ec}
+#ust{position:absolute;left:14px;top:14px;z-index:3;display:grid;gap:8px;justify-items:start;max-width:min(430px,calc(100% - 90px));pointer-events:none}#ust>*{pointer-events:auto}#dur{font-weight:700;font-size:16px;padding:11px 15px 8px;pointer-events:none}
+#bul{display:grid;grid-template-columns:62px minmax(0,1fr);gap:0 12px;align-items:center;pointer-events:none}#bul img{width:62px;height:62px;grid-row:1/4}#bul b{font:700 19px/1.15 var(--baslik)}#bul span{line-height:1.3}
+#alt2{position:absolute;left:14px;right:254px;bottom:14px;z-index:3;display:flex;gap:8px;flex-wrap:wrap;align-items:end}#alt2 .btn{min-height:46px;border:0;border-radius:9px;background:var(--panel);font-weight:700;padding:3px 16px 0;box-shadow:0 1px 6px #0003}#alt2 .btn.ana{background:var(--vurgu);color:#fff}#alt2 .btn:hover{filter:brightness(1.05)}#z{flex:1 1 380px;display:flex}#z .zaman{flex:1}#z output{font-size:20px;min-width:9.6em}
+#perde{position:absolute;inset:0;background:#8a5a34;opacity:0;pointer-events:none;z-index:2;transition:opacity .28s}
+.kat{list-style:none;margin:10px 0 0;padding:0}.kat li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:0 12px;padding:10px 0;border-top:1px solid var(--cizgi)}.kat img{width:58px;height:58px}.kat h3{margin:0;font-size:18px}.kat h3 small{font:500 15px Overpass,sans-serif;color:var(--ikincil)}.kat .yer{font-weight:700}.kat p+p{margin-top:4px!important}.kat .kay{margin-top:4px}.kat .kay span{margin:0 7px}
+.kat li.bos{padding:7px 0;color:var(--ikincil)}.kat li.bos h3{font-family:Overpass,sans-serif;font-size:16px;font-weight:600}
+@media(max-width:860px){.harita{height:min(74svh,600px)}#kesit{right:6px;top:60px;bottom:6px;width:112px}#t td:nth-child(3){min-width:230px}.kazi .yakin{display:none}.harita.kazi #kesit{top:8px}#kesit button{font-size:14px;grid-template-columns:minmax(0,1fr) 26px;padding:2px 3px 0 8px;line-height:1.05}#kesit button small{display:none}#kesit button img{width:26px;height:26px;grid-area:1/2}#kesit .kaya{padding:2px 8px 0}#ust{left:8px;top:8px;max-width:calc(100% - 128px)}#dur{font-size:14.5px;padding:8px 11px 6px}#bul{grid-template-columns:44px minmax(0,1fr)}#bul img{width:44px;height:44px}#bul b{font-size:16.5px}#alt2{left:6px;right:124px;bottom:6px;gap:6px}#alt2 .btn{padding:3px 11px 0;font-size:15px}#z{flex-basis:100%}#z .zaman{flex-basis:100%;flex-wrap:wrap;gap:4px 10px;padding:6px 10px 2px 6px}#z output{order:-1;flex-basis:100%;font-size:16px;padding-left:4px;min-width:0}#z .ray{height:30px;padding-top:4px}#z .oynat{width:40px;height:36px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Grab a shovel</h1>
+  <p>Click a place on the map and drag the shovel through the soil. The deeper you dig, the further back you go.</p>
+  <div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="View"><button data-v="ulke" aria-pressed="true">Whole country</button><button data-v="kaz" aria-pressed="false">Dig</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Preparing the soil…</div><div id="perde"></div><div id="ust"><div class="kutu" id="dur" role="status"></div><div class="kutu" id="bul" hidden></div></div><div id="kesit" role="group" aria-label="Cross-section of the soil, periods from top to bottom"></div><div id="alt2"><button type="button" class="btn ana" id="in" hidden>Down one period</button><button type="button" class="btn" id="dip" hidden>Dig to the bottom</button><button type="button" class="btn" id="don" hidden>Back to the map</button><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>All sites</h2><p>991 sites with known periods. Click a name to dig there.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar"><li><a href="https://kvmgm.ktb.gov.tr/">Ministry of Culture and Tourism of Turkey</a>: excavation lists and archaeological sites.</li><li><a href="https://www.wikidata.org/">Wikidata</a> (CC0) and <a href="https://tr.wikipedia.org/">Turkish Wikipedia</a> (CC BY-SA 4.0): location, civilization, dates. Texts were rewritten.</li><li><a href="https://tr.wikipedia.org/wiki/Anadolu_tarihi_kronolojisi">Chronology of Anatolian history</a> (Turkish Wikipedia): start and end of the periods.</li><li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL): location of some sites.</li><li>Province boundaries: geoBoundaries (CC BY 4.0). Rendering: three.js (MIT).</li></ul><p class="kay">Detailed cards for the sites are on the <a href="../kazi/">excavations map</a>.</p></section>
+</main>
+<script type="module" src="kurek.js"></script>
+</body></html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>İş cinayetleri haritası</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#ffd02b;--panel:#fffdf4;--ton:#f6c212;--yazi:#15140f;--ikincil:#4a431f;--cizgi:#c99c0a;--vurgu:#15140f;--deniz:#f3bd08;--baslik:"Big Shoulders Display",sans-serif;--baslikKalin:900}
+h1,h2{letter-spacing:-.005em}.kimlik h1{font-size:clamp(46px,4.4vw,68px);line-height:.94}.ayrinti h2{font-size:38px}.ayrinti h3,.alt h3{font-size:24px;font-weight:800}.alt h2{font-size:clamp(40px,4.4vw,64px)}.buyuk{font-size:72px;line-height:.9}.ikili .buyuk{font-size:54px}
+.zaman{--cizgi:#e2d9ad}.kutu,.ipucu,.sonuc,.yakin{--ikincil:#5a5437;--cizgi:#e2d9ad;--ton:#f6eec9}
+.sec button[aria-pressed=true]{color:var(--zemin)}
+.nok{display:flex;gap:9px;align-items:center}.nok i{width:8px;height:8px;border-radius:50%;background:#15140f}
+.ramp{display:flex;height:10px;border-radius:2px;overflow:hidden;margin:7px 0 4px;width:220px}.ramp i{flex:1}.uc{display:flex;justify-content:space-between;font-size:13.5px}
+.cg text{font:700 15px Overpass;fill:var(--yazi)}.cg .y{font-weight:400;font-size:14px}
+.uclu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:30px 48px}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>İş cinayetleri haritası</h1><p>Türkiye’de çalışırken ölen işçiler, il il ve yıl yıl.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Görünüm"><button data-v="nokta" aria-pressed="true">Her nokta bir işçi</button><button data-v="oran" aria-pressed="false">Ölüm oranı</button><button data-v="olay" aria-pressed="false">Toplu ölümler</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>İki sayım, iki sonuç</h2><p id="ikiAlt"></p><div id="iki"></div></section>
+<section class="alt ton"><h2 id="kimB"></h2><p>İSİG Meclisi’nin yıllık raporundan. Son listedeki gruplar örtüşür: bir kişi hem kadın hem göçmen olabilir.</p><div class="uclu" id="kim"></div></section>
+<section class="alt"><h2>Bütün iller</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Toplu ölümler</h2><p>En çok işçinin aynı anda öldüğü olaylardan kaynağı bulunanlar. Liste eksiksiz değildir.</p><div id="o"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="isci.js"></script></body></html>

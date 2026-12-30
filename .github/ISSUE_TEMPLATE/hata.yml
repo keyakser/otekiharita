@@ -1,0 +1,19 @@
+name: Teknik hata / Bug
+description: Sayfa açılmıyor, bozuk görünüyor ya da bir düğme çalışmıyor.
+labels: [hata]
+body:
+  - type: input
+    id: adres
+    attributes:
+      label: Sayfanın adresi / Page address
+    validations: {required: true}
+  - type: textarea
+    id: ne
+    attributes:
+      label: Ne yaptınız, ne oldu? / What did you do and what happened?
+    validations: {required: true}
+  - type: input
+    id: cihaz
+    attributes:
+      label: Cihaz ve tarayıcı / Device and browser
+      placeholder: iPhone, Safari

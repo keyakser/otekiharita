@@ -1,0 +1,25 @@
+{
+ "ad": "Eski Adı: old names of places in Turkey",
+ "baslik": "Eski Adı",
+ "kisa": "Eski Adı",
+ "aciklama": "A map of 19,501 places in Turkey whose names were changed: villages, towns, mountains, rivers and islands. Old name, new name, language and source.",
+ "metin": "“Eski Adı” means “old name”. What was your village called before? 19,501 villages, towns, mountains, rivers and islands in Turkey whose names were changed, with the language of the old name.",
+ "seo_baslik": "Map of renamed villages and places in Turkey",
+ "seo_aciklama": "19,501 renamed villages, towns, mountains and rivers in Turkey on one map: old name, new name, language and source.",
+ "cevap": "This map records 19,501 places in Turkey whose names were changed: villages, towns, mountains and rivers. For 3,204 of them a source states the language of the old name; for the rest the language is an estimate by an AI language model. Sources include Wikipedia (December 2026 dumps), OpenStreetMap, GeoNames and the official “Köylerimiz” village lists (1968, 1981).",
+ "sorular": [
+  [
+   "How many places in Turkey were renamed?",
+   "The map has 19,501 records, but the list is not complete. Academic studies report about 12,200 renamed villages and around 28,000 names once mountains, streams and streets are included."
+  ],
+  [
+   "Which languages were the old names in?",
+   "The records include 7,641 Turkish, 4,097 Kurdish, 3,125 Armenian and 2,687 Greek names. Most of these language labels are estimates and no linguist has checked them."
+  ],
+  [
+   "How do I find the old name of a village?",
+   "Type its present or old name in the search box on the map. The province lists, in Turkish, can be searched too."
+  ]
+ ],
+ "veri_donemi": "Wikipedia dumps, December 2026"
+}

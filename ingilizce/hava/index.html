@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The air we breathe</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff;--zemin:#f3ede1;--ton:#e6dccb;--yazi:#22190f;--ikincil:#63543f;--cizgi:#d5c7b0;--vurgu:#a9501f;--deniz:#d3dde0;--baslik:Syne,sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(28px,2.32vw,38px);letter-spacing:-.03em;line-height:1.02}.ayrinti h2{font-size:32px}.olcum{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:10px;margin:8px 0 12px}.olcum b{font:800 54px/1 var(--baslik);letter-spacing:-.03em}.olcum span{font-size:16px;line-height:1.3}.ay12{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;align-items:end;margin-top:10px}.ay12 div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px}.ay12 b{font-size:13px;font-weight:700}.ay12 i{display:block;width:100%;border-radius:3px 3px 0 0}.ay12 span{font-size:14px;color:var(--ikincil)}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>The air we breathe</h1><p>How polluted is your city’s air, and how has it changed over the years? Select a city or a monitoring station.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Pollutant"><button data-v="pm10" aria-pressed="true">PM10: dust, soot</button><button data-v="pm25" aria-pressed="false">PM2.5: finest particles</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>What changed in ten years?</h2><p id="yiAlt"></p><div id="yi"></div></section>
+<section class="alt ton" id="hep"><h2>All stations</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="hava.js"></script></body></html>

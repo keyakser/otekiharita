@@ -1,0 +1,76 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Pasta",
+    "The cake"
+   ],
+   "o": [
+    [
+     "yok",
+     "",
+     [
+      "Dilim: bir kişinin gelir payı",
+      "Slice: one person’s share of income"
+     ]
+    ],
+    [
+     "yok",
+     "",
+     [
+      "1. kişi en düşük, 5. kişi en yüksek gelirli beşte bir",
+      "Person 1 lowest, person 5 highest income fifth"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Kesik",
+    "Cut"
+   ],
+   "ne": "#mod [data-v=ben][aria-pressed=true]",
+   "o": [
+    [
+     "daire",
+     "#c41e3a",
+     [
+      "Sürüklenen kesik",
+      "Cut you can drag"
+     ],
+     "#ffffff"
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Küçük harita",
+    "Small map"
+   ],
+   "o": [
+    [
+     "rampa",
+     [
+      "#fff0d2",
+      "#ffc7a6",
+      "#f0776f",
+      "#c9243f",
+      "#6f0b24"
+     ],
+     [
+      "5. kişinin payı %36|%54",
+      "Person 5’s share 36%|54%"
+     ]
+    ],
+    [
+     "kare",
+     "#d5d8de",
+     [
+      "Veri yok",
+      "No data"
+     ]
+    ]
+   ]
+  }
+ ]
+}

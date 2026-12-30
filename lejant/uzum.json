@@ -1,0 +1,15 @@
+{
+ "leg": ["Üzüm ne için yetişiyor?", "What the grapes are for"],
+ "cip": 0,
+ "grup": [
+  {"b": ["Noktanın yeri", "Dot position"], "ne": "#kip button[aria-pressed=true]:not([data-v=cesit])", "o": [
+    ["yok", "", ["İlçe içinde rastgele, bağın yeri değil", "Random within the district, not exact vineyards"]]
+  ]},
+  {"b": ["Yerel üzümün rengi", "Color of the local grape"], "ne": "#kip [data-v=cesit][aria-pressed=true]", "o": [
+    ["daire", "#d9ec6a", ["Beyaz, yeşil", "White, green"]],
+    ["daire", "#8f6bff", ["Siyah, mor", "Black, purple"]],
+    ["daire", "#ff6f91", ["Kırmızı, pembe", "Red, pink"]],
+    ["daire", "#9fb3a4", ["Rengi yazılmamış", "Color not stated"]]
+  ]}
+ ]
+}

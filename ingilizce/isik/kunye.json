@@ -1,0 +1,25 @@
+{
+ "ad": "Night lights",
+ "baslik": "Night lights",
+ "kisa": "Night lights",
+ "aciklama": "Türkiye’s night light from space, 2013–2024. Switch provinces off one by one, or divide the light by people.",
+ "metin": "İstanbul is the brightest province in Türkiye. Divide its light by the people who live there, and it drops to last.",
+ "seo_baslik": "Night lights map of Turkey, 2013–2024",
+ "seo_aciklama": "Satellite night lights for Turkey’s 81 provinces: total light, light per person and change since 2013.",
+ "cevap": "In 2024, Istanbul gave off 8.6% of Turkey’s night light but was home to 18.3% of its people, so its light per person was the lowest of 81 provinces, less than half the national average. The 15 brightest provinces produce half of all light. Source: VIIRS satellite images.",
+ "sorular": [
+  [
+   "Which province of Turkey is the brightest at night?",
+   "Istanbul, with 8.6% of the country’s light in 2024, followed by Ankara (6.5%) and Izmir (4.9%)."
+  ],
+  [
+   "How much did Turkey’s night light grow?",
+   "About 1.9 times between 2013 and 2024, measured by the VIIRS satellite."
+  ],
+  [
+   "Does more light mean more wealth?",
+   "No. Greenhouses, factories, roads and mines shine too, and light per person is high where few people live."
+  ]
+ ],
+ "veri_donemi": "2013–2024"
+}

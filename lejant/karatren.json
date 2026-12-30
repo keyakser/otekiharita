@@ -1,0 +1,155 @@
+{
+ "izle": "#a",
+ "grup": [
+  {
+   "b": [
+    "Raylar",
+    "Tracks"
+   ],
+   "ne": ".sahne:not(.biniste)",
+   "o": [
+    [
+     "<svg width=\"30\" height=\"12\" viewBox=\"0 0 30 12\"><path d=\"M1 6H29\" stroke=\"#e8cfa8\" stroke-width=\"7\"/><path d=\"M1 6H29\" stroke=\"#2a211c\" stroke-width=\"4\"/></svg>",
+     "",
+     [
+      "Açık hat",
+      "Open line"
+     ]
+    ],
+    [
+     "<svg width=\"30\" height=\"12\" viewBox=\"0 0 30 12\"><path d=\"M1 6H29\" stroke=\"#e8cfa8\" stroke-width=\"7\"/><path d=\"M1 6H29\" stroke=\"#e0532a\" stroke-width=\"4\"/></svg>",
+     "",
+     [
+      "Son iki yılda döşenen",
+      "Laid in the last two years"
+     ]
+    ],
+    [
+     "<svg width=\"30\" height=\"12\" viewBox=\"0 0 30 12\"><path d=\"M1 6H29\" stroke=\"#7d6348\" stroke-width=\"7\"/><path d=\"M1 6H29\" stroke=\"#7d6348\" stroke-width=\"4\"/></svg>",
+     "",
+     [
+      "Kapanmış hat",
+      "Closed line"
+     ]
+    ],
+    [
+     "kesik",
+     "#c9b48f",
+     [
+      "Yurt dışından ya da feribotla",
+      "Abroad or by ferry"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "İstasyonlar",
+    "Stations"
+   ],
+   "o": [
+    [
+     "<svg width=\"24\" height=\"24\" viewBox=\"0 0 22 22\"><path d=\"M4 10V19H18V10\" fill=\"#e0b584\" stroke=\"#1b1310\" stroke-opacity=\".5\"/><path d=\"M1 11L11 3L21 11Z\" fill=\"#b5371f\" stroke=\"#1b1310\" stroke-opacity=\".5\"/></svg>",
+     "",
+     [
+      "Büyük istasyon",
+      "Main station"
+     ]
+    ],
+    [
+     "<svg width=\"15\" height=\"15\" viewBox=\"0 0 22 22\"><path d=\"M4 10V19H18V10\" fill=\"#e0b584\" stroke=\"#1b1310\" stroke-opacity=\".5\"/><path d=\"M1 11L11 3L21 11Z\" fill=\"#b5371f\" stroke=\"#1b1310\" stroke-opacity=\".5\"/></svg>",
+     "",
+     [
+      "Küçük istasyon",
+      "Small station"
+     ]
+    ],
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 22 22\"><path d=\"M4 10V19H18V10\" fill=\"#aaa199\" stroke=\"#1b1310\" stroke-opacity=\".5\"/><path d=\"M1 11L11 3L21 11Z\" fill=\"#8a817a\" stroke=\"#1b1310\" stroke-opacity=\".5\"/></svg>",
+     "",
+     [
+      "Bugün kapalı",
+      "Closed today"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Şehir adının rengi",
+    "City name color"
+   ],
+   "ne": ".sahne:not(.biniste)",
+   "o": [
+    [
+     "kutu",
+     "#ffb08c",
+     [
+      "Tren yeni geldi",
+      "Train just arrived"
+     ],
+     "#1b1310"
+    ],
+    [
+     "kutu",
+     "#cdbba8",
+     [
+      "İstasyonu bugün kapalı",
+      "Station closed today"
+     ],
+     "#1b1310"
+    ]
+   ]
+  },
+  {
+   "ne": "#bin",
+   "o": [
+    [
+     "<svg width=\"30\" height=\"12\" viewBox=\"0 0 30 12\"><path d=\"M3 6H27\" stroke=\"#5a4326\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M3 6H27\" stroke=\"#ffe7a8\" stroke-width=\"4.600\" stroke-linecap=\"round\"/></svg>",
+     "",
+     [
+      "Seçilen yolculuk",
+      "Chosen journey"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Yol boyunca",
+    "Along the way"
+   ],
+   "ne": ".sahne.biniste",
+   "o": [
+    [
+     "<svg width=\"30\" height=\"20\" viewBox=\"0 0 30 20\"><rect x=\"1.500\" y=\"1.500\" width=\"27\" height=\"12\" fill=\"#fbf4e2\" stroke=\"#14202e\" stroke-width=\"2\"/><path d=\"M7 14V20M23 14V20\" stroke=\"#14202e\" stroke-width=\"1.500\"/><path d=\"M7 7.500H23\" stroke=\"#14202e\" stroke-width=\"2.500\"/></svg>",
+     "",
+     [
+      "Durak adı",
+      "Station name"
+     ]
+    ],
+    [
+     "<svg width=\"30\" height=\"20\" viewBox=\"0 0 30 20\"><rect x=\"1.500\" y=\"1.500\" width=\"27\" height=\"12\" fill=\"#cfcabd\" stroke=\"#a9a598\" stroke-width=\"2\"/><path d=\"M7 14V20M23 14V20\" stroke=\"#8b8d8c\" stroke-width=\"1.500\"/><path d=\"M7 7.500H23\" stroke=\"#96938a\" stroke-width=\"2.500\"/></svg>",
+     "",
+     [
+      "Soluk: bugün kapalı",
+      "Faded: closed today"
+     ]
+    ]
+   ]
+  },
+  {
+   "o": [
+    [
+     "<svg width=\"14\" height=\"20\" viewBox=\"0 0 14 20\"><path d=\"M7 1L13 18H1Z\" fill=\"#39572a\"/></svg>",
+     "",
+     [
+      "Orman",
+      "Forest"
+     ]
+    ]
+   ]
+  }
+ ]
+}

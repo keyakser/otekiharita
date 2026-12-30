@@ -1,0 +1,21 @@
+{
+ "ad": "Child marriage",
+ "baslik": "Child marriage",
+ "kisa": "Child marriage",
+ "aciklama": "Children married off in civil marriages at 16 and 17, in all 81 provinces from 2002 to 2025. Births to children and the laws.",
+ "metin": "From 2002 to 2025, 770,555 girls were married off in civil marriages at 16 or 17. Those married only in a religious ceremony are not in this number.",
+ "seo_baslik": "Child marriage in Turkey: map by province",
+ "seo_aciklama": "8,068 girls aged 16–17 were married in civil ceremonies in 2025, highest share in Kilis. TurkStat, 2002–2025.",
+ "cevap": "In 2025, 8,068 girls aged 16 or 17 married in civil ceremonies; the share was highest in Kilis (6.2%), Muş (5.3%) and Gaziantep (5.2%). Religious-only marriages are not counted. Source: TurkStat.",
+ "sorular": [
+  [
+   "Which province has the highest share of child marriages?",
+   "Kilis, where girls aged 16–17 were the brides in 6.2% of civil marriages in 2025."
+  ],
+  [
+   "How many girls have been married at 16 or 17 since 2002?",
+   "770,555 in civil ceremonies, from 2002 to 2025."
+  ]
+ ],
+ "veri_donemi": "2002–2025"
+}

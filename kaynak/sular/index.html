@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Sular altında kalan yerler</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Spectral:wght@700&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#0b3b4c;--panel:#0f4a5e;--ton:#15566c;--yazi:#eef8f8;--ikincil:#a9cdd3;--cizgi:#2b6c80;--vurgu:#ffc46b;--vurguYazi:#3b2400;--deniz:#0a5169;--baslik:Spectral,serif}
+.kimlik h1{font-size:clamp(36px,3.3vw,52px);letter-spacing:-.02em}
+.ank{display:flex;gap:8px 16px;flex-wrap:wrap}.ank span{display:flex;gap:7px;align-items:center}.ank i{width:12px;height:12px;border-radius:50%}
+a{color:var(--yazi)}
+#t td:nth-child(6),#t th:nth-child(6){padding-left:34px}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Sular altında kalan yerler</h1><p>Baraj göllerinin altında kalan köyler, kasabalar ve tarihî yerler. Yılı ilerletin, göllerin nasıl dolduğunu izleyin.</p><div id="ara"></div>
+ <div class="sec" id="tur" role="group" aria-label="Yer türü"><button data-v="" aria-pressed="true">Hepsi</button><button data-v="yerlesim" aria-pressed="false">Yerleşimler</button><button data-v="tarih" aria-pressed="false">Tarihî yerler</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank"><span><i style="background:#ffc46b"></i>Henüz karada</span><span><i style="background:#c6f1f7;box-shadow:0 0 0 2px #0a7f9e"></i>Su altında</span><span><i style="background:none;box-shadow:inset 0 0 0 2.5px #c6f1f7"></i>Ne kadarı, bilinmiyor</span></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>Barajlar</h2><p>Köy ve kişi sayıları kaynaklardan alındı; çoğunda kaynaklar birbirini tutmaz. “Listede” sütunu bu haritada adı bulunan yerleri sayar.</p><div id="t"></div></section>
+<section class="alt ton"><h2>Bütün yerler</h2><p id="yAlt"></p><div id="y"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="sular.js"></script></body></html>

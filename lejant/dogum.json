@@ -1,0 +1,10 @@
+{
+ "grup": [
+  {"b":["Doğum yılından beri ısınma","Warming since the birth year"],"o":[
+   ["rampa",["#b2d5e7","#bfd7e4","#cbdae1","#d9d7d6","#e8ccbd","#f3bfa5","#f2af94","#f19f83"],["0°|3°","0°C|3°C"]]]},
+  {"b":["Yükseklik","Height"],"o":[
+   ["<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\" aria-hidden=\"true\"><path d=\"M2 17V5Q2 2 5 2H23Q26 2 26 5V17Z\" fill=\"#b7d6e6\" stroke=\"#7c97a6\"/></svg>","",["Az ısınan il dik durur","Little warming: stands tall"]],
+   ["<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\" aria-hidden=\"true\"><path d=\"M1 17Q3 11 9 11.5T19 11Q26 11 27 17Z\" fill=\"#f1a589\" stroke=\"#b9705a\"/></svg>","",["Çok ısınan il erir, çöker","Much warming: melts and sinks"]],
+   ["yok","",["Damlalar süs","Drips are decoration"]]]}
+ ]
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Çocuk yaşta evlilik</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,700&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#5a183c;--zemin:#4a1030;--ton:#571839;--yazi:#ffeef5;--ikincil:#e6b9cb;--cizgi:#824a65;--vurgu:#ffb8d2;--vurguYazi:#4a1030;--deniz:#3b0b26;--baslik:Newsreader,serif;--baslikKalin:700}
+.kimlik h1{font-size:clamp(36px,3vw,46px);letter-spacing:-.02em;line-height:1}.ayrinti h2{font-size:32px}.ayrinti h3{font-size:21px}.buyuk{font-size:48px;letter-spacing:-.03em}.kimlik .yardim{margin:12px 0 0;padding:11px 14px;background:#ffeef5;color:#4a1030;border-radius:4px;font-size:15.5px;line-height:1.45}.kimlik .yardim a{color:#4a1030;font-weight:800}.uclu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:26px 56px}.uclu h3{margin-top:0}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Çocuk yaşta evlilik</h1><p>16 ve 17 yaşında evlendirilen çocuklar, il il ve yıl yıl. Yalnız resmî nikâhlar görünüyor.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Görünüm"><button data-v="oran" aria-pressed="true">Kız, evlenmeler içindeki payı</button><button data-v="kiz" aria-pressed="false">Kız, sayı</button><button data-v="erkek" aria-pressed="false">Erkek, sayı</button><button data-v="dogum" aria-pressed="false">15–17 yaşında doğum yapan</button><button data-v="hiz" aria-pressed="false">15–19 yaş doğum hızı</button></div><p class="yardim">Bir çocuk zorla evlendiriliyorsa <a href="tel:183">Alo 183</a> aranabilir: 7 gün 24 saat, ücretsiz, Kürtçe ve Arapça da konuşuluyor.</p></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="seyir"><h2>2002’den bugüne</h2><p id="seAlt"></p><div id="se"></div></section>
+<section class="alt ton" id="yasa"><h2>Yasa ne diyor, araştırmalar ne buldu?</h2><p id="yaAlt"></p><div id="ya"></div></section>
+<section class="alt" id="dogum"><h2>Çocuk yaşta doğum</h2><p id="dgAlt"></p><div id="dg"></div></section>
+<section class="alt ton" id="hep"><h2>Bütün iller</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="evlilik.js"></script></body></html>

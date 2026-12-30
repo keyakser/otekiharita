@@ -1,0 +1,22 @@
+{
+ "Kat neyi gösteriyor?": "What does a floor show?",
+ "973 ilçe bir binanın katları gibi üst üste dizildi. Gelişmişlik düğmesinde kat, Sanayi ve Teknoloji Bakanlığının 2022 ilçe sıralamasının tersidir: 973. kat sıralamada birinci ilçe, 1. kat sonuncu ilçedir. Sıralama 56 göstergeden hesaplanır: nüfus, iş, eğitim, sağlık, para, internet ve yaşam.": "The 973 districts are stacked like the floors of a building. With the Development button, the floor is the reverse of the 2022 district ranking by the Ministry of Industry and Technology: floor 973 is the top-ranked district, floor 1 the last. The ranking is computed from 56 indicators on population, work, education, health, finance, internet and living conditions.",
+ "Öteki iki düzen": "The other two orders",
+ "Üniversite düğmesinde katlar, 25 yaş ve üstünde yüksekokul, fakülte, yüksek lisans ya da doktora bitirenlerin payına göre dizilir; eğitimi bilinmeyenler hesaba katılmaz. Yaş düğmesinde ortanca yaşa göre dizilir: en üst katta en yaşlı ilçe vardır. İkisi de 2025 verisidir.": "With the University button, floors follow the share of people aged 25 and over who finished a two-year college, a university, a master’s or a doctorate; people whose education is unknown are left out. With the Median age button, the oldest district is on the top floor. Both use 2025 data.",
+ "Kat yüksekliği uzaklık değildir": "Floors are not distances",
+ "Sıra, iki ilçe arasında kaç ilçe olduğunu söyler; hayatın kaç kat farklı olduğunu söylemez. Ortalarda ilçeler birbirine çok yakındır, küçük bir fark onlarca kat edebilir. Bir ilçenin içindeki mahalleler de birbirinden farklıdır.": "A rank tells you how many districts lie between two others. It does not tell you how many times life differs. In the middle, districts are very close to each other, and a small gap can mean dozens of floors. Neighborhoods within one district also differ.",
+ "Ortanca yaş yaklaşıktır": "Median age is approximate",
+ "TÜİK ilçe için ortanca yaşı ayrıca yayımlamıyor. Buradaki sayı, beşer yıllık yaş gruplarından hesaplandı; gerçeğinden birkaç ay sapabilir.": "TurkStat does not publish a median age for districts. The number here is calculated from five-year age groups and may be off by a few months.",
+ "Farklı yıllar": "Different years",
+ "Gelişmişlik sırası 2022’de yayımlandı ve daha eski göstergelere dayanıyor. Nüfus, yaş ve eğitim 2025 sonunun adres kaydından. 6 Şubat 2023 depremlerinin etkisi sıralamada yok, nüfusta var.": "The development ranking was published in 2022 and uses older indicators. Population, age and education come from the address register at the end of 2025. The effect of the February 6, 2023 earthquakes is missing from the ranking but present in the population.",
+ "Üniversite kentleri ve küçük ilçeler": "University towns and small districts",
+ "Yurt, kışla ya da cezaevi olan küçük ilçelerde yaş ve eğitim payları birden değişebilir. Sayı adreste kayıtlı kişileri gösterir.": "In small districts with a dormitory, barracks or prison, age and education shares can change suddenly. The numbers show people registered at an address there.",
+ "Sanayi ve Teknoloji Bakanlığı, İlçelerin Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırması 2022": "Ministry of Industry and Technology, Socio-Economic Development Ranking of Districts, 2022",
+ "973 ilçenin sırası ve kademesi": "rank and tier of 973 districts",
+ "TÜİK Merkezi Dağıtım Sistemi, Adrese Dayalı Nüfus Kayıt Sistemi": "TurkStat Central Dissemination System, Address-Based Population Registration System",
+ "973 ilçede yaş gruplarına göre nüfus, 2025": "population by age group in 973 districts, 2025",
+ "TÜİK Merkezi Dağıtım Sistemi, Ulusal Eğitim İstatistikleri": "TurkStat Central Dissemination System, National Education Statistics",
+ "973 ilçede 25 yaş üstü nüfusun bitirdiği eğitim düzeyi, 2025": "education completed by people aged 25 and over in 973 districts, 2025",
+ "İlçe sınırları: geoBoundaries": "District boundaries: geoBoundaries",
+ "CC BY 4.0": "CC BY 4.0"
+}

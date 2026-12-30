@@ -1,0 +1,9 @@
+{
+ "alti": ".mapw", "canli": "#leg", "oge": "#lys label:has(input:checked)", "izle": "#lys,#leg,#flt", "boyut": 1, "cip": ["İşaretler","Marks"],
+ "grup": [
+  {"ne":"#lys [data-ly=fab]:checked","o":[["boy","var(--fab)",["Büyük daire: çok çalışan","Bigger circle: more workers"]]]},
+  {"ne":"#un:checked","o":[["halka","var(--mut)",["İçi boş: 100+ çalışan doğrulanamadı","Hollow: 100+ workers not confirmed"]]]},
+  {"ne":"#lys :is([data-ly=jeo],[data-ly=ges],[data-ly=ter],[data-ly=hes],[data-ly=res],[data-ly=bio]):checked","o":[["yok","",["Büyük işaret: güçlü santral","Bigger mark: more power"]]]},
+  {"ne":"#lys [data-ly=ter]:checked","o":[["yok","",["Soluk işaret: yapım aşamasında","Faded mark: under construction"]]]}
+ ]
+}

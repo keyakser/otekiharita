@@ -1,0 +1,22 @@
+{
+ "Çocuk ve yaşlı kim?": "Who counts as a child or as elderly?",
+ "Kadın başına çocuk": "Children per woman",
+ "Ölümler neden arttı?": "Why did deaths rise?",
+ "Doğum eksi ölüm nüfusun değişimi değildir": "Births minus deaths is not the change in population",
+ "Eski sınırlar": "Old boundaries",
+ "Çocuk: 0–14 yaş. Yaşlı: 65 yaş ve üstü. Bu, TÜİK’in yaş bağımlılık tablolarındaki ayrımdır; yasada çocuk 18 yaşın altındaki herkestir. 1935–2000 nüfus sayımlarından, 2007’den sonrası Adrese Dayalı Nüfus Kayıt Sisteminden.": "Child: aged 0–14. Elderly: 65 and over. This is the division used in TÜİK’s age dependency tables; in law, everyone under 18 is a child. 1935–2000 comes from population censuses, 2007 onward from the Address Based Population Registration System.",
+ "Toplam doğurganlık hızı: bir kadın, 15–49 yaşları boyunca o yılın doğum oranlarıyla karşılaşsa dünyaya getireceği ortalama çocuk sayısı. Göç olmasa nüfusun aynı kalması için bu sayının 2,1 olması gerektiği kabul edilir. İl düzeyinde 2009’dan, Türkiye için 2001’den beri var.": "Total fertility rate: the average number of children a woman would have if she went through ages 15–49 at that year’s birth rates. Without migration, a population is taken to stay the same size at 2.1. Available from 2009 by province and from 2001 for Turkey.",
+ "2020 ve 2021’de Covid-19 salgını, 2023’te 6 Şubat depremleri ölümleri yükseltti. Bu yıllarda bazı illerde ölümün doğumu geçmesi kalıcı bir eğilim göstermeyebilir. Ölüm, kişinin oturduğu ile yazılır.": "The Covid-19 pandemic in 2020 and 2021 and the February 6 earthquakes in 2023 raised the number of deaths. In some provinces, deaths exceeding births in these years may not show a lasting trend. A death is recorded in the province where the person lived.",
+ "Bir ilin nüfusu göçle de artar ya da azalır. Ölümü doğumundan çok olan bir il, göç alıyorsa büyüyebilir.": "A province’s population also grows or shrinks through migration. A province with more deaths than births can still grow if people move there.",
+ "2000 ve öncesinde sayılar o yılın il sınırlarına göredir. Henüz il olmayan yer, bağlı olduğu ilin rengini alır. 1940’ta il il yaş dağılımı portalda yok.": "For 2000 and earlier, figures follow that year’s province boundaries. A place that was not yet a province takes the color of the province it belonged to. The portal has no age breakdown by province for 1940.",
+ "TÜİK Nüfus İstatistikleri Portalı, yaş bağımlılık oranı": "TÜİK Population Statistics Portal, age dependency ratio",
+ "il il 0–14, 15–64 ve 65+ nüfus, 1935–2025": "population aged 0–14, 15–64 and 65+ by province, 1935–2025",
+ "TÜİK Nüfus İstatistikleri Portalı, ortanca yaş": "TÜİK Population Statistics Portal, median age",
+ "il il ortanca yaş, 1985–2025": "median age by province, 1985–2025",
+ "TÜİK Nüfus İstatistikleri Portalı, doğum": "TÜİK Population Statistics Portal, births",
+ "canlı doğum sayısı ve toplam doğurganlık hızı, 2009–2025": "live births and total fertility rate, 2009–2025",
+ "TÜİK Nüfus İstatistikleri Portalı, ölüm": "TÜİK Population Statistics Portal, deaths",
+ "il il ölüm sayısı, 2009–2025": "deaths by province, 2009–2025",
+ "TÜİK Veri Portalı": "TÜİK Data Portal",
+ "aynı göstergelerin ayrıntılı tabloları ve Türkiye geneli diziler": "detailed tables of the same indicators and series for Turkey as a whole"
+}

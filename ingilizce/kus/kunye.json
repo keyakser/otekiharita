@@ -1,0 +1,20 @@
+{
+ "ad": "Bird migration routes",
+ "baslik": "Bird migration routes",
+ "kisa": "Birds",
+ "aciklama": "Where do the storks pass, when do the cranes arrive? 68 migratory birds and 145 bird areas, month by month, with sources.",
+ "metin": "Where do the storks pass, when do the cranes arrive? 68 migratory birds on the map, month by month.",
+ "seo_baslik": "Bird migration routes in Turkey: map",
+ "seo_aciklama": "When do storks, cranes and raptors cross Turkey? 68 migratory birds and 145 bird sites, month by month.",
+ "cevap": "The map gives monthly calendars for 68 migratory birds, their routes and 145 bird areas. In September birds head south over the Bosphorus, the Dardanelles, Belen and the eastern Black Sea. In autumn 1972, 338,353 storks were counted at the Bosphorus.",
+ "sorular": [
+  [
+   "Where do storks cross Turkey?",
+   "The Bosphorus is one of the main crossings. Birds go south there from August to October and north from March to May."
+  ],
+  [
+   "How many bird areas are on the map?",
+   "There are 145, each with the birds seen there month by month."
+  ]
+ ]
+}

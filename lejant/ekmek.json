@@ -1,0 +1,84 @@
+{
+ "cip": 0,
+ "grup": [
+  {
+   "b": [
+    "Fırın saati",
+    "Oven timer"
+   ],
+   "o": [
+    [
+     "<svg width=\"28\" height=\"17\" viewBox=\"0 0 28 17\" aria-hidden=\"true\"><circle cx=\"14\" cy=\"8.5\" r=\"7.5\" fill=\"#bd7029\"/><path d=\"M14 8.5V1A7.5 7.5 0 0 1 21.5 8.5Z\" fill=\"#fbeed0\" stroke=\"#7a3d12\"/></svg>",
+     "",
+     [
+      "Kesilen dilim: çalışılan süre",
+      "Slice cut out: time worked"
+     ]
+    ],
+    [
+     "<svg width=\"28\" height=\"17\" viewBox=\"0 0 28 17\" aria-hidden=\"true\"><circle cx=\"14\" cy=\"8.5\" r=\"5.5\" fill=\"#a65a1e\"/><path d=\"M11.5 6L16.5 11M11.5 11L16.5 6\" stroke=\"#f9e3b8\" stroke-width=\"1.5\"/></svg>",
+     "",
+     [
+      "Ortadaki küçük somun: tamamlanan bir tur",
+      "Small loaf in the center: one full turn"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "26 bölgede aynı sepet",
+    "The same basket in 26 regions"
+   ],
+   "ne": "#es button:not([data-v=kira],[data-v=ev])[aria-pressed=true]",
+   "o": [
+    [
+     "rampa",
+     [
+      "#fff8e6",
+      "#eec480",
+      "#cb8338",
+      "#914a18",
+      "#54260e"
+     ],
+     [
+      "kısa|uzun",
+      "shorter|longer"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "İl il çalışma süresi",
+    "Work time by province"
+   ],
+   "ne": "#es :is([data-v=kira],[data-v=ev])[aria-pressed=true]",
+   "o": [
+    [
+     "rampa",
+     [
+      "#fff8e6",
+      "#eec480",
+      "#cb8338",
+      "#914a18",
+      "#54260e"
+     ],
+     [
+      "kısa|uzun",
+      "shorter|longer"
+     ]
+    ],
+    [
+     "kare",
+     "#ead0a4",
+     [
+      "Veri yok",
+      "No data"
+     ],
+     "#8a5a2c"
+    ]
+   ]
+  }
+ ]
+}

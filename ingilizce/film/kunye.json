@@ -1,0 +1,20 @@
+{
+ "ad": "Where were the films shot?",
+ "baslik": "Where were the films shot?",
+ "kisa": "Films",
+ "aciklama": "Where 471 films and series were shot in Turkey: village by village, province by province, with a year slider. Stories set elsewhere are noted.",
+ "metin": "Vizontele is set in Hakkâri and was shot in the Gevaş district of Van. See on the map where the cameras stood for 471 films.",
+ "seo_baslik": "Where were Turkish films shot? Filming map",
+ "seo_aciklama": "Filming locations of 471 films and series shot in Turkey, by province. Istanbul, İzmir and Muğla lead.",
+ "cevap": "The map covers 471 films and series whose filming location is stated in a source, across 78 provinces. Istanbul (191), İzmir (55), Muğla (29) and Antalya (26) have the most. Sources include Wikipedia and Wikidata.",
+ "sorular": [
+  [
+   "Where was Tosun Paşa filmed?",
+   "The scenes set in Egypt were filmed at Ağaçlı in Eyüpsultan, Istanbul."
+  ],
+  [
+   "Where was Vizontele filmed?",
+   "In Gevaş, Van. The story is set in Hakkari."
+  ]
+ ]
+}

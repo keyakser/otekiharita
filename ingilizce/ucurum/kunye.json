@@ -1,0 +1,25 @@
+{
+ "ad": "Two Turkeys",
+ "baslik": "Two Turkeys",
+ "kisa": "Two Turkeys",
+ "aciklama": "Put two provinces face to face and a canyon opens as wide as the gap in output per person. 81 provinces, 2004–2025, and matching countries.",
+ "metin": "Output per person in İstanbul is at Poland’s level. In Şanlıurfa it is less than a quarter of that.",
+ "seo_baslik": "Turkey’s provinces compared with countries",
+ "seo_aciklama": "GDP per person in 81 provinces, the closest country to each, and the ratio between any two. 2004–2025.",
+ "cevap": "In 2025, GDP per person was $28,943 in İstanbul and $6,700 in Şanlıurfa, a ratio of 4.3. The closest country to İstanbul was Poland ($28,592). Between 2004 and 2025, the ratio between the highest and lowest provinces peaked in 2008 at 6.4.",
+ "sorular": [
+  [
+   "Which province has the highest output per person?",
+   "İstanbul, at $28,943 in 2025, followed by Kocaeli ($27,548) and Ankara ($27,407)."
+  ],
+  [
+   "How many provinces are above the average for Turkey?",
+   "Eleven in 2025. The average for Turkey was $18,103."
+  ],
+  [
+   "Is output per person the same as income?",
+   "No. It is the value produced in a province divided by its population. Earnings can go to owners or workers in other provinces."
+  ]
+ ],
+ "veri_donemi": "2004–2025"
+}

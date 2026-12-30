@@ -1,0 +1,68 @@
+{
+ "cip": 0,
+ "grup": [
+  {
+   "b": [
+    "Haritada para ne zaman bitiyor",
+    "When money runs out, on the map"
+   ],
+   "o": [
+    [
+     "rampa",
+     [
+      "#260306",
+      "#700a0e",
+      "#ee928a",
+      "#f8c4bd",
+      "#ffffff"
+     ],
+     [
+      "ayın başı|ay sonu",
+      "start of month|end of month"
+     ]
+    ],
+    [
+     "yok",
+     "",
+     [
+      "Kesik çizgi: kira verisi yok",
+      "Dashed outline: no rent data"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Alttaki 30 gün",
+    "The 30 days below"
+   ],
+   "o": [
+    [
+     "kare",
+     "#ffffff",
+     [
+      "Geçen gün",
+      "Day already passed"
+     ],
+     "#c8161d"
+    ],
+    [
+     "kare",
+     "#f6b7b1",
+     [
+      "Paranın yettiği gün",
+      "Money still lasts"
+     ]
+    ],
+    [
+     "<svg width=\"28\" height=\"17\" viewBox=\"0 0 28 17\" aria-hidden=\"true\"><rect x=\"6\" y=\"1.5\" width=\"15\" height=\"14\" fill=\"none\" stroke=\"#c8161d\" stroke-width=\"1.6\" stroke-dasharray=\"3 2.4\"/></svg>",
+     "",
+     [
+      "Paranın yetmediği gün",
+      "Money does not last"
+     ]
+    ]
+   ]
+  }
+ ]
+}

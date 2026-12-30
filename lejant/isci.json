@@ -1,0 +1,14 @@
+{
+ "grup": [
+  {"ne":".sahne:has(#kip [data-v=\"nokta\"][aria-pressed=true]) #z input[aria-valuetext^=\"2013\"]","o":[
+   ["yok","",["2013: yalnız 11 ilin sayısı var","2013: figures for only 11 provinces"]]]},
+  {"b":["Ara renkler","Colors in between"],"ne":"#kip [data-v=\"oran\"][aria-pressed=true]","o":[
+   ["kare","#ffdf6b",["8–10","8–10"]],
+   ["kare","#eab000",["10–12","10–12"]],
+   ["kare","#a87600",["12–15","12–15"]],
+   ["kare","#5f4200",["15–20","15–20"]]]},
+  {"b":["Ölen işçi","Workers who died"],"ne":"#kip [data-v=\"olay\"][aria-pressed=true]","o":[
+   ["<svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" aria-hidden=\"true\"><circle cx=\"6.5\" cy=\"6.5\" r=\"5.3\" fill=\"#15140f\" fill-opacity=\".72\" stroke=\"#ffe27a\" stroke-width=\"1.2\"/></svg>","",["50","50"]],
+   ["<svg width=\"28\" height=\"28\" viewBox=\"0 0 28 28\" aria-hidden=\"true\"><circle cx=\"14\" cy=\"14\" r=\"13\" fill=\"#15140f\" fill-opacity=\".72\" stroke=\"#ffe27a\" stroke-width=\"1.2\"/></svg>","",["300","300"]]]}
+ ]
+}

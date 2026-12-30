@@ -1,0 +1,21 @@
+{
+ "ad": "A century of population",
+ "baslik": "A century of population",
+ "kisa": "Population",
+ "aciklama": "A province-by-province population map, 1927 to 2025: which provinces grew, which emptied, and when did each have its most people?",
+ "metin": "In 1975, 164,591 people lived in Tunceli; today it is 85,083. When was your province at its most populous?",
+ "seo_baslik": "Turkey population map by province, 1927–2025",
+ "seo_aciklama": "Turkey had 86,092,168 people in 2025. Which provinces grew and which emptied? A century of TurkStat data.",
+ "cevap": "In 2025 Turkey’s population was 86,092,168. Istanbul is largest with 15.8 million and Bayburt smallest with 83 thousand. Twelve provinces lost population between 2007 and 2025. Source: TurkStat.",
+ "sorular": [
+  [
+   "Which is the least populated province?",
+   "Bayburt, with about 83 thousand people in 2025."
+  ],
+  [
+   "Which province has grown fastest since 2007?",
+   "Yalova. Its population rose by 71% between 2007 and 2025."
+  ]
+ ],
+ "veri_donemi": "1927–2025"
+}

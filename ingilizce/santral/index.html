@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Power plants</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#1c2833;--zemin:#101820;--ton:#17222c;--yazi:#f2f7fb;--ikincil:#b3c3d0;--cizgi:#364857;--vurgu:#ffe600;--vurguYazi:#101820;--deniz:#0a1016;--baslik:"Exo 2",sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(40px,3.6vw,56px);letter-spacing:-.02em;line-height:1}.ayrinti h2{font-size:30px;overflow-wrap:anywhere}.buyuk{font-size:58px;letter-spacing:-.02em;color:var(--vurgu)}.sec#grup button{min-height:36px;font-size:15px;padding:2px 10px 0}.yakin,.zaman,.kutu{box-shadow:none;border:1px solid var(--cizgi)}#leg svg{flex:none}#leg{gap:5px}#leg span{font-size:14px}.yg{display:block;width:100%;height:auto;touch-action:pan-y;margin-top:10px}.yg text{font:600 14px Overpass,sans-serif;fill:var(--ikincil)}.oku{display:flex;flex-wrap:wrap;gap:4px 20px;min-height:54px;font-size:16px;margin-top:14px!important;align-content:start}.oku b{font-variant-numeric:tabular-nums}.oku strong{font:800 26px/1.1 var(--baslik);flex-basis:100%}.oku i{display:inline-block;width:12px;height:12px;margin-inline-end:7px;vertical-align:-1px}.dv{columns:2 380px;column-gap:56px;list-style:none;padding:0;margin:0}.dv li{break-inside:avoid}.dv button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:2px;width:100%;padding:11px 0 9px;border-top:1px solid var(--cizgi)}.dv button:hover b{text-decoration:underline}.dv button:focus-visible{outline:3px solid var(--vurgu)}.dv b{font-size:17px}.dv b i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-inline-end:8px}.dv span{font-size:15.5px;color:var(--ikincil)}@media(max-width:700px){.buyuk{font-size:50px}.kimlik h1{font-size:46px!important}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Power plants</h1><p>Where is Turkey's electricity generated, from what, and in whose plants? Slide the year and tap a plant.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Shown"><button data-v="var" aria-pressed="true">Built</button><button data-v="plan" aria-pressed="false">Planned</button><button data-v="iptal" aria-pressed="false">Dropped</button></div><div class="sec" id="grup" role="group" aria-label="Type"></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="yillar"><h2>What was electricity made from?</h2><p id="yiAlt"></p><div id="yi"></div></section>
+<section class="alt ton" id="davalar"><h2>Plants in court</h2><p id="daAlt"></p><div id="da"></div></section>
+<section class="alt" id="satilan"><h2>Plants sold</h2><p id="ozAlt"></p><div id="oz"></div></section>
+<section class="alt ton" id="yersiz"><h2>Not located on the map</h2><p id="ysAlt"></p><div id="ys"></div></section>
+<section class="alt" id="hep"><h2>All plants</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="santral.js"></script></body></html>

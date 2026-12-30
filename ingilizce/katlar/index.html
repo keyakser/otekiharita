@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>A 973-floor elevator</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#f6ead2;--panel:#fff8e8;--ton:#ecdcba;--yazi:#2a0f14;--ikincil:#6a4b43;--cizgi:#d9c49a;--vurgu:#8c1626;--deniz:#4d0f1c;--baslik:Limelight,serif;--baslikKalin:400;--pr:#d8a84a;--pra:#f3d58c;--prk:#8a5f1c}
+.kimlik h1{line-height:1.04}.ayrinti h2{font-size:31px}.buyuk{font-size:54px;color:var(--vurgu)}.ayrinti h3,.alt h3{font-size:21px}
+.cumle{font-size:19px;line-height:1.4;font-weight:600}
+.harita{display:grid;grid-template-columns:116px minmax(0,1fr) auto;gap:0;overflow:hidden;
+ background:repeating-linear-gradient(90deg,#0000 0 78px,#6b1a28 78px 80px),repeating-linear-gradient(135deg,#5a1422 0 20px,#54111e 20px 40px)}
+.saft{position:relative;background:#1d070b;border-right:5px solid var(--pr)}.saft svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.saft text{font:700 14px Overpass,sans-serif;fill:#f6ead2}.saft .b{cursor:pointer}
+.orta{display:grid;grid-template-rows:auto minmax(0,1fr);justify-items:center;padding:16px 18px 0;min-height:0}
+.gos{width:min(430px,100%);position:relative}.gos svg{display:block;width:100%;height:auto;overflow:visible}.gos text{font:700 15px Overpass,sans-serif;fill:var(--pra);text-anchor:middle}
+.no{position:absolute;left:0;right:0;bottom:3px;text-align:center;font:400 49px/1 var(--baslik);color:#ffe9b0;font-variant-numeric:tabular-nums}
+.cerceve{position:relative;width:min(560px,100%);height:100%;border:15px solid var(--pr);border-bottom:0;outline:2px solid var(--prk);outline-offset:-9px;box-shadow:0 0 0 2px var(--prk);background:#f3e2bd;overflow:hidden}
+.kat{position:absolute;inset:0;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:16px 20px 14px;background:#fbf1da;color:#2a0f14}
+.kat svg{width:100%;height:100%;min-height:0}.kat h3{font:400 33px/1.05 var(--baslik);margin:4px 0 0}.kat .y{font-weight:600;color:#6a4b43;margin-bottom:10px}
+.dort{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid #2a0f14}.dort div{padding:9px 8px 0 0;font-size:14px;line-height:1.25;color:#6a4b43}.dort div+div{padding-left:10px;border-left:1px solid #d9c49a}.dort b{display:block;font:400 25px/1.1 var(--baslik);color:#2a0f14}
+.kapi{position:absolute;top:0;bottom:0;width:50.2%;background:linear-gradient(90deg,#b98a35,#e3bb63 45%,#c89a42);will-change:transform;border:solid #7c5417;border-width:0 2px}
+.kapi.l{left:0}.kapi.r{right:0;transform-origin:right}.kapi svg{position:absolute;inset:0;width:100%;height:100%}
+.cam{position:absolute;left:50%;top:41%;transform:translate(-50%,-50%);width:min(330px,84%);height:96px;background:#1d070b;border:6px solid #7c5417;overflow:hidden;color:#ffe9b0;display:grid;place-items:center;text-align:center;font-weight:700;font-size:20px;line-height:1.2;pointer-events:none}.cam span{display:block;padding:0 10px}.cam small{display:block;font-size:15px;font-weight:500;color:#e6c98a}
+.cam i{position:absolute;left:0;right:0;height:3px;background:#ffd97a66}
+.pano{background:linear-gradient(100deg,#e5bf6b,#c99a41);border-left:3px solid var(--prk);padding:12px 12px 12px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--prk) transparent;color:#2a0f14}
+.pano p{font:400 22px/1.1 var(--baslik);margin:2px 4px 8px}
+.dgm{display:grid;grid-template-columns:212px;gap:3px}.dgm.iki{grid-template-columns:166px 166px;grid-auto-flow:column}
+.dgm button{display:grid;grid-template-columns:45px minmax(0,1fr);align-items:center;gap:9px;min-height:39px;border:0;background:none;padding:0;text-align:start;font-weight:700;font-size:15.5px;line-height:1.1}
+.dgm i{font:700 15px/36px Overpass,sans-serif;height:35px;width:45px;border-radius:18px;text-align:center;font-style:normal;background:#fff3d2;border:2px solid #7c5417;font-variant-numeric:tabular-nums}
+.dgm button:hover i{background:#fff}.dgm [aria-pressed=true] i{background:#8c1626;color:#fff3d2;border-color:#4d0f1c}.dgm button:hover span{text-decoration:underline}
+#t .bag{font-weight:700}.liste [data-il] span{grid-column:1/-1;text-align:start!important}
+@media(min-width:861px) and (max-width:1250px),(min-width:1320px) and (max-width:1500px){.harita{grid-template-columns:minmax(0,1fr) auto}.saft{display:none}.dgm.iki{grid-template-columns:150px 150px}}
+@media(min-width:861px) and (max-width:1250px),(min-width:1320px) and (max-width:1500px){.dort{grid-template-columns:1fr 1fr}.dort div{padding:6px 6px 0 0}.dort div:nth-child(3){padding-left:0;border-left:0}.dort b{font-size:21px}.kat h3{font-size:27px;overflow-wrap:anywhere}}
+@media(min-width:861px) and (max-width:1080px){.dgm.iki{grid-template-columns:116px 116px}.dgm button{grid-template-columns:38px minmax(0,1fr);gap:6px;font-size:14px}.dgm i{width:38px}.orta{padding-inline:10px}.cam{font-size:17px}.no{font-size:36px}}
+@media(min-width:861px) and (max-height:760px){.gos{width:330px}.no{font-size:38px}.kat h3{font-size:26px}}
+@media(max-width:860px){.sahne>.harita{height:auto!important;grid-template-columns:minmax(0,1fr)}.saft{display:none}.orta{padding:10px 12px 0;grid-template-rows:auto 390px}.gos{width:250px}.no{font-size:29px}.cerceve{border-width:11px}.kat{padding:10px 12px}.kat h3{font-size:27px}.dort{grid-template-columns:repeat(4,auto)}.dort div{font-size:13.5px}.dort b{font-size:18px}.dort div:first-child{padding-right:9px}
+ .pano{border-left:0;border-top:3px solid var(--prk);max-height:352px;padding:12px 14px 16px}.dgm,.dgm.iki{grid-template-columns:1fr 1fr!important;grid-template-rows:none!important;grid-auto-flow:row;gap:4px 10px}.dgm button{min-height:44px}.buyuk{font-size:48px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>A 973-floor elevator</h1>
+  <p>What if Türkiye’s 973 districts were the floors of one building? Pick a province, press a button, and the door opens in that district.</p>
+  <div id="ara"></div>
+  <div class="sec" id="duzen" role="group" aria-label="Order the floors by"><button data-v="sege" aria-pressed="true">Development</button><button data-v="uni" aria-pressed="false">University</button><button data-v="yas" aria-pressed="false">Median age</button></div>
+ </div>
+ <div class="harita" id="h"><div class="saft" id="saft"></div>
+  <div class="orta"><div class="gos" id="gos"></div><div class="cerceve" id="cer"><div class="kat" id="kat"></div><div class="kapi l"></div><div class="kapi r"></div><div class="cam" id="cam"></div></div></div>
+  <div class="pano" id="pano"></div><div class="yuk">The elevator is coming…</div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="hep"><h2>Elevators of 81 provinces</h2><p>The lowest and highest district of each province, with the floors between them. Press a province name to call its elevator.</p><div id="t"></div></section>
+<section class="alt ton"><h2>How to read this</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="katlar.js"></script></body></html>

@@ -1,0 +1,48 @@
+{
+ "leg": [
+  "Yıllık ortalama, µg/m³",
+  "Yearly average, µg/m³"
+ ],
+ "grup": [
+  {
+   "b": [
+    "Haritada",
+    "On the map"
+   ],
+   "o": [
+    [
+     "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.500\" fill=\"#dd9a45\" stroke=\"#fff\" stroke-width=\"1.800\"/><circle cx=\"10\" cy=\"10\" r=\"9.500\" fill=\"none\" stroke=\"#22190f\" stroke-opacity=\".35\"/></svg>",
+     "",
+     [
+      "Ölçüm istasyonu",
+      "Monitoring station"
+     ]
+    ],
+    [
+     "kare",
+     "#ecd9a0",
+     [
+      "İl: istasyonlarının ortalaması",
+      "Province: average of its stations"
+     ]
+    ],
+    [
+     "kare",
+     "#f1ede2",
+     [
+      "Yeterli ölçüm yok",
+      "Not enough data"
+     ]
+    ],
+    [
+     "yok",
+     "",
+     [
+      "Yakınlaşınca çıkan sayı: istasyonun ortalaması",
+      "Number when zoomed in: station average"
+     ]
+    ]
+   ]
+  }
+ ]
+}

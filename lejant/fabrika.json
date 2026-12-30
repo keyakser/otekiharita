@@ -1,0 +1,14 @@
+{
+ "leg": ["Tesisin durumu","Status of the site"],
+ "cip": 0,
+ "grup": [
+  {"o":[
+   ["<svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" aria-hidden=\"true\"><path d=\"M2 15.8L2 9.4L6.3 6L6.3 9.4L10.7 6L10.7 9.4L12.7 7.9L12.7 1.9L15.6 1.9L15.6 15.8Z\" fill=\"#e9c98f\" stroke=\"#1d262c\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/></svg>","",["Başka kuruma geçti","Moved to another public body"]]]},
+  {"b":["Satış bedeli","Sale price"],"o":[
+   ["<svg width=\"50\" height=\"26\" viewBox=\"0 0 50 26\" aria-hidden=\"true\"><path d=\"M2.5 24.1L2.5 20.3L5.1 18.2L5.1 20.3L7.7 18.2L7.7 20.3L8.9 19.4L8.9 15.8L10.7 15.8L10.7 24.1Z\" fill=\"#fff\" stroke=\"#1d262c\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M13 23.6L13 17.6L17.1 14.5L17.1 17.6L21.1 14.5L21.1 17.6L22.9 16.2L22.9 10.6L25.7 10.6L25.7 23.6Z\" fill=\"#fff\" stroke=\"#1d262c\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M27.5 22.4L27.5 13.5L33.6 8.8L33.6 13.5L39.7 8.8L39.7 13.5L42.4 11.4L42.4 3L46.6 3L46.6 22.4Z\" fill=\"#fff\" stroke=\"#1d262c\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/></svg>","",["Büyüdükçe bedel artar","Larger: higher price"]],
+   ["yok","",["Bedeli bilinmeyen küçük","Unknown price: small"]]]},
+  {"b":["Seçilen yılda","In the chosen year"],"ne":"#z input:not([aria-valuetext=\"2026\"])","o":[
+   ["<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><rect width=\"20\" height=\"20\" rx=\"3\" fill=\"#4c5a63\"/><circle cx=\"10\" cy=\"10\" r=\"6.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/></svg>","",["Halka: o yıl elden çıkan ya da kapanan","Ring: sold, transferred or closed that year"]],
+   ["<svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"2.5\" width=\"7\" height=\"7\" fill=\"none\" stroke=\"#e09b00\" stroke-width=\"1.6\"/></svg>","",["Kamunun, açılış yılı bilinmiyor","State-owned, opening year unknown"]]]}
+ ]
+}

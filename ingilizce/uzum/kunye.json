@@ -1,0 +1,21 @@
+{
+ "ad": "Vineyard map",
+ "baslik": "Vineyards",
+ "kisa": "Vineyards",
+ "aciklama": "Turkey's vineyards district by district, from 2004 to 2025; 150 local grapes and what is known about them.",
+ "metin": "There were 5.2 million decares of vineyard in 2004; 3.65 million were left in 2025. Which province has how much, and which local grapes grow there?",
+ "seo_baslik": "Turkey grape map: vineyards and varieties",
+ "seo_aciklama": "Vineyard area by province and 150 local grape varieties; Manisa leads. TurkStat data, 2004–2025.",
+ "cevap": "Turkey had 3.65 million decares of vineyards in 2025, down 30% since 2004. Manisa (867,639 decares), Mardin (347,767) and Denizli (293,517) lead. Source: TurkStat.",
+ "sorular": [
+  [
+   "Which province has the most vineyards?",
+   "Manisa, with 867,639 decares in 2025."
+  ],
+  [
+   "Are Turkey’s vineyards shrinking?",
+   "Yes. They covered 8.5 million decares in 1972 and 3.7 million in 2025."
+  ]
+ ],
+ "veri_donemi": "2004–2025"
+}

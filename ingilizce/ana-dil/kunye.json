@@ -1,0 +1,21 @@
+{
+ "ad": "Mother tongue map",
+ "baslik": "Mother tongue",
+ "kisa": "Mother tongue",
+ "aciklama": "Which languages were spoken in which province of Turkey? Mother tongue results of the 1927–1965 censuses, province by province.",
+ "metin": "Mother tongue results of Turkey's censuses were not published after 1965. In the seven censuses that were published, which languages were spoken in which province?",
+ "seo_baslik": "Languages of Turkey map: 1927–1965 censuses",
+ "seo_aciklama": "Which mother tongues were spoken in each province? Turkish, Kurdish, Arabic, Zazaki and more in Turkey’s censuses, 1927–1965.",
+ "cevap": "In the 1965 census, 28,289,680 of 31,391,421 people reported Turkish as their mother tongue, 2,219,589 Kurdish, 365,340 Arabic and 150,644 Zazaki. Mother tongue results have not been published since 1965. Source: Turkish general censuses.",
+ "sorular": [
+  [
+   "What were the main mother tongues in Turkey in 1965?",
+   "Turkish (28,289,680), Kurdish (2,219,589), Arabic (365,340) and Zazaki (150,644) were reported most."
+  ],
+  [
+   "How many people speak Kurdish in Turkey today?",
+   "This map cannot tell. No mother tongue results have been published since the 1965 census."
+  ]
+ ],
+ "veri_donemi": "1927–1965 censuses"
+}

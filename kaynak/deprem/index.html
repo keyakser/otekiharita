@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Türkiye deprem haritası</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Saira+Semi+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#eef0e6;--panel:#fbfcf7;--ton:#dfe3d2;--yazi:#1f211a;--ikincil:#565a4b;--cizgi:#c6cbb6;--vurgu:#c4161c;--deniz:#a9c6cb;--baslik:"Saira Semi Condensed",sans-serif}
+.olcek{display:flex;align-items:end;gap:12px}.olcek span{display:grid;justify-items:center;gap:4px;font-size:13px}.olcek i{border:1.5px solid var(--vurgu);background:#c4161c55;border-radius:50%;display:block}
+.tik{display:flex;gap:9px;align-items:center;min-height:34px;font-size:15.5px;cursor:pointer}.tik input{width:20px;height:20px;margin:0;accent-color:var(--yazi)}
+.onlar{display:flex;align-items:flex-end;gap:clamp(4px,1vw,12px);height:290px;border-bottom:2px solid var(--yazi);margin-top:26px}.onlar div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}.onlar i{background:var(--vurgu);display:block;min-height:2px}
+.onluk{display:flex;gap:clamp(4px,1vw,12px)}.onluk span{flex:1;text-align:center;padding-top:7px;font-size:14px}
+@media(max-width:620px){.onlar b{font-size:11px}.onluk span{font-size:11px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Türkiye deprem haritası</h1>
+  <p>1903’ten bugüne kaydedilen depremler ve diri faylar. Bir ile basın, yakınında neler olduğunu görün.</p>
+  <div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="Görünüm"><button data-v="hepsi" aria-pressed="true">Depremler</button><button data-v="kayip" aria-pressed="false">Can kaybı</button></div>
+  <div class="sec" id="esik" role="group" aria-label="En küçük büyüklük"><button data-v="4.5" aria-pressed="false">4,5 ve üzeri</button><button data-v="5" aria-pressed="true">5+</button><button data-v="6" aria-pressed="false">6+</button><button data-v="7" aria-pressed="false">7+</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"><div class="kutu"><div class="olcek" id="olcek"></div><label class="tik"><input type="checkbox" id="fay" checked>Diri faylar</label></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>Can kaybı hangi yıllarda yoğunlaştı?</h2><p>Türkiye’de en az bir kişinin öldüğü bilinen depremler, onar yıllık dönemlerle.</p><div id="onlar"></div></section>
+<section class="alt ton"><h2>Hasar yapan depremler</h2><p>Kandilli Rasathanesi’nin 1903–2014 listesi, sonrası için Vikipedi’nin kaynaklı listesi. Bir satıra basınca haritada açılır.</p><div id="t"></div></section>
+<section class="alt"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar">
+<li><a href="https://earthquake.usgs.gov/fdsnws/event/1/">USGS deprem kataloğu</a>: yer, zaman, büyüklük, derinlik. Kamu malı.</li>
+<li><a href="https://github.com/GEMScienceTools/gem-global-active-faults">GEM Küresel Diri Fay Veritabanı</a> (EMME ve SHARE derlemeleri): faylar. CC BY-SA 4.0. Styron ve Pagani, 2020.</li>
+<li><a href="http://www.koeri.boun.edu.tr/sismo/2/deprem-bilgileri/buyuk-depremler/">Boğaziçi Üniversitesi Kandilli Rasathanesi, büyük depremler</a>: can kaybı ve hasarlı bina, 1903–2014.</li>
+<li><a href="https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/search">NOAA/NCEI önemli depremler veritabanı</a>: karşılaştırma. Kamu malı.</li>
+<li><a href="https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_depremler_listesi">Vikipedi, Türkiye’deki depremler listesi</a>: 2014 sonrası can kaybı. CC BY-SA 4.0.</li>
+<li>Kabartma: Mapzen/AWS Terrain Tiles. İl sınırları: geoBoundaries (CC BY 4.0).</li></ul></section>
+</main>
+<script type="module">
+import{$,$$,harita,al,say,kacis,arama,zaman,cubuklar,tablo,kaynakBagi,notlar,secenek,AZ}from'../ortak/harita.js';
+const D=await al('veri.json'),Q=D.q.map((q,i)=>({no:i,t:q[0],s:q[1],x:q[2],y:q[3],m:q[4],d:q[5],yer:q[6],k:q[7],u:q[8],lo:q[9],la:q[10],yil:+q[0].slice(0,4)}));
+const HS=D.hs.map((h,j)=>({...h,j,yil:+h.t.slice(0,4)}));for(const h of HS)Q[h.i].h=h;
+const FAY=D.fay.map((f,i)=>({c:f[0],tur:f[1],hiz:f[2],p:(()=>{const p=new Path2D();for(let i=0;i<f[0].length;i+=2)i?p.lineTo(f[0][i],f[0][i+1]):p.moveTo(f[0][0],f[0][1]);return p})()}));
+const SIRA=Q.slice().sort((a,b)=>b.m-a.m),AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'],gun=t=>{const[y,a,g]=t.split('-');return`${+g} ${AY[a-1]} ${y}`};
+let kip='hepsi',esik=5,yil=2026,sec=null,il=null,vur=0;
+const cap=m=>1.6+Math.pow(2.05,m-4.5)*1.5,kcap=o=>Math.max(3,Math.sqrt(o)*.42),olc=s=>Math.pow(Math.max(s,.2),.55)*1.25;
+const goster=q=>q.yil<=yil&&(kip==='kayip'?q.h?.o>0:q.m>=esik);
+const km=(a,b,c,d)=>{const p=Math.PI/180;return 12742*Math.asin(Math.sqrt(Math.sin((d-b)*p/2)**2+Math.cos(b*p)*Math.cos(d*p)*Math.sin((c-a)*p/2)**2))};
+const boyu=(q,s)=>(kip==='kayip'?kcap(q.h.o):cap(q.m))*olc(s);
+const H=await harita({el:$('#h'),ad:'Türkiye deprem haritası. İl seçmek için soldaki aramayı kullanabilirsiniz.',pay:()=>innerWidth>860?{s:30,g:70,u:40,a:110}:{s:8,g:8,u:10,a:130},
+ renk:{deniz:'#a9c6cb',komsu:'#c9cfb9',kara:'#dde1ca',sinir:'#5b614655',ilce:'#5b614633',kabartma:.8,yazi:'#1f211a',hale:'#eef0e6d8',vurgu:'#1f211a'},
+ altCiz(c,H){},
+ ciz(c,H,t){const s=H.g.s;if($('#fay').checked){c.lineCap='round';for(const[w,r]of[[3.4,'#eef0e6b0'],[1.5,'#3a1512']]){c.strokeStyle=r;for(const f of FAY){c.lineWidth=(w+(f.hiz>5?1.4:0))/s;c.stroke(f.p)}}}
+  H.ekranKur();for(const q of SIRA){if(!goster(q))continue;const[x,y]=H.ekran(q.x,q.y);if(x<-60||y<-60||x>H.W+60||y>H.Y+60)continue;const r=boyu(q,s),yeni=Z?.oynuyor&&yil-q.yil<2;c.beginPath();c.arc(x,y,r,0,7);c.fillStyle=yeni?'#ffb400d0':q.m>=7?'#c4161c70':'#c4161c48';c.fill();c.lineWidth=q.m>=6?1.6:.8;c.strokeStyle=yeni?'#7a2b00':'#9c0f14';c.stroke()}
+  if(sec){const[x,y]=H.ekran(sec.x,sec.y),u=AZ?.4:((t/1600)%1),r=Math.max(6,(sec.h?.o>0&&kip==='kayip'?kcap(sec.h.o):cap(sec.m))*olc(s));c.lineWidth=2.5;c.strokeStyle='#1f211a';c.beginPath();c.arc(x,y,r+3,0,7);c.stroke();c.globalAlpha=1-u;c.beginPath();c.arc(x,y,r+3+u*34,0,7);c.stroke();c.globalAlpha=1}
+  if(il){const i=H.il[il],[x,y]=H.ekran(...i.m),r=100/YAR(i)*s;c.setLineDash([6,6]);c.lineWidth=2;c.strokeStyle='#1f211a';c.beginPath();c.arc(x,y,r,0,7);c.stroke();c.setLineDash([]);c.fillStyle='#1f211a';c.fillRect(x-3.5,y-3.5,7,7)}},
+ isabet(x,y,H){const s=H.g.s;let e=null,u=1e9;for(const q of SIRA){if(!goster(q))continue;const d=Math.hypot(q.x-x,q.y-y)*s,r=Math.max(boyu(q,s),7);if(d<r&&d-r*.0<u){u=d;e=q}}if(e)return{q:e,no:e.no};
+  if($('#fay').checked&&s>1.2){let b=null,m=7/s;for(const f of FAY)for(let i=0;i<f.c.length-2;i+=2){const[a,q,c,d]=f.c.slice(i,i+4),l=(c-a)**2+(d-q)**2||1,v=Math.max(0,Math.min(1,((x-a)*(c-a)+(y-q)*(d-q))/l)),h=Math.hypot(a+v*(c-a)-x,q+v*(d-q)-y);if(h<m){m=h;b=f}}if(b)return{fay:b}}},
+ ipucu:o=>o.q?`<b>${kacis(o.q.yer)}</b>${gun(o.q.t)}, büyüklük ${say(o.q.m,1)}${o.q.h?.o?`<br>${say(o.q.h.o)} ölüm`:''}`:o.fay?`<b>${{n:'Normal',s:'',t:'Ters'}[0]||o.fay.tur[0].toLocaleUpperCase('tr')+o.fay.tur.slice(1)} fay</b>${o.fay.hiz?`Yılda yaklaşık ${say(o.fay.hiz,1)} mm kayıyor`:'Kayma hızı bilinmiyor'}`:`<b>${H.il[o.il].n}</b><span>100 km çevresine bakmak için basın</span>`,
+ tikla(o){if(!o)return ozet();if(o.q)deprem(o.q);else if(o.il)ilAc(o.il)}});
+$('.yuk').remove();
+function YAR(i){const la=Math.atan(Math.sinh(Math.PI*(1-2*(i.m[1]+24064)/65536)));return 40075*Math.cos(la)/65536}
+const yerEnlem=i=>{const[x,y]=i.m;return[(x+37120)/65536*360-180,Math.atan(Math.sinh(Math.PI*(1-2*(y+24064)/65536)))*180/Math.PI]};
+const Z=zaman($('#z'),{bas:1903,son:2026,deger:2026,hiz:190,isaret:innerWidth>700?[1912,1939,1967,1999,2023]:[1939,1999],degis:v=>{yil=v;H.kirlet();if(!sec&&!il)ozet()}});
+const olcek=()=>{$('#olcek').innerHTML=(kip==='kayip'?[100,1000,10000]:[5,6,7]).map(v=>{const r=(kip==='kayip'?kcap(v):cap(v))*olc(H.g.s)*2;return`<span><i style="width:${r}px;height:${r}px"></i>${kip==='kayip'?say(v)+' ölüm':say(v,0)}</span>`}).join('')};
+let os=0;const os2=()=>{if(Math.abs(H.g.s-os)>.05){os=H.g.s;olcek()}requestAnimationFrame(os2)};os2();
+const bur=(q,f)=>`<button type="button" data-q="${q.no}"><b>${kacis(q.h?.y||q.yer)}</b><span>${f?f(q):say(q.m,1)}</span><small>${gun(q.h?.t||q.t)}${q.h?.o?`, ${say(q.h.o)} ölüm`:''}</small></button>`;
+const listele=(L,f)=>`<ul class="liste">${L.map(q=>`<li>${bur(q,f)}</li>`).join('')}</ul>`;
+function ozet(){sec=null;il=null;H.secili=null;H.surekli(null);const G=Q.filter(q=>q.yil<=yil&&q.m>=esik),K=HS.filter(h=>h.yil<=yil&&h.o);
+ if(kip==='kayip')$('#a').innerHTML=`<p class="buyuk">${say(K.reduce((a,h)=>a+h.o,0))}</p><p>kişi, ${yil===2026?'1903’ten bugüne':`1903–${yil} arasında`} ${say(K.length)} depremde öldü.</p><h3>En çok can alan depremler</h3>${listele(K.sort((a,b)=>b.o-a.o).slice(0,10).map(h=>Q[h.i]),q=>say(q.h.o))}`;
+ else $('#a').innerHTML=`<p class="buyuk">${say(G.length)}</p><p>deprem, büyüklüğü ${say(esik,esik%1?1:0)} ve üzeri, ${yil===2026?'1903’ten bugüne':`${yil} sonuna kadar`} Türkiye ve yakın çevresinde.</p>${esik<5?'<p class="uyari">5’ten küçük depremler 1970’lerden önce çoğunlukla kaydedilmedi. Eski yıllar bu yüzden sakin görünür.</p>':''}<h3>En büyükler</h3>${listele(G.sort((a,b)=>b.m-a.m).slice(0,10))}`;bagla()}
+function deprem(q){sec=q;il=null;H.secili=null;H.surekli(AZ?null:()=>true);const h=q.h;if(!goster(q)){if(q.yil>yil)Z.kur(q.yil)}
+ $('#a').innerHTML=`<div class="bas"><div><h2>${kacis(h?.y||q.yer)}</h2><p class="alt1">${gun(h?.t||q.t)}${q.s&&!h?`, dünya saatiyle ${q.s}`:''}</p></div><button class="kapa" aria-label="Kapat">×</button></div>
+ <div class="ikili"><div><p class="buyuk">${say(q.m,1)}</p><p>büyüklük</p></div>${h?.o!=null?`<div><p class="buyuk">${say(h.o)}</p><p>ölüm</p></div>`:''}</div>
+ <dl class="kv"><dt>Merkez üssü</dt><dd>${kacis(q.yer)}</dd>${q.d?`<dt>Derinlik</dt><dd>${q.d} km</dd>`:''}${h?.b?`<dt>Hasarlı bina</dt><dd>${say(h.b)}</dd>`:''}${h?.s?`<dt>En yüksek şiddet</dt><dd>${h.s}</dd>`:''}${h&&Math.abs(h.mk-q.m)>=.1&&h.k==='KOERI'?`<dt>Kandilli’ye göre</dt><dd>${say(h.mk,1)}</dd>`:''}</dl>
+ ${h?.n?`<p class="uyari">${kacis(h.n)}</p>`:''}${kaynakBagi([q.u&&'https://earthquake.usgs.gov/earthquakes/eventpage/'+q.u,h&&(h.k==='KOERI'?'http://www.koeri.boun.edu.tr/sismo/2/deprem-bilgileri/buyuk-depremler/':'https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_depremler_listesi')])}<button type="button" class="dugme" id="yk">Haritada yakınlaş</button>`;$('#yk').onclick=()=>H.noktaGit(q.x,q.y,3.2);bagla();H.kirlet()}
+function ilAc(k){il=k;sec=null;H.secili=k;H.surekli(null);const i=H.il[k],[lo,la]=yerEnlem(i),Y=Q.map(q=>({q,u:km(lo,la,q.lo,q.la)})).filter(x=>x.u<=100&&x.q.m>=5),b=Y.slice().sort((a,b)=>b.q.m-a.q.m),o=Y.filter(x=>x.q.h?.o).reduce((a,x)=>a+x.q.h.o,0),alti=Y.filter(x=>x.q.m>=6).length;
+ $('#a').innerHTML=`<div class="bas"><div><h2>${i.n}</h2><p class="alt1">il merkezinin 100 km çevresi, 1903’ten beri</p></div><button class="kapa" aria-label="Kapat">×</button></div>
+ <div class="ikili"><div><p class="buyuk">${say(Y.length)}</p><p>deprem, 5 ve üzeri</p></div><div><p class="buyuk">${say(alti)}</p><p>deprem, 6 ve üzeri</p></div></div>${b.length?`${onYil(Y.map(x=>x.q))}<h3>En büyükleri</h3>${listele(b.slice(0,8).map(x=>x.q),q=>say(q.m,1))}`:'<p class="uyari">Bu çevrede 5 ve üzeri kayıtlı deprem yok. Kayıt yaklaşık 120 yıllık; bu, tehlike olmadığı anlamına gelmez.</p>'}`;bagla();H.kirlet()}
+const onYil=L=>{const w=340,h=92,X=y=>8+(y-1903)/123*(w-16);return`<svg class="cizgi" viewBox="0 0 ${w} ${h}" role="img" aria-label="Depremlerin yıllara dağılımı"><path d="M0 ${h-20}H${w}" stroke="var(--yazi)"/>${L.map(q=>`<circle cx="${X(q.yil+(+q.t.slice(5,7)-1)/12).toFixed(1)}" cy="${(h-20-(q.m-4.6)*20).toFixed(1)}" r="${(q.m-3.2).toFixed(1)}" fill="#c4161c66" stroke="#9c0f14"/>`).join('')}<text class="y" x="2" y="${h-4}">1903</text><text class="y" x="${w-2}" y="${h-4}" text-anchor="end">2026</text></svg>`};
+function bagla(){$('.kapa')?.addEventListener('click',()=>{ozet();H.kirlet()});$$('#a [data-q]').forEach(b=>b.onclick=()=>{const q=Q[b.dataset.q];deprem(q);H.noktaGit(q.x,q.y,2.2);if(innerWidth<861)$('#h').scrollIntoView({behavior:AZ?'auto':'smooth',block:'start'})})}
+secenek($('#kip'),v=>{kip=v;$('#esik').hidden=v==='kayip';olcek();ozet();H.kirlet()});secenek($('#esik'),v=>{esik=+v;ozet();H.kirlet()});$('#fay').onchange=()=>H.kirlet();
+arama($('#ara'),{yer:'İl ya da deprem ara',ad:'İl ya da deprem ara',liste:()=>[...H.iller.map(i=>({a:i.n,b:'il',v:{k:i.k}})),...HS.map(h=>({a:h.y,ek:h.yil,b:`${h.yil}, ${say(Q[h.i].m,1)}`,v:{q:Q[h.i]}}))],sec:v=>{if(v.k){ilAc(v.k);H.ilGit(v.k)}else{deprem(v.q);H.noktaGit(v.q.x,v.q.y,2.2)}}});
+const on={};for(const h of HS)if(h.o){const d=Math.floor(h.yil/10)*10;on[d]=(on[d]||0)+h.o}const O=[];for(let d=1900;d<=2020;d+=10)O.push([d,on[d]||0]);const en=Math.max(...O.map(o=>o[1]));
+$('#onlar').innerHTML=`<div class="onlar" role="img" aria-label="${O.map(o=>o[0]+'lar: '+say(o[1])).join(', ')}">${O.map(o=>`<div><b>${say(o[1])}</b><i style="height:${o[1]/en*88}%"></i></div>`).join('')}</div><div class="onluk" aria-hidden="true">${O.map(o=>`<span>${o[0]}’${[1920,1950,1970,1980,2020].includes(o[0])?'ler':'lar'}</span>`).join('')}</div>`;
+tablo($('#t'),{sutun:[{b:'Yer',v:h=>h.y},{b:'Tarih',v:h=>h.t,y:h=>gun(h.t)},{b:'Büyüklük',v:h=>Q[h.i].m,y:h=>say(Q[h.i].m,1),sayi:1},{b:'Ölüm',v:h=>h.o,y:h=>h.o==null?'–':say(h.o),sayi:1},{b:'Hasarlı bina',v:h=>h.b,y:h=>h.b==null?'–':say(h.b),sayi:1}],veri:()=>HS,sira:3,yon:-1,ilk:12,tikla:h=>{const q=Q[h.i];deprem(q);H.noktaGit(q.x,q.y,2.2);scrollTo({top:0,behavior:AZ?'auto':'smooth'})}});
+$('#n').innerHTML=notlar([{b:'Harita kehanet değildir',m:'Geçmiş depremleri ve bilinen fayları gösterir. Bir yerde depremin ne zaman olacağını söylemez. Resmî tehlike değeri için AFAD’ın deprem tehlike haritasına bakın.',u:'https://tdth.afad.gov.tr/'},{b:'Eski kayıtlar eksik',m:'1960’lardan önce az sayıda ölçüm istasyonu vardı. Küçük ve orta büyüklükteki depremlerin çoğu kataloğa girmedi; sayının sonradan artması depremlerin arttığını göstermez.'},{b:'Ölüm sayıları kaynağa göre değişir',m:'1912 Mürefte depremi için Kandilli 216, NOAA 2.800 ölüm yazıyor. 1914 Burdur için sayılar 300 ve 4.000. Burada Kandilli’nin sayıları kullanıldı. 1926 ve 1930’daki iki deprem sınırda oldu; ölenlerin bir bölümü Ermenistan ve İran’da olabilir.',u:['http://www.koeri.boun.edu.tr/sismo/2/deprem-bilgileri/buyuk-depremler/','https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/search']},{b:'Fay çizgileri yaklaşıktır',m:'Faylar bölgesel bir derlemeden alındı ve sadeleştirildi. Bir binanın fay üzerinde olup olmadığını bu haritadan çıkaramazsınız; bunun için MTA’nın diri fay haritası ve zemin etüdü gerekir.',u:'https://www.mta.gov.tr/'}]);
+ozet();const m=/^#il=(\d+)/.exec(location.hash);if(m&&H.il[m[1]]){ilAc(+m[1]);H.ilGit(+m[1])}
+</script></body></html>

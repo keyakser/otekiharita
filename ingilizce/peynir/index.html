@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Cheese map</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff;--zemin:#f2f8ec;--ton:#dfeed3;--yazi:#17301a;--ikincil:#4e6550;--cizgi:#c6dbb9;--vurgu:#2c7a34;--deniz:#cbe2ea;--baslik:"Bricolage Grotesque",sans-serif;--baslikKalin:800}
+
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Cheese map</h1><p>Which cheese is made where? Tap a cheese to see its milk, how it is made, its area and the source.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Type of cheese"></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="sut"><h2>From which milk?</h2><p id="trAlt"></p><div id="tr"></div></section>
+<section class="alt ton" id="uretim"><h2>How much cheese is made?</h2><p id="urAlt"></p><div id="ur"></div></section>
+<section class="alt" id="hep"><h2>All cheeses</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="peynir.js"></script></body></html>

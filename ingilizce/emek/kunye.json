@@ -1,0 +1,21 @@
+{
+ "ad": "Turkey labor map",
+ "baslik": "Turkey labor map",
+ "kisa": "Labor",
+ "aciklama": "1,847 factories and industrial firms with 100 or more workers. Power plants, dams, mines and provincial income.",
+ "metin": "1,847 factories and industrial firms with 100 or more workers: what they make, how many people work there, who owns them. Power plants, dams and mines are on separate layers.",
+ "seo_baslik": "Turkey industrial map: major factories",
+ "seo_aciklama": "1,847 factories with 100+ workers, plus power plants, dams, mines and provincial income.",
+ "cevap": "The map shows 1,847 factories and industrial firms with 100 or more workers whose name and place are known; clothing (405), food (340) and textiles (213) lead. The list is not complete: social security data counted 6,321 manufacturing workplaces of that size in 2025.",
+ "sorular": [
+  [
+   "How many factories in Turkey have 100 or more workers?",
+   "Social security data counted 6,321 manufacturing workplaces in 2025. The map has 1,847 records named in open sources."
+  ],
+  [
+   "Which sector has the most factories on the map?",
+   "Clothing, with 405. Food (340) and textiles (213) follow."
+  ]
+ ],
+ "veri_donemi": "employment figures 2013–2025"
+}

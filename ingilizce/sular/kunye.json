@@ -1,0 +1,20 @@
+{
+ "ad": "Places under water",
+ "baslik": "Places under water",
+ "kisa": "Under water",
+ "aciklama": "Villages, towns and historical sites submerged by dam lakes: which dam, what year, where people moved.",
+ "metin": "Villages, towns and ancient mounds under dam lakes. Move through the years and watch the lakes fill, from Keban to Ilısu.",
+ "seo_baslik": "Villages flooded by dams in Turkey: map",
+ "seo_aciklama": "Which villages and historic sites went under which reservoir? Sourced places by dam and year: Ilısu, Atatürk, Keban.",
+ "cevap": "The map records 359 places wholly or partly flooded, plus 151 whose extent of flooding is unknown. Most are on the Ilısu (82), Atatürk (79) and Keban (65) reservoirs. There is no official list.",
+ "sorular": [
+  [
+   "How many places did the Ilısu Dam affect?",
+   "The map records 82 places on the Ilısu reservoir. It began filling in 2019."
+  ],
+  [
+   "Is there an official list of flooded villages?",
+   "No open official list was found. The map shows only places with a source."
+  ]
+ ]
+}

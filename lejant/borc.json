@@ -1,0 +1,1 @@
+{"alti":".har","canli":"#leg","cip":0,"izle":"#kat,#olc","legSec":"#harita:not(:has(#kat [data-v=vergi][aria-pressed=true])) #olc [aria-pressed=true]"}

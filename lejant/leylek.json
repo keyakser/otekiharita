@@ -1,0 +1,24 @@
+{
+ "leg": 0,
+ "cip": 0,
+ "grup": [
+  {"b": ["Uçuşta", "In flight"], "o": [
+    ["<svg width=\"24\" height=\"14\" viewBox=\"0 0 24 14\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"7\" rx=\"10\" ry=\"4.500\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><ellipse cx=\"12\" cy=\"7\" rx=\"10\" ry=\"4.500\" fill=\"none\" stroke=\"#33211b\" stroke-opacity=\".45\" stroke-width=\".8\"/></svg>", "", ["Kuşların konduğu yer", "Where birds land"]],
+    ["<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\" aria-hidden=\"true\"><path d=\"M6 9.500a4 4 0 0 1 1-7.500 5 5 0 0 1 9-.500 4 4 0 0 1 5 4 2.500 2.500 0 0 1 0 4z\" fill=\"#fff\" stroke=\"#33211b\" stroke-opacity=\".45\"/><g fill=\"#e0b48a\"><circle cx=\"9\" cy=\"13\" r=\"1.200\"/><circle cx=\"14\" cy=\"12\" r=\"1.200\"/><circle cx=\"18\" cy=\"14\" r=\"1.200\"/><circle cx=\"12\" cy=\"16.500\" r=\"1.200\"/></g></svg>", "", ["Yükselen sıcak hava, yeri temsilî", "Rising warm air, placed for illustration"]],
+    ["cizgi", "#cc4d29", ["Vericili leyleğin gerçek yolu", "Real route of a tagged stork"]]
+  ]},
+  {"b": ["Küçük harita", "Small map"], "ne": "#kip [data-v=yol][aria-pressed=true]", "o": [
+    ["<svg width=\"14\" height=\"16\" viewBox=\"0 0 14 16\" aria-hidden=\"true\"><path d=\"M7 1L13 15L7 11.500L1 15Z\" fill=\"#33211b\"/></svg>", "", ["Leylek", "Stork"]],
+    ["cizgi", "#b5391c", ["İzlediğiniz yol", "Route you follow"]],
+    ["cizgi", "#33211b", ["Uçtuğunuz yol", "Path you flew"]],
+    ["<svg width=\"28\" height=\"14\" viewBox=\"0 0 28 14\" aria-hidden=\"true\"><path d=\"M2 7H26\" stroke=\"#b5391c\" stroke-opacity=\".45\" stroke-width=\"1.500\"/></svg>", "", ["Vericili leylekler", "Tagged storks"]],
+    ["nokta", "#6e5147", ["Konma yeri", "Landing place"]]
+  ]},
+  {"b": ["Küçük harita", "Small map"], "ne": "#kip [data-v=ser][aria-pressed=true]", "o": [
+    ["<svg width=\"14\" height=\"16\" viewBox=\"0 0 14 16\" aria-hidden=\"true\"><path d=\"M7 1L13 15L7 11.500L1 15Z\" fill=\"#33211b\"/></svg>", "", ["Leylek", "Stork"]],
+    ["cizgi", "#33211b", ["Uçtuğunuz yol", "Path you flew"]],
+    ["<svg width=\"28\" height=\"14\" viewBox=\"0 0 28 14\" aria-hidden=\"true\"><path d=\"M2 7H26\" stroke=\"#b5391c\" stroke-opacity=\".45\" stroke-width=\"1.500\"/></svg>", "", ["Vericili leylekler", "Tagged storks"]],
+    ["nokta", "#6e5147", ["Konma yeri", "Landing place"]]
+  ]}
+ ]
+}

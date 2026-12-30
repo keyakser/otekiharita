@@ -1,0 +1,21 @@
+{
+ "ad": "The market place",
+ "baslik": "Market place",
+ "kisa": "Market",
+ "aciklama": "Grab a crate and empty it over Turkey. Every hazelnut, apricot and tea leaf rolls to the province where it grows and piles up there.",
+ "metin": "Empty a crate of hazelnuts over the map and each one rolls home: Ordu ends up with 349, Rize gets 65% of the tea.",
+ "seo_baslik": "Which Turkish province grows the most? Crops",
+ "seo_aciklama": "The top province for 127 crops: watch hazelnuts, tea, apricots and olives pile up where they grow.",
+ "cevap": "For 127 crops the map shows the leading province: Antalya is first in 11, İzmir and Mersin in 9 each, and Bursa grows 90% of raspberries. Source: TurkStat 2021–2025.",
+ "sorular": [
+  [
+   "Which province leads in the most crops?",
+   "Antalya, which ranks first in 11 crops."
+  ],
+  [
+   "Where are Turkey’s raspberries grown?",
+   "In Bursa, which grows 90% of them."
+  ]
+ ],
+ "veri_donemi": "2021–2025 average"
+}

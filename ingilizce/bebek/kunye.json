@@ -1,0 +1,21 @@
+{
+ "ad": "Baby names",
+ "baslik": "Baby names",
+ "kisa": "Baby names",
+ "aciklama": "The most-given girls' and boys' names in all 81 provinces, 2018 to 2025. Click a name to see how it ranks in each province.",
+ "metin": "Zeynep was first in 68 provinces in 2018 and in 5 in 2025. Alya and Gökçe now lead. Which name is given most in your province?",
+ "seo_baslik": "Most popular baby names in Turkey 2025, by province",
+ "seo_aciklama": "Alya was Turkey’s top girls’ name in 2025 (8,739 babies, first in 32 provinces). Map of baby names 2018–2025 from TurkStat.",
+ "cevap": "In 2025 the most popular girls’ name in Turkey was Alya, given to 8,739 babies and ranked first in 32 provinces, followed by Defne (7,716), Gökçe (7,582) and Zeynep (6,228). Source: TurkStat.",
+ "sorular": [
+  [
+   "What was the most popular girls’ name in Turkey in 2025?",
+   "Alya. It was given to 8,739 babies and ranked first in 32 provinces."
+  ],
+  [
+   "What was the most popular boys’ name in Turkey in 2025?",
+   "Alparslan came first and Göktuğ second. Alparslan led in 31 provinces and Göktuğ in 28."
+  ]
+ ],
+ "veri_donemi": "2018–2025"
+}

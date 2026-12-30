@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Churches, monasteries, synagogues</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#1a3463;--zemin:#142a52;--ton:#1a3463;--yazi:#f4f0e4;--ikincil:#bcc8de;--cizgi:#3a5688;--vurgu:#f2c14e;--vurguYazi:#142a52;--deniz:#0e1e3c;--baslik:Marcellus,serif;--baslikKalin:400}
+.kimlik h1{font-size:clamp(33px,2.9vw,46px);line-height:1.06}.ayrinti h2{font-size:30px;line-height:1.12}.ayrinti h3,.alt h3{font-size:21px}.buyuk{font-size:60px}.urunsec{display:block;width:100%;margin-top:10px;min-height:44px;padding:0 12px;font:600 16px Overpass,sans-serif;color:var(--yazi);background:var(--panel);border:1.5px solid var(--cizgi);border-radius:8px}.yigin{display:grid;gap:12px;max-width:980px}.yigin>div{display:grid;grid-template-columns:200px 1fr 56px;gap:14px;align-items:center}.yigin b{font-weight:600}.yigin p{display:flex;margin:0;height:26px;gap:2px}.yigin i{display:block;min-width:1px}.yigin span{text-align:right;font-variant-numeric:tabular-nums}.anah{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0 0 18px;padding:0;list-style:none}.anah i{display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:-1px}.saha{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:30px 44px}.saha .kare{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;margin:10px 0 12px}.saha .kare i{aspect-ratio:3/4;border-radius:99px 99px 0 0;background:var(--vurgu)}.saha .kare i.y{background:none;box-shadow:inset 0 0 0 1px #8ea2c8}.saha .kare i.g{background:#5b76a8}.saha h3{font-size:28px;margin:0}@media(max-width:860px){.yigin>div{grid-template-columns:1fr 48px;gap:4px 10px}.yigin p{grid-column:1/-1;grid-row:2}#grup{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-18px;padding-right:18px}#grup button{flex:none}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Churches, monasteries, synagogues</h1><p>Which are open for worship, which became mosques or museums, which were destroyed? Tap a building or a province.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Present status"></div><select id="top" class="urunsec" aria-label="Community"></select></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="durum"><h2>What state are they in today?</h2><p id="duAlt"></p><div id="du"></div></section>
+<section class="alt ton" id="saha"><h2>Searched village by village, how many were found?</h2><p id="saAlt"></p><div id="sa"></div></section>
+<section class="alt" id="iller"><h2>How many buildings are recorded in each province?</h2><p id="ilAlt"></p><div id="il"></div></section>
+<section class="alt ton" id="hep"><h2>All buildings</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="ibadet.js"></script></body></html>

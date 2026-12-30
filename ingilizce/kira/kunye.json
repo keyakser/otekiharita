@@ -1,0 +1,21 @@
+{
+ "ad": "Rent and home prices",
+ "baslik": "Rent and home prices",
+ "kisa": "Rent",
+ "aciklama": "How many years of minimum wage does a 100 m² home cost? Home prices, rent, share of renters and home sales by province, 2010 to 2026.",
+ "metin": "A 100 m² home costs 27 years of minimum wage in İstanbul and 6.5 in Ağrı. Tap your province and go year by year.",
+ "seo_baslik": "Turkey rent and house price map 2026",
+ "seo_aciklama": "A 100 m² home costs 16 years of minimum wage in Turkey, 27 in Istanbul. Rent and sales by province.",
+ "cevap": "In July–September 2026 a 100 m² home in Turkey cost 16 years of the net minimum wage (TL 5.4 million, at a monthly wage of TL 28,076): 27 years in Istanbul, 25 in Muğla, 6.5 in Ağrı. Source: Central Bank.",
+ "sorular": [
+  [
+   "How many years of minimum wage does a home cost in Turkey?",
+   "A 100 m² home costs 16 years of the full net minimum wage nationwide."
+  ],
+  [
+   "Where are homes cheapest relative to the minimum wage?",
+   "In Ağrı, where a 100 m² home costs 6.5 years of wages."
+  ]
+ ],
+ "veri_donemi": "July–September 2026"
+}

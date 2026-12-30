@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Month’s end</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{color-scheme:light;--zemin:#ffffff;--panel:#ffffff;--ton:#fbe9e6;--yazi:#1a1110;--ikincil:#5f4c49;--cizgi:#dcc6c2;--vurgu:#c8161d;--vurguYazi:#ffffff;--deniz:#cf1b21;--baslik:"Archivo Black",sans-serif;--baslikKalin:400}
+.kimlik{gap:9px;padding-bottom:10px}.kimlik h1{font-size:clamp(44px,4.2vw,64px);letter-spacing:-.045em;line-height:.9;color:var(--vurgu)}.buyuk{font-size:46px;letter-spacing:-.035em}.ayrinti h2{font-size:30px;letter-spacing:-.03em}.ayrinti h3,.alt h3{font-size:18px;letter-spacing:-.01em}.alt h2{letter-spacing:-.035em}.ne{font-weight:600;font-size:19px;line-height:1.36}
+.gel{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:0 10px;border-bottom:3px solid var(--yazi)}.gel label{font-weight:600}.gel input{border:0;background:none;font:400 34px/1.1 var(--baslik);letter-spacing:-.03em;text-align:end;padding:2px 0 0;width:100%;font-variant-numeric:tabular-nums}.gel span{font-weight:700;font-size:18px}
+.sec{gap:5px}.sec button{font-size:14.5px;min-height:36px;padding:3px 9px 0;border-radius:3px}.sat2{display:grid;grid-template-columns:52px minmax(0,1fr);align-items:center;gap:8px}.sat2+.sat2{margin-top:7px}#ayar summary{display:none}.sat2>span{font-weight:600;font-size:15px;line-height:1.2}
+.harita{display:grid;grid-template-columns:minmax(300px,37%) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:0 26px;padding:26px 24px 20px;color:#fff}
+#tak{position:relative;align-self:center;justify-self:center;width:min(100%,380px);height:min(100%,560px);perspective:1500px;user-select:none;-webkit-user-select:none;margin-left:12px}
+#tak .ark{position:absolute;inset:26px 0 0;background:#f4ece6;box-shadow:0 1px 0 #d8c8c0,0 5px 0 #f7f0eb,0 6px 0 #d8c8c0,0 10px 0 #f7f0eb,0 11px 0 #cdbbb3,0 30px 34px -8px #6b060a}
+#tak .cilt{position:absolute;left:-9px;right:-9px;top:0;height:44px;background:#17110f;z-index:6;display:flex;align-items:center;justify-content:space-between;padding:3px 18px 0;font-weight:700;font-size:16px;color:#fff}
+#tak .cilt::after{content:"";position:absolute;left:9px;right:9px;top:100%;height:7px;background:linear-gradient(135deg,#fffdfb 25%,#0000 25.5%) 0 0/9px 9px,linear-gradient(225deg,#fffdfb 25%,#0000 25.5%) 0 0/9px 9px;z-index:7}
+.yap{position:absolute;inset:26px 0 0;background:#fffdfb;color:#1a1110;transform-origin:50% 0;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:26px 24px 20px;touch-action:pan-y;cursor:grab;border:0;text-align:start;backface-visibility:hidden}
+.yap:active{cursor:grabbing}.yap .no{display:grid;place-items:center;font:400 clamp(150px,min(20vw,34vh),272px)/.8 var(--baslik);letter-spacing:-.07em;color:var(--vurgu);padding-right:.05em;font-variant-numeric:tabular-nums}
+.yap .cep{border-top:3px solid #1a1110;padding-top:10px;display:grid;grid-template-columns:1fr auto;gap:2px 12px;font-size:16px;line-height:1.35}.yap .cep b{font:400 27px/1.1 var(--baslik);letter-spacing:-.03em;font-variant-numeric:tabular-nums;grid-column:1/-1}.yap .cep i{font-style:normal;color:#5f4c49}.yap .cep i:nth-of-type(even){text-align:end;font-weight:700;color:#1a1110;font-variant-numeric:tabular-nums}.yap .cep em{font-style:normal;grid-column:1/-1;font-weight:600}
+.yap .no.iki{font-size:clamp(140px,min(16.5vw,30vh),226px)}.yap.son .no{color:#1a1110}.mur{position:absolute;left:50%;top:59%;transform:translate(-50%,-50%) rotate(-11deg);border:6px solid var(--vurgu);color:var(--vurgu);background:#fffdfbe8;font:400 clamp(28px,2.9vw,42px)/1.02 var(--baslik);letter-spacing:-.03em;padding:10px 16px 8px;text-align:center;white-space:nowrap}.mur.iyi{border-color:#1a1110;color:#1a1110}
+#sag{position:relative;display:grid;align-content:center;gap:14px}#sag h2{font-size:clamp(24px,2.35vw,36px);letter-spacing:-.035em;line-height:1.05;max-width:17em;padding:6px 4px 0}#m{position:relative;aspect-ratio:2.16;min-height:0}#m .yakin{display:none}#sag p{font-size:15.5px;font-weight:600;padding:0 4px}
+#m .ipucu{color:var(--yazi)}
+#alt3{grid-column:1/-1;display:flex;gap:14px;align-items:center;margin-top:14px}#alt3 .oynat{background:#fff;color:#c8161d;border-radius:3px}
+#gun{flex:1;display:grid;grid-template-columns:repeat(30,1fr);gap:4px;height:48px;touch-action:pan-y;cursor:ew-resize;outline-offset:4px}#gun:focus-visible{outline-color:#fff}#gun i{font-style:normal;font-weight:700;font-size:14px;display:grid;place-items:center;padding-top:3px;background:#fff;color:#1a1110;font-variant-numeric:tabular-nums}#gun i.ile{background:#f6b7b1}#gun i.bos{background:none;color:#ffffff;border:1.5px dashed #ffffffa8}#gun i.on{background:#1a1110;color:#fff}
+.butce{list-style:none;margin:12px 0 0;padding:0}.butce li{display:grid;grid-template-columns:1fr auto;padding:8px 0 6px;border-top:1px solid var(--cizgi)}.butce li b{font-variant-numeric:tabular-nums}.butce li:last-child{border-top:3px solid var(--yazi)}
+.mtr{display:grid;gap:0;max-width:900px}.mtr table td,.mtr table th{padding-right:12px}.mtr td.n b{font:400 24px/1 var(--baslik)}
+@media(max-width:860px){.harita{display:flex;flex-direction:column;height:auto!important;padding:18px 14px 16px;gap:14px}#tak{height:372px;width:min(100%,300px);margin:0 auto}.yap{padding:20px 18px 14px}.yap .no,.yap .no.iki{font-size:140px}.mtr table{min-width:0!important}.mtr table td,.mtr table th{padding-right:6px;white-space:normal}.mtr td.n b{font-size:20px}.mur{font-size:30px}#sag{display:block}#m{margin-top:8px}#ayar summary{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:46px;border-block:1px solid var(--cizgi);font-size:15.5px;cursor:pointer;list-style:none;margin-bottom:4px}#ayar summary::-webkit-details-marker{display:none}#ayar summary b{text-decoration:underline;text-underline-offset:3px}#ayar[open]{padding-bottom:4px}#sag h2{font-size:23px}#alt3{margin:0;gap:8px}#gun{grid-template-columns:repeat(15,1fr);height:62px;gap:3px}#gun i{font-size:14px}.kimlik h1{font-size:44px!important}.sat2 .sec{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}.sat2 .sec button{flex:none;min-height:42px}#hazir{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px}#hazir button{flex:none;min-height:44px}}
+@media(min-width:861px) and (max-height:820px),(min-width:861px) and (max-width:1200px){.kimlik{padding-top:14px;gap:6px}.kimlik h1{font-size:40px}.kimlik>p{font-size:15px;line-height:1.35}.sec button{padding:3px 7px 0;font-size:14px;min-height:33px}.gel input{font-size:28px}}
+@media(min-width:861px) and (max-width:1100px){.harita{grid-template-columns:270px minmax(0,1fr)}#gun i{font-size:0}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Month’s end</h1>
+  <p>Payday was the 1st and the rent is paid. Tear off the pages: how far does the money go?</p>
+  <div class="gel"><label for="gelir">Income</label><input id="gelir" type="text" inputmode="numeric" autocomplete="off" maxlength="9"><span>TL</span></div>
+  <div class="sec" id="hazir" role="group" aria-label="Preset incomes"></div>
+  <details id="ayar" open><summary><span id="ozt"></span><b>Change</b></summary>
+  <div class="sat2"><span>Home</span><div class="sec" id="hane" role="group" aria-label="Who lives at home"></div></div>
+  <div class="sat2"><span>Size</span><div class="sec" id="m2" role="group" aria-label="Size of the home"></div></div>
+  <div class="sat2"><span>Food</span><div class="sec" id="mut" role="group" aria-label="Food spending"></div></div>
+  <div class="sat2"><span>Bills</span><div class="sec" id="fat" role="group" aria-label="Electricity and gas"></div></div></details>
+  <div id="ara"></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Hanging the calendar…</div>
+  <div id="tak"></div>
+  <div id="sag"><h2 id="cumle"></h2><div id="m"></div><p id="hne"></p></div>
+  <div id="alt3"><button type="button" class="oynat" aria-label="Play"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M5 3l12 7-12 7z"/></svg></button><div id="gun" role="slider" tabindex="0" aria-label="Day of the month" aria-valuemin="1" aria-valuemax="30"></div></div>
+ </div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="kac"><h2>How many minimum wages last the month?</h2><p id="kacne"></p><div class="mtr" id="mtr"></div></section>
+<section class="alt ton" id="hep"><h2>The day money runs out, by province</h2><p id="tne"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading notes</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="aysonu.js"></script></body></html>

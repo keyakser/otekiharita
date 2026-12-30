@@ -1,0 +1,54 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Karenin büyüklüğü",
+    "Size of the square"
+   ],
+   "ne": "#kip [data-v=yer][aria-pressed=true]",
+   "o": [
+    [
+     "yok",
+     "kutu",
+     [
+      "Uzaktan bakınca kareler görünsün diye büyütüldü",
+      "Zoomed out, squares are enlarged so they can be seen"
+     ]
+    ],
+    [
+     "yok",
+     "kutu",
+     [
+      "Yakınlaşınca: her nokta yaklaşık 120 metre",
+      "Zoomed in: each dot is about 120 meters"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Zemin",
+    "Background"
+   ],
+   "ne": "#kip [data-v=yer][aria-pressed=true]",
+   "o": [
+    [
+     "kutu",
+     "#50805a",
+     [
+      "1985’te gür yeşil",
+      "Dense green in 1985"
+     ]
+    ],
+    [
+     "kutu",
+     "#ece4c8",
+     [
+      "1985’te çıplak ya da seyrek",
+      "Bare or sparse in 1985"
+     ]
+    ]
+   ]
+  }
+ ]
+}

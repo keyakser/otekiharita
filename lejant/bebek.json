@@ -1,0 +1,14 @@
+{
+ "leg": ["İlin rengi", "Province color"],
+ "grup": [
+  {"ne": "#leg:not(:has([style*=\"c4206a\"])) span:nth-child(8)", "o": [
+    ["yok", "", ["Soluk renkleri birkaç ad paylaşır", "Several names share the paler colors"]]
+  ]},
+  {"b": ["İlin üstündeki yazı", "Text on the province"], "ne": "#leg:not(:has([style*=\"c4206a\"]))", "o": [
+    ["yok", "", ["O ilde birinci olan ad", "The top name there"]]
+  ]},
+  {"b": ["İlin üstündeki sayı", "Number on the province"], "ne": "#leg:has([style*=\"c4206a\"])", "o": [
+    ["yok", "", ["Adın o ilde kaçıncı olduğu", "The name’s rank there"]]
+  ]}
+ ]
+}

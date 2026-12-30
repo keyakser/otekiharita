@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Altıgen İstanbul</title>
+<meta name="claude:search" content="Civilization benzeri 3B altıgen İstanbul haritası. 39 ilçe ve 961 mahallede nüfus, memleket, dil, eğitim, ekonomi, seçim ve deprem verisi mercek mercek gezilir; ilçeler karşılaştırılır, oy değişimi ve sandalye hesabı yapılır, hikâyeler izlenir. Strategy-map atlas of Istanbul, hex map, election explorer.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="İstanbul'un 39 ilçesi ve 961 mahallesi, gerçek verilerle strateji oyunu gibi bir haritada: nüfus, kira, eğitim, ekonomi, seçim, deprem. İndirilebilir raporlar.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://altigen-istanbul.pages.dev/"><meta property="og:title" content="Altıgen İstanbul"><meta property="og:description" content="Gerçek verilerle strateji haritası: 39 ilçe, 961 mahalle, 57 bin altıgen."><meta property="og:image" content="https://altigen-istanbul.pages.dev/kapak.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="simge.svg" type="image/svg+xml"><meta name="theme-color" content="#0f1a2c">
+<link rel="stylesheet" href="css/yazi.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/harita-susler.css">
+<link rel="stylesheet" href="css/tema.css">
+<link rel="stylesheet" href="css/rapor.css">
+<link rel="stylesheet" href="css/kolay.css">
+</head>
+<body>
+<canvas id="harita" aria-label="İstanbul altıgen haritası" tabindex="0"></canvas>
+<div id="etiketler" aria-hidden="true"></div>
+<header id="ust">
+  <button id="marka" type="button"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 35.6 11v18L20 38 4.400 29V11z" fill="#c8433c"/><path d="M8 25h24M10 25v-6h3v-5l1-2 1 2v5h2c0-4 3-7 3-7s3 3 3 7h2v-5l1-2 1 2v5h3v6" fill="none" stroke="#f7efdc" stroke-width="1.900" stroke-linejoin="round"/></svg><span><b data-t="baslik">Altıgen İstanbul</b><small data-t="alt">Gerçek verilerle strateji haritası</small></span></button>
+  <div id="verim"></div>
+  <div id="araKutu"><input id="ara" type="search" autocomplete="off" aria-label="Ara"><div id="araSonuc" hidden></div></div>
+  <div id="arac"></div>
+  <div id="diller" role="group" aria-label="Dil"><button data-dil="tr">TR</button><button data-dil="ku">KU</button><button data-dil="en">EN</button></div>
+</header>
+<nav id="menu"></nav>
+<aside id="mercek" class="pano"></aside>
+<aside id="detay" class="pano" hidden></aside>
+<section id="alt">
+  <div id="lejant" class="pano"></div>
+  <div id="zaman" class="pano"></div>
+</section>
+<div id="mini" class="pano"><canvas id="miniC" width="463" height="304" aria-label="Küçük harita"></canvas><div id="katmanlar"></div></div>
+<div id="ust2"><button id="pusula" type="button"></button><div id="kip" role="group" aria-label="Harita görünümü"><button type="button" data-kip="o"></button><button type="button" data-kip="p"></button></div></div>
+<div id="ipucu" hidden></div>
+<p id="atif"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap katkıcıları</a>, ESA WorldCover, Copernicus</p>
+<section id="karsila" class="pano" role="dialog" aria-modal="false" hidden></section>
+<section id="hikaye" class="pano" hidden></section>
+<main id="ekran" hidden><div id="ekranUst"><h1></h1><span id="ekranPay"></span><button id="ekranKapat" type="button"></button></div><div id="ekranIc"></div></main>
+<div id="acilis"><div><h1>Altıgen İstanbul</h1><p>39 ilçe, 961 mahalle, 57 bin altıgen. Nüfustan seçime, memleketten depreme kadar şehrin gerçek verileri.</p><div id="cubuk"><i></i></div><p id="durum">Veriler yükleniyor</p></div></div>
+<div id="bildirim" role="status"></div>
+<script src="vendor/three.min.js"></script>
+<script src="js/dil.js"></script>
+<script src="js/veri.js"></script>
+<script src="js/ek.js"></script>
+<script src="js/susler.js"></script>
+<script src="js/harita.js"></script>
+<script src="js/cizim.js"></script>
+<script src="js/divan.js"></script>
+<script src="js/arayuz.js"></script>
+<script src="js/siyaset.js"></script>
+<script src="js/ekranlar.js"></script>
+<script src="js/xlsx.js"></script>
+<script src="js/rapor.js"></script>
+<script src="js/hikaye.js"></script>
+<script src="js/kolay.js"></script>
+<script src="js/basla.js"></script>
+</body>
+</html>

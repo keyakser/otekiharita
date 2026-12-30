@@ -1,0 +1,15 @@
+name: Site kuruluyor mu?
+on:
+  push: {branches: [main]}
+  pull_request:
+permissions: {contents: read}
+jobs:
+  kur:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python3 kur.py yayin
+      - name: Sayfalar yerinde mi?
+        run: test -f yayin/index.html && test -f yayin/eski-adi/index.html && test -f yayin/en/index.html

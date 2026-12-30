@@ -1,0 +1,21 @@
+{
+ "ad": "The crowd map",
+ "baslik": "The crowd",
+ "kisa": "Crowd",
+ "aciklama": "If Turkey had 8,457 people, who would live where? Pick a province and watch its people walk home.",
+ "metin": "If Turkey had 8,457 people, 1,531 would live in İstanbul. Pick a province and watch its people walk home.",
+ "seo_baslik": "If Turkey were 8,457 people: a hometown map",
+ "seo_aciklama": "Each figure is 10,000 citizens: where people live and which provinces would grow if everyone went back home.",
+ "cevap": "If Turkey were 8,457 people, each standing for 10,000 citizens, 1,531 would live in Istanbul, 595 in Ankara and 461 in İzmir; 3,747 would live outside their registered province. Source: TurkStat 2025.",
+ "sorular": [
+  [
+   "Which province would grow most if everyone went back home?",
+   "Sivas. In this crowd it would go from 60 to 197 figures."
+  ],
+  [
+   "What does hometown mean here?",
+   "It is the province where a person is registered, which may differ from the birthplace."
+  ]
+ ],
+ "veri_donemi": "2025"
+}

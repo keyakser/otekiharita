@@ -1,0 +1,20 @@
+{
+ "Işık nasıl ölçüldü?": "How was the light measured?",
+ "Uydu, geceleri yerden göğe çıkan ışığı ölçer. 2013–2024 için her yılın nisan, mayıs, ağustos, eylül ve ekim aylarının ortanca parlaklığı alındı; yaz ortası ve kar mevsimi dışarıda bırakıldı. Çok sönük noktalar (1 birimin altı) gürültü sayılıp toplanmadı.": "The satellite measures light that rises from the ground at night. For 2013–2024 we took the median brightness of April, May, August, September and October each year, leaving out midsummer and the snow season. Very dim spots (below 1 unit) were treated as noise and not added.",
+ "Işık zenginlik demek değildir": "Light is not wealth",
+ "Sera, fabrika, maden, havalimanı, otoyol ve petrol sahası da parlar. Seyrek nüfuslu illerde yol ve köy ışıkları az kişiye bölündüğü için kişi başına ışık yüksek çıkar. İstanbul’da ise çok insan aynı lambanın altında yaşar.": "Greenhouses, factories, mines, airports, highways and oil fields shine too. In sparsely populated provinces, road and village lights are divided by few people, so light per person is high. In İstanbul many people live under the same lamp.",
+ "LED’e geçiş": "The switch to LED",
+ "Uydu mavi ışığı iyi görmez. Sokak lambaları LED’e çevrildiğinde yer aynı aydınlıkta kalsa da uydu daha az ışık ölçebilir. Yıldan yıla küçük oynamaları yorumlamayın.": "The satellite does not see blue light well. When street lamps are changed to LED, it may measure less light even if the street is just as bright. Do not read much into small changes from year to year.",
+ "Kişi başına ışık": "Light per person",
+ "İlin toplam ışığı aynı yılın nüfusuna bölündü, Türkiye ortalaması 100 sayıldı. Üst sıralar, hangi sönük ışıkların sayıldığına göre yer değiştiriyor: bütün ışıklar sayılırsa Tunceli ve Ardahan öne geçiyor. İstanbul bu hesapta da sonuncu; ancak yalnız parlak yerler (5 birimin üstü) sayılırsa Artvin, Trabzon ve Ordu onun altına iniyor.": "A province’s total light was divided by its population in the same year, with the national average set to 100. The top ranks depend on which dim lights are counted: if all light is counted, Tunceli and Ardahan move ahead. İstanbul is last in that calculation too; but if only bright places (above 5 units) are counted, Artvin, Trabzon and Ordu fall below it.",
+ "Başka hesapla karşılaştırma": "Checked against another source",
+ "İl toplamları, yıllık uydu ürününü ayrıca toplayan Gece Atlası ile karşılaştırıldı: 2013–2024 arasında bakılan beş yılda iki hesabın uyumu 1 üzerinden 0,997 ile 0,999 arasında. Türkiye toplamındaki artış bizde %89, orada %97 çıkıyor.": "Province totals were compared with Gece Atlası, which adds up the yearly satellite product separately. In the five years checked between 2013 and 2024 the correlation is between 0.997 and 0.999. The national total grew 89% in our calculation and 97% in theirs.",
+ "Sınır ötesi": "Across the border",
+ "Komşu ülkelerin ve Kıbrıs’ın ışıkları yönünüzü bulun diye sönük çizildi, hesaba katılmadı.": "Lights in neighboring countries and Cyprus are drawn dimly to help you find your way. They are not counted.",
+ "Dünya Bankası, NOAA ve Michigan Üniversitesi, Light Every Night": "World Bank, NOAA and University of Michigan, Light Every Night",
+ "VIIRS aylık gece ışığı görüntüleri, 2013–2024; işleyen: Earth Observation Group, Colorado School of Mines": "monthly VIIRS night light images, 2013–2024; processed by the Earth Observation Group, Colorado School of Mines",
+ "TÜİK, Adrese Dayalı Nüfus Kayıt Sistemi": "TurkStat, Address-Based Population Registration System",
+ "il nüfusu, 2013–2024": "province population, 2013–2024",
+ "Gece Atlası": "Gece Atlası",
+ "karşılaştırma için il toplamları, CC BY 4.0": "province totals for comparison, CC BY 4.0"
+}

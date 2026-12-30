@@ -1,0 +1,28 @@
+{
+ "leg": ["Bu ay", "This month"],
+ "cip": 0,
+ "grup": [
+  {"b": ["Göç yolları", "Migration routes"], "o": [
+    ["<svg width=\"28\" height=\"16\" viewBox=\"0 0 28 16\" aria-hidden=\"true\"><path d=\"M0 8H14\" stroke=\"#c93f10\" stroke-opacity=\".32\" stroke-width=\"7\"/><path d=\"M14 8H28\" stroke=\"#0c7a45\" stroke-opacity=\".32\" stroke-width=\"7\"/><path d=\"M4 4Q8 5 9.500 8Q8 11 4 12M7 8H11\" fill=\"none\" stroke=\"#c93f10\" stroke-width=\"1.700\" stroke-linecap=\"round\"/><path d=\"M24 4Q20 5 18.500 8Q20 11 24 12M21 8H17\" fill=\"none\" stroke=\"#0c7a45\" stroke-width=\"1.700\" stroke-linecap=\"round\"/></svg>", "", ["Bu ay uçulan", "In use this month"]],
+    ["<svg width=\"28\" height=\"14\" viewBox=\"0 0 28 14\" aria-hidden=\"true\"><path d=\"M2 7H26\" stroke=\"#31566e\" stroke-width=\"2\" stroke-dasharray=\"1 6\" stroke-linecap=\"round\"/></svg>", "", ["Bu ay boş", "Quiet this month"]]
+  ]},
+  {"ne": ".sahne:has(#tur option:is([value=\"\"],[value=kelaynak]):checked) #z input[aria-valuetext=Şubat],.sahne:has(#tur option:is([value=\"\"],[value=kelaynak]):checked) #z input[aria-valuetext=Mart],.sahne:has(#tur option:is([value=\"\"],[value=kelaynak]):checked) #z input[aria-valuetext=Temmuz],.sahne:has(#tur option:is([value=\"\"],[value=kelaynak]):checked) #z input[aria-valuetext=Ağustos],.sahne:has(#tur option:is([value=\"\"],[value=kelaynak]):checked) #z input[aria-valuetext=February],.sahne:has(#tur option:is([value=\"\"],[value=kelaynak]):checked) #z input[aria-valuetext=March],.sahne:has(#tur option:is([value=\"\"],[value=kelaynak]):checked) #z input[aria-valuetext=July],.sahne:has(#tur option:is([value=\"\"],[value=kelaynak]):checked) #z input[aria-valuetext=August]", "o": [
+    ["<svg width=\"30\" height=\"14\" viewBox=\"0 0 30 14\" aria-hidden=\"true\"><path d=\"M1 7H14\" stroke=\"#c93f10\" stroke-width=\"2.400\" stroke-dasharray=\"5 3\"/><path d=\"M17 7H29\" stroke=\"#0c7a45\" stroke-width=\"2.400\" stroke-dasharray=\"5 3\"/></svg>", "", ["Kelaynağın kaybolan yolu", "Lost route of the bald ibis"]]
+  ]},
+  {"b": ["Kuş alanları", "Bird areas"], "ne": "#tur option[value=\"\"]:checked", "o": [
+    ["<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"#1c78bd\" fill-rule=\"evenodd\" d=\"M12 2.5c4.5 5.4 7.2 8.9 7.2 12.3A7.2 7.2 0 0 1 4.8 14.8C4.8 11.4 7.5 7.9 12 2.5z\"/></svg>", "", ["Göl ve sazlık", "Lake and reed bed"]],
+    ["<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"#0b8576\" fill-rule=\"evenodd\" d=\"M12 2.5L22 20.5H2z\"/></svg>", "", ["Delta", "Delta"]],
+    ["<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"#56669f\" fill-rule=\"evenodd\" d=\"M2.5 6h19l-4 14h-11z\"/></svg>", "", ["Baraj gölü", "Dam lake"]],
+    ["<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"#1c4a80\" fill-rule=\"evenodd\" d=\"M1.5 9c3.5-5 7-5 10.5 0s7 5 10.5 0v7c-3.5 5-7 5-10.5 0s-7-5-10.5 0z\"/></svg>", "", ["Kıyı ve ada", "Coast and island"]],
+    ["<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"#77632f\" fill-rule=\"evenodd\" d=\"M1 20.5L9 5l4.5 8 2.5-4L23 20.5z\"/></svg>", "", ["Dağ", "Mountain"]],
+    ["<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"#b8340f\" fill-rule=\"evenodd\" d=\"M12 5C6.5 5 2.5 9 .8 12c1.7 3 5.7 7 11.2 7s9.5-4 11.2-7C21.5 9 17.5 5 12 5zm0 3.2a3.8 3.8 0 1 1 0 7.6 3.8 3.8 0 0 1 0-7.6z\"/></svg>", "", ["Gözlem noktası", "Observation point"]]
+  ]},
+  {"b": ["Vericili kuşların yolu", "Paths of tagged birds"], "ne": "#tur option[value=leylek]:checked,#tur option[value=kucukakbaba]:checked,#tur option[value=telliturna]:checked,#tur option[value=bozkirkartali]:checked,#tur option[value=turna]:checked", "o": [
+    ["<svg width=\"28\" height=\"14\" viewBox=\"0 0 28 14\" aria-hidden=\"true\"><path d=\"M2 7H26\" stroke=\"#c93f10\" stroke-width=\"2\"/></svg>", "", ["Bu ayki yolu, rengi yönü", "This month, colored by direction"]],
+    ["ince", "#8a97a0", ["Öteki aylar", "Other months"]]
+  ]},
+  {"b": ["Kuş alanı işareti", "Bird area marks"], "ne": "#tur option:not([value=\"\"]):checked", "o": [
+    ["<svg width=\"44\" height=\"18\" viewBox=\"0 0 44 18\" aria-hidden=\"true\"><g transform=\"translate(0 4.0) scale(0.4166666666666667)\"><path fill=\"#1c78bd\" d=\"M12 2.5c4.5 5.4 7.2 8.9 7.2 12.3A7.2 7.2 0 0 1 4.8 14.8C4.8 11.4 7.5 7.9 12 2.5z\"/></g><g transform=\"translate(12 2.5) scale(0.5416666666666666)\"><path fill=\"#1c78bd\" d=\"M12 2.5c4.5 5.4 7.2 8.9 7.2 12.3A7.2 7.2 0 0 1 4.8 14.8C4.8 11.4 7.5 7.9 12 2.5z\"/></g><g transform=\"translate(26 0.5) scale(0.7083333333333334)\"><path fill=\"#1c78bd\" d=\"M12 2.5c4.5 5.4 7.2 8.9 7.2 12.3A7.2 7.2 0 0 1 4.8 14.8C4.8 11.4 7.5 7.9 12 2.5z\"/></g></svg>", "", ["Büyüdükçe tür daha sık görülür", "Larger where seen more often"]]
+  ]}
+ ]
+}

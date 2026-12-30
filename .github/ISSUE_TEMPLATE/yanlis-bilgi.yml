@@ -1,0 +1,22 @@
+name: Yanlış ya da eksik bilgi / Wrong or missing data
+description: Haritada yanlış bir ad, sayı ya da yer gördüm.
+labels: [veri]
+body:
+  - type: input
+    id: harita
+    attributes:
+      label: Hangi harita? / Which map?
+      placeholder: Eski Adı
+    validations: {required: true}
+  - type: textarea
+    id: yanlis
+    attributes:
+      label: Ne yanlış, doğrusu ne? / What is wrong and what is correct?
+      description: Hangi il, ilçe ya da köy olduğunu da yazın.
+    validations: {required: true}
+  - type: textarea
+    id: kaynak
+    attributes:
+      label: Kaynağınız / Your source
+      description: Bağlantı, kitap adı ve sayfa numarası gibi. Kaynağı olmayan düzeltmeleri haritaya koyamıyoruz.
+    validations: {required: true}

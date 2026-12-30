@@ -1,0 +1,21 @@
+{
+ "ad": "Who came to Turkey",
+ "baslik": "Who came to Turkey",
+ "kisa": "Arrivals",
+ "aciklama": "Which countries have people come to Turkey from since 1923, and in which years did they arrive?",
+ "metin": "From the population exchange to the Syrian war: which countries have people come to Turkey from since 1923, and when?",
+ "seo_baslik": "Immigration to Turkey map: who came and when",
+ "seo_aciklama": "Who came to Turkey since 1923, from Syria, Bulgaria, Greece and elsewhere, and in which years? Map with sources.",
+ "cevap": "In 1923–1933, 384,000 people arrived from Greece in the population exchange. Later waves include 346,000 from Bulgaria in 1989, 467,000 from Iraq in 1991 and 972,000 from Syria in 2014. Sources include Turkey’s migration authority and a study by Cevat Geray.",
+ "sorular": [
+  [
+   "How many people came to Turkey in the population exchange?",
+   "The map gives 384,000 people from Greece in 1923–1933. Other studies say 456,720 or 499,239."
+  ],
+  [
+   "When did arrivals from Syria peak?",
+   "In 2014, when 972,000 people arrived."
+  ]
+ ],
+ "veri_donemi": "1923–2024"
+}

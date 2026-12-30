@@ -1,0 +1,67 @@
+{
+ "grup": [
+  {
+   "b": ["Tabela","The sign"],
+   "ne": "#mod [aria-pressed=true]:not([data-v=harita])",
+   "o": [
+    [
+     "<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\"><path d=\"M14 14V18\" stroke=\"#4a5358\" stroke-width=\"2.4\"/><rect x=\"1\" y=\"1\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#1d5da8\"/><rect x=\"2.6\" y=\"2.6\" width=\"22.8\" height=\"10.8\" rx=\"2\" fill=\"none\" stroke=\"#f3f6f5\" stroke-width=\"1.2\"/><path d=\"M7 8H21\" stroke=\"#f3f6f5\" stroke-width=\"2.4\"/></svg>",
+     "",
+     ["Mavi boya: bugünkü ad","Blue paint: today’s name"]
+    ],
+    [
+     "<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\"><rect x=\"1\" y=\"1\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#1d5da8\"/><path d=\"M12 1H24A3 3 0 0 1 27 4V14A3 3 0 0 1 24 17H9L14 12L10 8Z\" fill=\"#e9e0c4\"/><path d=\"M4.5 9H8.5\" stroke=\"#f3f6f5\" stroke-width=\"2.4\"/><path d=\"M16 9H23\" stroke=\"#1d1b18\" stroke-width=\"2.4\"/></svg>",
+     "",
+     ["Altındaki açık renk: eski ad","Pale layer below: old name"]
+    ]
+   ]
+  },
+  {
+   "b": ["Köşedeki küçük harita","Small map in the corner"],
+   "ne": "#mod [aria-pressed=true]:not([data-v=harita])",
+   "o": [
+    [
+     "<svg width=\"12\" height=\"16\" viewBox=\"0 0 12 16\"><rect x=\"4\" y=\"6\" width=\"4\" height=\"4\" fill=\"#1d5da8\" stroke=\"none\" stroke-width=\"1.2\"/></svg>",
+     "",
+     ["Eski adı bilinen yer","Place with a known old name"]
+    ],
+    [
+     "halka",
+     "#a8431f",
+     ["Ekrandaki tabelanın yeri","Where this sign stands"]
+    ],
+    [
+     "<svg width=\"12\" height=\"16\" viewBox=\"0 0 12 16\"><rect x=\"3\" y=\"5\" width=\"6\" height=\"6\" fill=\"#14232e\" stroke=\"none\" stroke-width=\"1.2\"/></svg>",
+     "",
+     ["Kazıdığınız yer","Place you have scratched"]
+    ]
+   ]
+  },
+  {
+   "b": ["Haritadaki işaretler","Marks on the map"],
+   "ne": "#mod [data-v=\"harita\"][aria-pressed=true]",
+   "o": [
+    [
+     "<svg width=\"12\" height=\"16\" viewBox=\"0 0 12 16\"><rect x=\"4\" y=\"6\" width=\"4\" height=\"4\" fill=\"#1d5da8\" stroke=\"none\" stroke-width=\"1.2\"/></svg>",
+     "",
+     ["Eski adı bilinen yer","Place with a known old name"]
+    ],
+    [
+     "<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\"><path d=\"M14 14V18\" stroke=\"#4a5358\" stroke-width=\"2.4\"/><rect x=\"1\" y=\"1\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#1d5da8\"/><rect x=\"2.6\" y=\"2.6\" width=\"22.8\" height=\"10.8\" rx=\"2\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.2\"/><path d=\"M7 8H21\" stroke=\"#fff\" stroke-width=\"2.4\"/></svg>",
+     "",
+     ["Bugünkü adı","Today’s name"]
+    ],
+    [
+     "<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\"><path d=\"M14 14V18\" stroke=\"#4a5358\" stroke-width=\"2.4\"/><rect x=\"1\" y=\"1\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#efe7cf\"/><rect x=\"2.6\" y=\"2.6\" width=\"22.8\" height=\"10.8\" rx=\"2\" fill=\"none\" stroke=\"#1b1a17\" stroke-width=\"1.2\"/><path d=\"M7 8H21\" stroke=\"#1b1a17\" stroke-width=\"2.4\"/></svg>",
+     "",
+     ["Kazıdığınız yerin eski adı","Old name of a place you scratched"]
+    ],
+    [
+     "<svg width=\"12\" height=\"16\" viewBox=\"0 0 12 16\"><rect x=\"2\" y=\"4\" width=\"8\" height=\"8\" fill=\"#efe7cf\" stroke=\"#14232e\" stroke-width=\"1.2\"/></svg>",
+     "",
+     ["Tabelası sığmayan yer","Place whose sign does not fit"]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ad": "Factories sold off",
+ "baslik": "Factories sold off",
+ "kisa": "Sold factories",
+ "aciklama": "Sümerbank, SEKA, TEKEL, sugar factories, ports: 495 state-owned facilities sold or closed. Who bought them, for how much, and what is there today?",
+ "metin": "495 factories, mines, ports and power plants, all once state-owned. Move through the years to see which was sold when and which was closed.",
+ "seo_baslik": "Privatization map of Turkey: factories sold",
+ "seo_aciklama": "495 public plants sold, leased or closed: who bought them, for how much, what stands there now?",
+ "cevap": "The map lists 495 formerly public facilities: 253 sold, 131 with operating rights transferred, 99 closed and 12 moved to other bodies. Sales in 1986–2025 totalled USD 73.5 billion. Source: Privatization Administration.",
+ "sorular": [
+  [
+   "How many public plants were sold or closed?",
+   "Of the 495 on the map, 253 were sold, 131 had operating rights transferred, 99 were closed and 12 moved to another public body."
+  ],
+  [
+   "How much did privatization raise in Turkey?",
+   "USD 73.5 billion from 1986 to the end of 2025. The peak year was 2013."
+  ]
+ ],
+ "veri_donemi": "1986–2025"
+}

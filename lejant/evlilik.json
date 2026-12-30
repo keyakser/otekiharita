@@ -1,0 +1,15 @@
+{
+ "leg": ["İlin rengi","Province color"],
+ "grup": [
+  {"b":["Renk ve addaki sayı","Color and number"],"ne":"#kip [data-v=\"oran\"][aria-pressed=true]","o":[
+   ["yok","",["Gelinler içinde 16–17 yaşındakilerin payı","Share of brides aged 16–17"]]]},
+  {"b":["Renk ve addaki sayı","Color and number"],"ne":"#kip [data-v=\"kiz\"][aria-pressed=true]","o":[
+   ["yok","",["16–17 yaşında evlendirilen kız","Girls married at 16–17"]]]},
+  {"b":["Renk ve addaki sayı","Color and number"],"ne":"#kip [data-v=\"erkek\"][aria-pressed=true]","o":[
+   ["yok","",["16–17 yaşında evlendirilen erkek","Boys married at 16–17"]]]},
+  {"b":["Renk ve addaki sayı","Color and number"],"ne":"#kip [data-v=\"dogum\"][aria-pressed=true]","o":[
+   ["yok","",["Annesi 15–17 yaşında olan bebek","Babies born to mothers aged 15–17"]]]},
+  {"b":["Renk ve addaki sayı","Color and number"],"ne":"#kip [data-v=\"hiz\"][aria-pressed=true]","o":[
+   ["yok","",["15–19 yaşında bin kadında doğum","Births per 1,000 women aged 15–19"]]]}
+ ]
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Vanishing animals</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aleo:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fffdf8;--zemin:#fbf1de;--ton:#f1e1c3;--yazi:#2c1e0e;--ikincil:#6b5134;--cizgi:#dfc9a3;--vurgu:#7a4a1c;--deniz:#cfe0df;--baslik:Aleo,serif;--baslikKalin:800}
+.urunsec{display:block;width:100%;margin-top:10px;min-height:44px;padding:0 12px;font:600 16px Overpass,sans-serif;color:var(--yazi);background:var(--panel);border:1.5px solid var(--cizgi);border-radius:8px}.kimlik h1{font-size:clamp(32px,2.8vw,45px);letter-spacing:-.02em;line-height:1.02}.ayrinti h2{font-size:30px}.bil{font-style:italic}.durum{font-weight:700;font-size:18px;margin:10px 0 4px!important}.ank svg,.tg svg,.sb svg{flex:none}.tg{margin:0 0 30px}.tg h3{display:flex;align-items:center;gap:10px;margin:0 0 8px}.tg h3 i{width:14px;height:14px;border-radius:50%}.tg>div{columns:4 230px;column-gap:34px}.tg button{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;padding:7px 0;text-align:start;font-size:17px;border-bottom:1px solid var(--cizgi);break-inside:avoid}.tg button:hover span{text-decoration:underline}.tg small{margin-left:auto;font-size:15px;color:var(--ikincil);white-space:nowrap}.sb{display:grid;grid-template-columns:minmax(150px,240px) 1fr;align-items:center}.sb button{border:0;background:none;padding:6px 0;text-align:start;font-size:17px;font-weight:600}.sb button:hover{text-decoration:underline}.sb div{position:relative;height:34px;border-bottom:1px solid var(--cizgi)}.sb div u{position:absolute;top:15px;height:5px;background:#2b211855;text-decoration:none}.sb div b{position:absolute;top:5px;transform:translateX(-50%);line-height:0}.sb div em{position:absolute;top:6px;font-style:normal;font-size:15px;white-space:nowrap}.sb p{position:relative;height:26px;margin:0}.sb p i{position:absolute;transform:translateX(-50%);font-style:normal;font-size:15px;color:var(--ikincil)}.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px}@media(max-width:700px){.sb{grid-template-columns:128px 1fr}.sb button{font-size:15.5px}.sb div em{font-size:14px}}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Vanishing animals</h1><p>Tiger, lion, bald ibis, great bustard: animals that died out in Anatolia and those still holding on. Choose an animal and see where it lived.</p><div id="ara"></div>
+  <select id="tur" class="urunsec" aria-label="Choose an animal"></select><div class="sec" id="grup" role="group" aria-label="Status"></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="turler"><h2>Animals</h2><p id="tuAlt"></p><div id="tu"></div></section>
+<section class="alt ton" id="son"><h2>When were they last seen?</h2><p id="soAlt"></p><div id="so"></div></section>
+<section class="alt" id="donen"><h2>Numbers on the rise</h2><p id="arAlt"></p><div id="ar"></div></section>
+<section class="alt ton" id="hep"><h2>All records</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="hayvan.js"></script></body></html>

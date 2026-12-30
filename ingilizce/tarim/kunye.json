@@ -1,0 +1,21 @@
+{
+ "ad": "Farming map",
+ "baslik": "Farming map",
+ "kisa": "Farming",
+ "aciklama": "What grows in each province and district? 81 provinces, 973 districts, and each crop's share of national output.",
+ "metin": "43% of apricots come from Malatya, 57% of figs from Aydın. What sets 81 provinces and 973 districts apart, what they plant, and their share of national output.",
+ "seo_baslik": "Turkey agriculture map: crops by province",
+ "seo_aciklama": "What grows in 81 provinces and 973 districts, with each crop’s share of national output.",
+ "cevap": "Some crops in Turkey come mostly from one province: 88% of thyme from Denizli, 86% of oil rose from Isparta, 65% of tea from Rize and 57% of figs from Aydın. Shares are 2021–2025 averages. Source: TurkStat crop production statistics.",
+ "sorular": [
+  [
+   "Where are most of Turkey’s apricots grown?",
+   "In Malatya, which produced 43% of the national output on average in 2021–2025."
+  ],
+  [
+   "Where are most of Turkey’s pistachios grown?",
+   "In Şanlıurfa: 41% of national output on average in 2021–2025."
+  ]
+ ],
+ "veri_donemi": "2004–2025; shares are 2021–2025 averages"
+}

@@ -1,0 +1,11 @@
+{
+ "cip": 0,
+ "grup": [
+  {"b": ["Haritadaki sayı", "Number on the map"], "o": [
+    ["yok", "", ["İlin değeri", "The province’s value"]]
+  ]},
+  {"ne": ".sahne:has(#kip [data-v=ybu][aria-pressed=true]) #z input:is([aria-valuetext^=\"200\"],[aria-valuetext^=\"201\"]:not([aria-valuetext=\"2018\"],[aria-valuetext=\"2019\"]),[aria-valuetext=\"2020\"]),.sahne:has(#kip [data-v=eczaci][aria-pressed=true]) #z input[aria-valuetext=\"2017\"]", "o": [
+    ["kare", "#e6ecec", ["Veri yok", "No data"]]
+  ]}
+ ]
+}

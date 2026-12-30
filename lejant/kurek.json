@@ -1,0 +1,70 @@
+{
+ "grup": [
+  {
+   "b": [
+    "Toprağın rengi",
+    "Color of the soil"
+   ],
+   "o": [
+    [
+     "<svg width=\"28\" height=\"20\" viewBox=\"0 0 28 20\"><rect x=\"1\" y=\"1\" width=\"26\" height=\"3.200\" fill=\"#b9764a\"/><rect x=\"1\" y=\"4\" width=\"26\" height=\"3.200\" fill=\"#d8ab70\"/><rect x=\"1\" y=\"7\" width=\"26\" height=\"3.200\" fill=\"#a2513a\"/><rect x=\"1\" y=\"10\" width=\"26\" height=\"3.200\" fill=\"#e2c592\"/><rect x=\"1\" y=\"13\" width=\"26\" height=\"3.200\" fill=\"#c48952\"/><rect x=\"1\" y=\"16\" width=\"26\" height=\"3.200\" fill=\"#74442d\"/><rect x=\"1\" y=\"1\" width=\"26\" height=\"18\" fill=\"none\" stroke=\"#2b1608\" stroke-opacity=\".5\"/></svg>",
+     "",
+     [
+      "Her renk bir çağ, adı kesitte yazıyor",
+      "One color per period, named in the section"
+     ]
+    ],
+    [
+     "kare",
+     "#938a80",
+     [
+      "Ana kaya",
+      "Bedrock"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Ülkenin üstündekiler",
+    "On the country"
+   ],
+   "ne": "#kip [data-v=ulke][aria-pressed=true]",
+   "o": [
+    [
+     "<svg width=\"17\" height=\"17\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.500\" fill=\"#d9a21f\" stroke=\"#8a5f0c\" stroke-width=\"1.500\"/><path d=\"M10 5V14M7 8H13M6.500 14H13.500\" stroke=\"#f7d56a\" stroke-width=\"1.800\"/></svg>",
+     "",
+     [
+      "O çağdan izi olan yer",
+      "Site with traces of that period"
+     ]
+    ],
+    [
+     "<svg width=\"23\" height=\"23\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"8.500\" fill=\"#d9a21f\" stroke=\"#8a5f0c\" stroke-width=\"1.500\"/><path d=\"M10 5V14M7 8H13M6.500 14H13.500\" stroke=\"#f7d56a\" stroke-width=\"1.800\"/></svg>",
+     "",
+     [
+      "Büyüğü: öyküsü yazılı",
+      "Larger: its story is written"
+     ]
+    ]
+   ]
+  },
+  {
+   "b": [
+    "Kazı alanında",
+    "At the dig"
+   ],
+   "ne": "#kip [data-v=kaz][aria-pressed=true]",
+   "o": [
+    [
+     "<svg width=\"28\" height=\"16\" viewBox=\"0 0 28 16\"><path d=\"M4 2V15M24 2V15\" stroke=\"#8f5a2c\" stroke-width=\"3\"/><path d=\"M4 5H24\" stroke=\"#cdb685\" stroke-width=\"1.600\"/></svg>",
+     "",
+     [
+      "İp ve kazık: kazılan yerin sınırı",
+      "String and pegs: edge of the dig"
+     ]
+    ]
+   ]
+  }
+ ]
+}

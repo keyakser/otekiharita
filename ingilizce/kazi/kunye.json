@@ -1,0 +1,21 @@
+{
+ "ad": "Excavations and ancient sites",
+ "baslik": "Excavations and ancient sites",
+ "kisa": "Excavations",
+ "aciklama": "1,291 ancient cities, mounds and excavation sites in Turkey: who lived there, when it was excavated, which can be visited?",
+ "metin": "1,291 ancient cities, mounds and excavation sites on one map. In 2024 there were 173 Turkish and 30 foreign excavations.",
+ "seo_baslik": "Ancient sites in Turkey: map of excavations",
+ "seo_aciklama": "1,291 ancient cities, mounds, castles and dig sites in Turkey: who lived there, when excavated, open to visit?",
+ "cevap": "The map shows 1,291 ancient cities, mounds, castles and excavation sites in Turkey. Antalya (108), Muğla (107) and İzmir (87) have the most. Excavation years follow Culture and Tourism Ministry lists for 2006–2024.",
+ "sorular": [
+  [
+   "Which province has the most ancient sites?",
+   "Antalya has 108 sites on the map, followed by Muğla (107) and İzmir (87)."
+  ],
+  [
+   "How old is Göbeklitepe?",
+   "The earliest trace recorded on the map dates to 9600 BC."
+  ]
+ ],
+ "veri_donemi": "excavation lists 2006–2024"
+}

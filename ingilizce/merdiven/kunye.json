@@ -1,0 +1,25 @@
+{
+ "ad": "The income ladder",
+ "baslik": "The income ladder",
+ "kisa": "Income ladder",
+ "aciklama": "Enter your household’s monthly income and see your place on a ladder with ten rungs. The same income lands on different rungs by region.",
+ "metin": "Enter your household income and find your rung out of ten. A family of four on two minimum wages is on rung 1 in Ankara and rung 6 in the region that includes Van.",
+ "seo_baslik": "Where does my income rank in Turkey?",
+ "seo_aciklama": "Enter household income and size to see which of ten income rungs you are on, for Turkey and for 26 regions.",
+ "cevap": "In November 2026 money, a household of two adults and two young children reaches the middle of the ladder at about TL 89,000 a month and the top rung at about TL 216,000. Below about TL 40,000 is the bottom rung. The calculation uses the 2026 survey of the Turkish Statistical Institute (TÜİK); the rungs are built from 2025 incomes and adjusted with consumer prices.",
+ "sorular": [
+  [
+   "Which rung is a single person on the minimum wage on?",
+   "With a net TL 28,075, rung 3 on the ladder for Turkey. In Ankara it is rung 2, in the region that includes Van rung 7."
+  ],
+  [
+   "How many times the bottom tenth’s income is the top tenth’s?",
+   "13.1 times in the 2026 survey. In 2006 it was 17.8 times."
+  ],
+  [
+   "Is the income I enter stored?",
+   "No. The calculation runs in your browser and the income is not sent anywhere."
+  ]
+ ],
+ "veri_donemi": "2026 survey (2025 incomes), November 2026 prices"
+}

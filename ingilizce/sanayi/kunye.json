@@ -1,0 +1,25 @@
+{
+ "ad": "Factories of Turkey map",
+ "baslik": "Factories",
+ "kisa": "Factories",
+ "aciklama": "13,508 factories with 50 or more workers in Turkey, by province and industry. See what each city makes and how many people work there.",
+ "metin": "13,508 factories where 50 or more people work. There are 50 per 100,000 people in Tekirdağ and 1 in Hakkâri.",
+ "seo_baslik": "Turkey factory map: industry by province",
+ "seo_aciklama": "13,508 factories with 50 or more workers by province and sector. About 2,380 are in Istanbul and 1,050 in Bursa.",
+ "cevap": "In 2025 Turkey had 13,508 factories with 50 or more workers. Istanbul has the most (about 2,380), followed by Bursa (1,050), İzmir (840) and Kocaeli (800). Source: Social Security Institution yearbook 2025; province figures were calculated from its tables.",
+ "sorular": [
+  [
+   "Which province has the most factories?",
+   "Istanbul, with about 2,380 factories of 50 or more workers. Bursa (1,050) and İzmir (840) follow."
+  ],
+  [
+   "How many factories have 1,000 or more workers?",
+   "There are 183. About 31 of them are in Istanbul, 20 in Kocaeli and 19 in Bursa."
+  ],
+  [
+   "Which sector has the most factories?",
+   "Clothing, with 2,386. Food has 1,583 and textiles 1,407."
+  ]
+ ],
+ "veri_donemi": "2025"
+}

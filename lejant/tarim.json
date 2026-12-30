@@ -1,0 +1,18 @@
+{
+ "leg": ["Ürünün türü", "Type of crop"],
+ "grup": [
+  {"b": ["Haritadaki ad", "Name on the map"], "ne": "#kip [data-v=one][aria-pressed=true]", "o": [
+    ["yok", "", ["Yerin öne çıkan ürünü", "The place’s signature crop"]]
+  ]},
+  {"b": ["Haritadaki ad", "Name on the map"], "ne": "#kip [data-v=cok][aria-pressed=true]", "o": [
+    ["yok", "", ["En çok toprak kaplayan ürün, yem hariç", "Crop covering most land, fodder excluded"]]
+  ]},
+  {"ne": ".sahne:has(#kip [aria-pressed=true]) #duz [data-v=ilce][aria-pressed=true]", "o": [
+    ["kare", "#eee7c6", ["Ekili ürün kaydı yok", "No planted crop on record"]]
+  ]},
+  {"b": ["Haritadaki sayı", "Number on the map"], "ne": "#urun option:not([value=\"\"]):checked", "o": [
+    ["yok", "", ["Ülke üretimindeki payı", "Share of national production"]],
+    ["kare", "#f3eed6", ["Yetişmiyor ya da kaydı yok", "Not grown or no record"]]
+  ]}
+ ]
+}

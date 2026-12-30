@@ -1,0 +1,27 @@
+{
+ "leg": 0,
+ "cip": 0,
+ "grup": [
+  {"b": ["Yer adları", "Place names"], "ne": "#kip [data-v=maket][aria-pressed=true]", "o": [
+    ["<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\" aria-hidden=\"true\"><rect width=\"28\" height=\"18\" rx=\"2\" fill=\"#c9c39a\"/><text x=\"14\" y=\"13.500\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" font-family=\"Overpass,system-ui,sans-serif\" fill=\"#12262a\">Ab</text></svg>", "", ["Su üstünde", "Above water"]],
+    ["<svg width=\"28\" height=\"18\" viewBox=\"0 0 28 18\" aria-hidden=\"true\"><rect width=\"28\" height=\"18\" rx=\"2\" fill=\"#2f6a68\"/><text x=\"14\" y=\"13.500\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" font-family=\"Overpass,system-ui,sans-serif\" fill=\"#f2fbf6\">Ab</text></svg>", "", ["Su altında", "Under water"]]
+  ]},
+  {"b": ["Vadi", "Valley"], "ne": "#kip [data-v=maket][aria-pressed=true]", "o": [
+    ["<svg width=\"24\" height=\"18\" viewBox=\"0 0 24 18\" aria-hidden=\"true\"><path d=\"M3 16V8l5-4 5 4v8z\" fill=\"#d9c7a4\" stroke=\"#6d5637\"/><path d=\"M12 16v-6l4.500-3 4.500 3v6z\" fill=\"#c9b48d\" stroke=\"#6d5637\"/><rect x=\"6\" y=\"10\" width=\"4\" height=\"3.500\" fill=\"#ffa140\"/><rect x=\"15\" y=\"11.500\" width=\"3\" height=\"2.500\" fill=\"#ffa140\"/></svg>", "", ["Işığı yanan ev: su ulaşmadı", "Lit house: water has not reached it"]],
+    ["kare", "#3f8078", ["Baraj gölü ve ırmak", "Reservoir and river"]],
+    ["kare", "#e6e6d6", ["Baraj duvarı", "Dam wall"]],
+    ["kare", "#b83d24", ["Baraj kapağı", "Dam gate"]]
+  ]},
+  {"ne": "#kip [data-v=maket][aria-pressed=true]", "o": [
+    ["yok", "", ["Evler ve ağaçlar temsilî, derinlik abartılı", "Houses and trees are illustrative, depth is exaggerated"]]
+  ]},
+  {"b": ["Baraj gölü", "Reservoir"], "ne": "#kip [data-v=duz][aria-pressed=true]", "o": [
+    ["kare", "#b54a32", ["Seçili yılda oluşan", "Formed in the year shown"]],
+    ["kare", "#0f4f55", ["Daha önce oluşan", "Formed earlier"]]
+  ]},
+  {"b": ["Köy ya da tarihî yer", "Village or historic site"], "ne": "#kip [data-v=duz][aria-pressed=true]", "o": [
+    ["daire", "#eafaf4", ["Su altında", "Under water"], "#0f4f55"],
+    ["daire", "#f2b84b", ["Henüz su altında değil", "Not yet under water"], "#7a4a08"]
+  ]}
+ ]
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Farming map</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@800&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#fff;--zemin:#fdf0ad;--ton:#f7e385;--yazi:#1d2b12;--ikincil:#566036;--cizgi:#e0cc78;--vurgu:#1c6b38;--deniz:#a9d5e3;--baslik:Gabarito,sans-serif;--baslikKalin:800}
+.kimlik h1{font-size:clamp(40px,3.8vw,58px);letter-spacing:-.02em}.ayrinti h2{font-size:32px}.cikan{font:800 30px/1.1 var(--baslik);padding-left:14px;border-left:8px solid var(--r);margin-top:6px}.urunsec{display:block;width:100%;margin-top:10px;min-height:44px;padding:0 12px;font:600 16px Overpass,sans-serif;color:var(--yazi);background:var(--panel);border:1.5px solid var(--cizgi);border-radius:8px}.ren{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px}.kis .faz{display:none}.liste a{display:flex;justify-content:space-between;gap:12px;padding:9px 0;color:inherit;text-decoration:none}.liste a:hover b{text-decoration:underline}.olcek{display:grid!important;grid-template-columns:1fr auto;gap:4px 8px}.olcek b,.olcek i{grid-column:1/-1}#leg .olcek i{width:220px;height:12px;border-radius:3px}.olcek em{font-style:normal}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Farming map</h1><p>What grows in each province, and how much of the national output comes from there? Look up a province, a district or a crop.</p><div id="ara"></div>
+  <div class="sec" id="kip" role="group" aria-label="View"><button data-v="one" aria-pressed="true">Signature crop</button><button data-v="cok" aria-pressed="false">Most planted</button></div><select id="urun" class="urunsec" aria-label="Choose a crop"></select><div class="sec" id="duz" role="group" aria-label="Level"><button data-v="il" aria-pressed="true">Provinces</button><button data-v="ilce" aria-pressed="false">Districts</button></div></div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu ank" id="leg"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="hep"><h2>Each province’s crop</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton" id="ilceler"><h2>Each district’s crop</h2><p id="icAlt"></p><div id="ic"></div></section>
+<section class="alt" id="urunler"><h2>Which crop grows where?</h2><p id="uAlt"></p><div id="u"></div></section>
+<section class="alt ton" id="isaret"><h2>Products named after a place</h2><p id="ciAlt"></p><div id="ci"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Sources</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="tarim.js"></script></body></html>

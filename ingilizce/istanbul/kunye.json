@@ -1,0 +1,21 @@
+{
+ "ad": "Hexagon Istanbul",
+ "baslik": "Hexagon Istanbul",
+ "kisa": "İstanbul",
+ "aciklama": "The 39 districts and 961 neighbourhoods of Istanbul on a map that looks like a strategy game but uses real data: population, rent, education, elections, earthquakes.",
+ "metin": "39 districts, 961 neighbourhoods, 57 thousand hexagons. Population, rent, education, election and earthquake data on a map that looks like a strategy game.",
+ "seo_baslik": "Istanbul neighbourhood map: population and rent",
+ "seo_aciklama": "39 districts and 961 neighbourhoods: population, rent, education, origin, elections and earthquake data.",
+ "cevap": "The map covers Istanbul’s 39 districts and 961 neighbourhoods with population, education, hometown, election, rent and earthquake indicators. Sources: TurkStat, YSK, İBB open data, OpenStreetMap.",
+ "sorular": [
+  [
+   "How many districts and neighbourhoods does Istanbul have?",
+   "The map covers 39 districts and 961 neighbourhoods."
+  ],
+  [
+   "Which district of Istanbul has the smallest population?",
+   "Adalar (the Princes’ Islands), with 17,489 people in 2025."
+  ]
+ ],
+ "veri_donemi": "population 2007–2025"
+}

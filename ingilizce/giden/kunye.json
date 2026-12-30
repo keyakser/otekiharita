@@ -1,0 +1,21 @@
+{
+ "ad": "Those who had to leave",
+ "baslik": "Those who had to leave",
+ "kisa": "Departures",
+ "aciklama": "Deportations, the population exchange, evacuations and asylum since 1913: who left, from where, to where, and what was left behind?",
+ "metin": "Deportations, the population exchange and evacuations since 1913. Who left, where did they arrive, which villages were left behind?",
+ "seo_baslik": "Forced migration from Turkey: map since 1913",
+ "seo_aciklama": "Deportations, population exchange and flight from these lands since 1913: who left, from where to where. 29 events with sources.",
+ "cevap": "The map covers 29 migrations, exiles and deportations since 1913. For the 1922–1926 population exchange it gives 1,221,489–1,221,849 Greek Orthodox people who left. Figures are shown as ranges because sources differ.",
+ "sorular": [
+  [
+   "How many Greek Orthodox people left in the population exchange?",
+   "The map gives 1,221,489–1,221,849 people for 1922–1926."
+  ],
+  [
+   "What figures are given for the 1915–1916 Armenian deportation and genocide?",
+   "The map gives a range of 438,758–1,396,350 people. Sources differ, so no single figure was chosen."
+  ]
+ ],
+ "veri_donemi": "1913–2026"
+}

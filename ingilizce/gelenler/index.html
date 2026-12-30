@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Who came to Turkey</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--zemin:#2a1526;--panel:#3b2036;--ton:#341b30;--yazi:#fdeee6;--ikincil:#d9b9bb;--cizgi:#64404f;--vurgu:#ff9e6d;--vurguYazi:#2a1526;--deniz:#1d0d1b;--baslik:"Young Serif",serif;--baslikKalin:400;--kal:#ffc46b;--sig:#ff7f73;--otr:#a9b8ff}
+.kimlik h1{font-size:clamp(32px,2.9vw,44px)}.buyuk{font-size:42px}
+.ramp{display:flex;height:10px;border-radius:2px;overflow:hidden;margin:7px 0 4px;width:220px}.ramp i{flex:1}.uc{display:flex;justify-content:space-between;font-size:13.5px}
+#leg{max-width:360px}.altlik .kutu,.altlik .zaman,.yakin,.ipucu{background:#512c48}.dal{list-style:none;margin:10px 0 0;padding:0}.dal li{padding:11px 0 9px;border-top:1px solid var(--cizgi)}.dal li:first-child{border:0}.dal b{display:block}.dal span{color:var(--ikincil);font-size:15.5px}
+.dal i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-inline-end:8px}
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Who came to Turkey</h1>
+  <p>Which countries have people come to Turkey from since 1923, and in which years did they arrive?</p>
+  <div id="ara"></div>
+  <div class="sec" id="mod" role="group" aria-label="View"><button data-v="yil" aria-pressed="true">When did they come?</button><button data-v="bug" aria-pressed="false">Who lives here now?</button></div>
+ </div>
+ <div class="harita" id="h"><div class="yuk">Loading map…</div><div class="altlik"><div class="kutu" id="leg"></div><div id="z"></div></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt"><h2>Who came, and when?</h2><p>Each strip is scaled to its own busiest year. Wide blocks are totals for several years; their height shows the yearly average.</p><p class="anah"><span><i style="background:var(--kal)"></i>Settled as immigrants or population-exchange arrivals</span><span><i style="background:var(--sig)"></i>Took refuge from war or persecution</span><span><i style="background:var(--otr)"></i>Came with a residence permit (1995–1998, 2010, 2016–2024)</span></p><div id="s"></div></section>
+<section class="alt ton"><h2>The largest arrivals</h2><p>Mass migrations into Turkey, by number of arrivals. Not everyone stayed: of the 467 thousand Iraqis who came in 1991, 28 thousand were still in Turkey at the end of the year.</p><div id="b" style="max-width:820px"></div></section>
+<section class="alt"><h2>1923–1970: immigrants year by year</h2><p>In the first 48 years of the Republic, 1.25 million immigrants were recorded. Half of them arrived in the first eleven years.</p><div id="y"></div></section>
+<section class="alt ton"><h2>Living in Turkey today</h2><p>People in the population register who were born abroad. Syrians under temporary protection are not in this register.</p><div id="t"></div></section>
+<section class="alt"><h2>Reading the map</h2><div class="not" id="n"></div></section>
+<section class="alt ton"><h2>Sources</h2><ul class="kaynaklar">
+<li><a href="https://ammeidaresi.hacibayram.edu.tr/documents/article/1/3/4/1_geray.pdf">Cevat Geray, Türkiye’den ve Türkiye’ye göçler</a> (a Turkish study of migration from and to Turkey): arrivals 1923–1970, by year and country.</li>
+<li><a href="https://goc.gov.tr/kitlesel-akinlar">Presidency of Migration Management, mass influxes</a>: Yugoslavia, Bulgaria 1968–1979, Romania, Iraq 1988 and 1991, Afghanistan, Bosnia, Kosovo, Macedonia.</li>
+<li><a href="https://atamdergi.gov.tr/tam-metin-pdf/92/tur">Yusuf Sarınay, journal of the Atatürk Research Center</a>: the 1989 migration from Bulgaria and those who went back, total from Bulgaria.</li>
+<li><a href="https://www.unhcr.org/refugee-statistics/">UNHCR</a>: refugees and asylum seekers in Turkey, 1985–2026.</li>
+<li><a href="https://veriportali.tuik.gov.tr/">Turkish Statistical Institute (TÜİK), Address Based Population Registration System</a>: population by country of birth (2014–2025), foreign population (2023–2025).</li>
+<li><a href="https://data-explorer.oecd.org/">OECD, International Migration Database</a>: foreigners arriving each year, by citizenship.</li>
+<li>Country boundaries: Natural Earth (public domain).</li></ul></section>
+</main>
+<script type="module">
+import{$,$$,harita,al,say,yuz,kisa,arama,zaman,cubuklar,cizgi,tablo,notlar,secenek,seritler,dunya,AZ}from'../ortak/harita.js';
+const D=await al('veri.json'),RK={kal:'#ffc46b',sig:'#ff7f73',otr:'#a9b8ff'},TA={kal:'immigrant',sig:'refuge',otr:'residence permit'};
+// [satır, harita ülkeleri, ilk yıl, son yıl, kişi, tür, açıklama]
+const S=[
+ ['GR',['GR'],1923,1933,384000,'kal','Muslims who came in the 1923 Greek–Turkish population exchange'],['GR',['GR'],1945,1960,23788,'kal','First people taking refuge, after 1950 independent immigrants'],['GR',['GR'],1961,1970,712,'kal','Independent immigrants (without state resettlement)'],
+ ['BG',['BG'],1923,1933,101507,'kal','Came under the 1925 residence convention (estimated from censuses)'],['BG',['BG'],1935,1940,95511,'kal','Migration agreement and the prewar years'],['BG',['BG'],1950,1951,154385,'kal','Turks expelled by Bulgaria'],['BG',['BG'],1968,1979,116521,'kal','Close Relatives Migration Agreement'],['BG',['BG'],1989,1989,345960,'sig','Forced migration. 133,272 people later went back'],
+ ['YU',['MK','RS','BA','XK','ME'],1923,1933,108179,'kal','The first large migration began in 1924 (estimated from censuses)'],['YU',['MK','RS','BA','XK','ME'],1952,1960,151812,'kal','Years of the 1953 “Free Migration Agreement”. The busiest years were 1956 and 1957'],['YU',['MK','RS','BA','XK','ME'],1961,1970,30368,'kal','Independent immigrants'],['YU',['BA'],1992,1998,20000,'sig','Bosnian War'],['YU',['XK'],1999,1999,17746,'sig','Kosovo War'],['YU',['MK'],2001,2001,10500,'sig','Conflict in Macedonia'],
+ ['RO',['RO'],1923,1933,33852,'kal','State-resettled and independent immigrants (estimated from censuses)'],['RO',['RO'],1934,1960,87476,'kal','About two thirds came between 1934 and 1938'],
+ ['AF',['AF'],1982,1982,4163,'kal','Brought in and resettled after the Soviet invasion'],
+ ['IQ',['IQ'],1988,1988,51542,'sig','Fled northern Iraq after the Halabja massacre'],['IQ',['IQ'],1991,1991,467489,'sig','Fled after the Gulf War. 28 thousand were in Turkey at the end of the year'],
+];
+const mu=k=>Object.fromEntries(D.mulk[k]);{const m=mu('SY');for(let y=2012;y<=2021;y++){const d=m[y]-(m[y-1]||0);if(d>0)S.push(['SY',['SY'],y,y,d,'sig','Syrian war: increase in the number of people under protection'])}}
+const YENI=['IQ','AF','IR','RU','TM','UZ','AZ','UA','KZ','SY','BG','GR','DE'];for(const k of YENI)D.ak[k].forEach((v,j)=>{const y=D.akY[j];if(v&&!(k==='SY'&&y<2022&&y>2011))S.push([k,[k],y,y,v,'otr','Its citizens who arrived within one year'])});
+const AD={...D.ad,YU:'Former Yugoslavia'},YL=Object.fromEntries(D.yillik);
+const son=a=>a?.[a.length-1],bugun=k=>son(D.dogum[k])?.[1]||0,GK=son(D.mulk.SY)[1],TOP=son(D.dogum._T)[1];
+let mod='yil',il=null,yil=1923;
+const aktif=y=>S.filter(s=>s[2]<=y&&s[3]>=y),boyu=s=>s[4]/(s[3]-s[2]+1),satirOf=k=>['MK','RS','BA','XK','ME','HR','SI'].includes(k)?'YU':k;
+const RM=['#4a2a44','#6e3a50','#99505a','#c86c5f','#f2946a','#ffc99a'],EM=[1e3,1e4,4e4,12e4,3e5],renk=v=>RM[EM.findIndex(x=>v<x)<0?5:EM.findIndex(x=>v<x)];
+const P=(a,b)=>dunya(a,b),[x0,y0]=P(5,57),[x1,y1]=P(76,23);
+let L=[];const oklar=()=>{L=[];if(mod==='bug')return;const g=aktif(yil).flatMap(s=>s[1].slice(0,1).map(k=>({k,v:boyu(s),r:RK[s[5]]})));L=g.map((o,j)=>{const p=H.il[o.k].m,q=H.il.TR.m,dx=q[0]-p[0],dy=q[1]-p[1],u=Math.hypot(dx,dy);return{...o,g:Math.min(1,Math.max(.09,Math.sqrt(o.v/45e4))),p,q,c:[(p[0]+q[0])/2+dy*.17,(p[1]+q[1])/2-dx*.17],f:j*.37%1,u}}).sort((a,b)=>b.v-a.v)};
+const H=await harita({el:$('#h'),ad:'Map of Turkey and surrounding countries. Use the search box to choose a country.',iller:'../ortak/geo/ulkeler.json',kabartma:false,cerceve:[x0,y0,x1,y1],enCok:1.2,ilCok:.3,butun:'Whole map',yazitipi:'Overpass',
+ pay:()=>innerWidth>860?{s:10,g:10,u:10,a:70}:{s:2,g:2,u:46,a:90},
+ renk:{deniz:'#1d0d1b',kara:'#3a2136',sinir:'#1d0d1b',yazi:'#fdeee6',hale:'#1d0d1bd8',vurgu:'#fff'},
+ ilRengi:i=>i.k==='TR'?'#fdeee6':mod==='bug'?(bugun(i.k)?renk(bugun(i.k)):null):(()=>{const s=aktif(yil).find(s=>s[1].includes(i.k));return s?'#7a4350':null})(),
+ etiketEsik:innerWidth>860?34:20,etiketSira:i=>i.k==='TR'?1e12:mod==='bug'?bugun(i.k):(aktif(yil).some(s=>s[1][0]===i.k)?1e9+aktif(yil).filter(s=>s[1][0]===i.k).reduce((a,s)=>a+boyu(s),0):bugun(i.k)/1e6),
+ etiketYaz:i=>{if(i.k==='TR')return i.n;if(mod==='bug')return bugun(i.k)>=5000?`${i.n} ${kisa(bugun(i.k))}`:i.n;const s=aktif(yil).filter(s=>s[1][0]===i.k);return s.length?`${s[0][0]==='YU'&&s[0][1].length>1?'Yugoslavia':i.n} ${kisa(s.reduce((a,x)=>a+x[4],0))}`:i.n},
+ ciz(c,H,t){if(!L.length)return;H.ekranKur();const s=H.g.s,es=innerWidth<700?.6:1;c.lineCap='round';for(const o of L){const[a0,b0]=H.ekran(...o.p),[a1,b1]=H.ekran(...o.c),[a2,b2]=H.ekran(...o.q),w=(1+o.g*18)*es;c.strokeStyle=o.r;c.globalAlpha=.45+.35*o.g;c.lineWidth=w;c.beginPath();c.moveTo(a0,b0);c.quadraticCurveTo(a1,b1,a2,b2);c.stroke();c.globalAlpha=1;
+  const n=AZ?1:Math.max(1,Math.round(o.u*s/90)),h=AZ?.6:t*.07/(o.u*s+120);c.fillStyle='#1d0d1b';c.strokeStyle=o.r;c.lineWidth=1.5;for(let i=0;i<n;i++){const u=(h+o.f+i/n)%1,q=1-u;c.beginPath();c.arc(q*q*a0+2*q*u*a1+u*u*a2,q*q*b0+2*q*u*b1+u*u*b2,(1.8+o.g*3.4)*es,0,7);c.fill();c.stroke()}}},
+ ipucu:o=>{const k=o.il;if(k==='TR')return null;const s=aktif(yil).filter(s=>s[1].includes(k));return`<b>${H.il[k].n}</b>${mod==='bug'?(bugun(k)?`${say(bugun(k))} people born here`:'No records'):s.length?s.map(x=>`${x[2]===x[3]?x[2]:x[2]+'–'+x[3]}: ${say(x[4])} people`).join('<br>'):`No records for ${yil}`}`},
+ tikla:o=>o?.il&&o.il!=='TR'&&(bugun(o.il)||S.some(s=>s[1].includes(o.il)))?sec(o.il):sec(null)});
+$('.yuk').remove();
+{const EK={AX:'Åland',FO:'Faroe Islands',GG:'Guernsey',GI:'Gibraltar',GL:'Greenland',IM:'Isle of Man',JE:'Jersey',VA:'Vatican City'};H.iller.forEach(i=>i.n=D.ad[i.k]||EK[i.k]||i.n)}
+const donem=s=>s[2]===s[3]?s[2]:s[2]+'–'+s[3];
+const lejant=()=>{const t=[...new Set(aktif(yil).map(s=>s[5]))];$('#leg').innerHTML=mod==='bug'?`People living in Turkey, born in that country (2025)<div class="ramp">${RM.map(x=>`<i style="background:${x}"></i>`).join('')}</div><div class="uc"><span>under 1,000</span><span>over 300,000</span></div>`:t.length?`<b>${yil}</b><br>${t.map(x=>`<i style="display:inline-block;width:20px;height:5px;border-radius:3px;background:${RK[x]};vertical-align:3px;margin-inline-end:8px"></i>${{kal:'Immigrant or exchange',sig:'Refuge',otr:'Residence permit'}[x]}`).join('<br>')}${aktif(yil).some(s=>s[2]!==s[3])?'<br><span style="color:var(--ikincil)">Figures are period totals</span>':''}`:`<b>${yil}</b><br>${YL[yil]?`${say(YL[yil])} immigrants came this year; no breakdown by country.`:'No figures by country for this year.'}`};
+function sec(k){il=k;H.secili=k&&H.il[k]?k:null;ciz()}
+const dalgalar=s=>`<ul class="dal">${s.map(x=>`<li><b><i style="background:${RK[x[5]]}"></i>${donem(x)}: ${say(x[4])} people</b><span>${x[6]}</span></li>`).join('')}</ul>`;
+function ciz(){oklar();lejant();const a=$('#a'),k=il;$('#z').hidden=mod==='bug';
+ if(k){const r=satirOf(k),s=S.filter(x=>x[0]===r&&(x[5]!=='otr')),o=S.filter(x=>x[0]===r&&x[5]==='otr'),d=D.dogum[k],v=son(D.vat[k]);
+  a.innerHTML=`<div class="bas"><h2>${AD[k]||H.il[k].n}</h2><button class="kapa" aria-label="Close">×</button></div>${bugun(k)?`<p class="buyuk">${say(bugun(k))}</p><p>people born in this country live in Turkey (${son(d)[0]}).${v?` ${say(v[1])} citizens of this country are in Turkey.`:''}</p>`:''}${k==='SY'?`<p class="uyari">This figure does not include the ${say(GK)} Syrians under temporary protection (2026). The peak was 3,737,369 in 2021.</p>`:''}${k==='IR'?'<p class="uyari">The Presidency of Migration Management writes that nearly one million people came from Iran after the 1979 revolution. It is not drawn on the map because it is not based on a record and most of them moved on to other countries.</p>':''}${k==='DE'?'<p class="uyari">Most people born in Germany are children of families from Turkey who came back.</p>':''}
+  ${k==='SY'?`<h3>Syrians under protection</h3>${cizgi(D.mulk.SY.filter(x=>x[0]>=2011),{ad:'Syrians',yaz:kisa,renk:'var(--sig)'})}`:s.length?`<h3>${r==='YU'&&k!=='YU'?'Mass migrations from former Yugoslavia':'Mass migrations'}</h3>${dalgalar(s)}`:''}${d?.length>2?`<h3>Born in this country, living in Turkey</h3>${cizgi(d,{ad:AD[k],yaz:kisa,alt:0})}`:''}${o.length>4?`<h3>Arrivals with a residence permit</h3>${cizgi(Array.from({length:9},(_,j)=>[2016+j,o.find(x=>x[2]===2016+j)?.[4]??null]),{ad:AD[k],renk:'var(--otr)'})}`:''}`;$('.kapa').onclick=()=>sec(null)}
+ else if(mod==='bug')a.innerHTML=`<p class="buyuk">${say(TOP/1e6,1)} million</p><p>people born abroad live at a registered address in Turkey (2025). In 2014 it was 1.5 million. This does not include the ${kisa(GK)} Syrians under temporary protection.</p><h3>Country of birth</h3>${cubuklar([{id:'SY',a:'Syria, temporary protection',v:GK,c:'var(--sig)'},...Object.keys(D.dogum).filter(q=>D.ad[q]&&H.il[q]).map(q=>({id:q,a:AD[q],v:bugun(q)})).sort((p,q)=>q.v-p.v).slice(0,16)],{tik:true})}`;
+ else{const s=aktif(yil).sort((p,q)=>boyu(q)-boyu(p));a.innerHTML=`<p class="buyuk">${yil}</p>${YL[yil]?`<p>${say(YL[yil])} recorded immigrants came to Turkey this year.</p>`:''}${s.length?`<h3>${s.every(x=>x[2]===x[3])?'Arrivals this year':'Migrations covering this year'}</h3><ul class="dal">${s.map(x=>`<li><b><i style="background:${RK[x[5]]}"></i>${AD[x[0]]}: ${say(x[4])} people</b><span>${x[2]===x[3]?'':'Total for '+donem(x)+'. '}${x[6]}</span></li>`).join('')}</ul>`:'<p>There are no figures broken down by country for this year. Use the play button to move to other years.</p>'}`}
+ $$('#a .cubuk button').forEach(b=>b.onclick=()=>sec(b.dataset.v));H.surekli(L.length&&!AZ?()=>true:null);H.kirlet()}
+const Z=zaman($('#z'),{bas:1923,son:2024,deger:yil,hiz:420,degis:v=>{yil=v;il=null;H.secili=null;ciz()},isaret:innerWidth>860?[1923,1951,1970,1989,2014]:[1923,1989]});
+secenek($('#mod'),v=>{mod=v;if(v==='bug')Z.dur();il=null;H.secili=null;ciz()});
+const TUM=Object.keys(D.dogum).filter(k=>D.ad[k]&&k!=='_O');
+arama($('#ara'),{yer:'Search for a country',ad:'Search countries',liste:()=>TUM.map(k=>({a:AD[k],b:kisa(bugun(k)),v:k})).sort((a,b)=>a.a.localeCompare(b.a,'tr')),sec:k=>{sec(k);if(H.il[k])H.ilGit(k)}});
+const yukari=()=>scrollTo({top:0,behavior:AZ?'auto':'smooth'});
+seritler($('#s'),{bas:1923,son:2024,isaret:innerWidth>860?[1923,1935,1951,1970,1989,2001,2014,2024]:[1927,1951,1970,1989,2016],tikla:k=>{sec(k==='YU'?'MK':k);yukari()},
+ satir:['SY','BG','IQ','GR','YU','RO','AF','IR','RU','TM','UZ','AZ','UA'].map(r=>{const s=S.filter(x=>x[0]===r);const e=s.reduce((p,q)=>q[4]>p[4]?q:p);return{id:r,a:AD[r],b:s.map(x=>({y0:x[2],y1:x[3],v:boyu(x),t:`${donem(x)}: ${say(x[4])} people. ${x[6]}`,c:`var(--${x[5]})`})),s:`Largest wave: ${donem(e)} (${kisa(e[4])} people)`}})});
+$('#b').innerHTML=cubuklar([['Syria, 2011–2021 (highest registered figure)',3737369,'sig'],['Bulgaria, 1923–1990 (net of returns)',717122,'kal'],['Iraq, 1991 (most went back)',467489,'sig'],['Greece, 1923–1970',408500,'kal'],['Former Yugoslavia, 1923 to the 1990s',305158,'kal'],['Romania, 1923–1949',122558,'kal'],['Iraq, 1988',51542,'sig'],['Bosnia and Herzegovina, 1992–1998',20000,'sig'],['Kosovo, 1999',17746,'sig']].map(([a,v,c])=>({a,v,c:`var(--${c})`})));
+seritler($('#y'),{bas:1923,son:1970,isaret:innerWidth>860?[1923,1930,1935,1940,1945,1951,1956,1960,1965,1970]:[1924,1935,1951,1969],satir:[{id:'y',a:'All countries',b:D.yillik.map(([y,v])=>({y0:y,y1:y,v,t:`${y}: ${say(v)} immigrants`,c:'var(--kal)'})),s:(([y,v])=>`Busiest year ${y}: ${say(v)} immigrants`)(D.yillik.reduce((p,q)=>q[1]>p[1]?q:p))}]});
+tablo($('#t'),{sutun:[{b:'Country of birth',v:k=>AD[k]},{b:'2025',v:bugun,y:k=>say(bugun(k)),sayi:1},{b:'2014',v:k=>D.dogum[k].find(x=>x[0]===2014)?.[1],y:k=>say(D.dogum[k].find(x=>x[0]===2014)?.[1]),sayi:1},{b:'Citizens, 2025',v:k=>son(D.vat[k])?.[1],y:k=>say(son(D.vat[k])?.[1]),sayi:1}],veri:()=>TUM.filter(k=>son(D.dogum[k])[0]===2025),sira:1,yon:-1,ilk:15,tikla:k=>{sec(k);yukari()}});
+$('#n').innerHTML=notlar([{b:'Three records, three meanings',m:'Figures up to 1970 are people the state recorded as immigrants. Refuge figures count those who crossed the border or were under protection. Residence-permit arrivals are foreigners whose address was registered that year. So the three are not added together.'},{b:'Countries for the early years are estimates',m:'For 1923–1933 the country was not recorded for arrivals from anywhere but Greece. Geray calculated these figures from birthplaces in the censuses.'},{b:'There are other figures for the population exchange',m:'The 384 thousand given by the Presidency of Migration Management and by Geray is used here. Other studies say 456,720 and 499,239. The Greeks who left Turkey in the same years are not on this map.'},{b:'Missing years',m:'No breakdown by country was found for residence-permit arrivals in 1999–2009 and 2011–2015. In the Bulgaria strip, arrivals in 1941–1949 and 1952–1967 are not shown separately either; their numbers are relatively small. Syrians who came with a residence permit in 2012–2021 are not drawn, because the strip shows those under protection.'},{b:'Birthplace is not nationality',m:'Most people born in Germany are children of families from Turkey. Most people born in Bulgaria are Turkish citizens. That is why the number of citizens has its own column.'},{b:'Those not on record',m:'People who came without papers, people passing through and unregistered workers do not appear in any figure. The real numbers from Afghanistan, Pakistan and Central Asia may be higher.'}]);
+ciz();const q=/^#ulke=(\w+)/.exec(location.hash);if(q&&D.ad[q[1]])sec(q[1]);
+</script></body></html>

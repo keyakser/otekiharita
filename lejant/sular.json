@@ -1,0 +1,41 @@
+{
+ "leg": ["İşaretin rengi","Color of the mark"],
+ "grup": [
+  {
+   "o": [
+    [
+     "kare",
+     "#0a6f8e",
+     ["Baraj gölü","Dam lake"]
+    ]
+   ]
+  },
+  {
+   "b": ["Yerleşim","Settlement"],
+   "ne": "#tur [aria-pressed=true]:not([data-v=tarih])",
+   "o": [
+    [
+     "<svg width=\"18\" height=\"18\" viewBox=\"0 0 18 18\"><circle cx=\"9\" cy=\"9\" r=\"4.6\" fill=\"#ffc46b\" stroke=\"#6b4300\" stroke-width=\"1.2\"/></svg>",
+     "",
+     ["Köy, mezra, mahalle","Village, hamlet, neighborhood"]
+    ],
+    [
+     "<svg width=\"18\" height=\"18\" viewBox=\"0 0 18 18\"><circle cx=\"9\" cy=\"9\" r=\"7\" fill=\"#ffc46b\" stroke=\"#6b4300\" stroke-width=\"1.2\"/></svg>",
+     "",
+     ["Kasaba, ilçe merkezi","Town, district center"]
+    ]
+   ]
+  },
+  {
+   "b": ["Tarihî yer","Historic site"],
+   "ne": "#tur [aria-pressed=true]:not([data-v=yerlesim])",
+   "o": [
+    [
+     "<svg width=\"18\" height=\"18\" viewBox=\"0 0 18 18\"><path d=\"M9 2L16 9L9 16L2 9Z\" fill=\"#ffc46b\" stroke=\"#6b4300\" stroke-width=\"1.2\"/></svg>",
+     "",
+     ["Arkeolojik yer, yapı","Archaeological site, building"]
+    ]
+   ]
+  }
+ ]
+}

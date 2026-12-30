@@ -1,0 +1,18 @@
+{
+ "grup": [
+  {"b": ["Bir ışık, bir köy", "One light, one village"], "ne": "#kip [data-v=\"isik\"][aria-pressed=true]", "o": [
+    ["<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#17213c\"/><radialGradient id=\"k4\"><stop offset=\"0\" stop-color=\"#fff\"/><stop offset=\".12\" stop-color=\"#ffcd6e\"/><stop offset=\".3\" stop-color=\"#ffcd6e\" stop-opacity=\".33\"/><stop offset=\"1\" stop-color=\"#ffcd6e\" stop-opacity=\"0\"/></radialGradient><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"url(#k4)\" opacity=\"0.7\"/></svg>", "", ["50 kişi", "50 people"]],
+    ["<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#17213c\"/><radialGradient id=\"k7\"><stop offset=\"0\" stop-color=\"#fff\"/><stop offset=\".12\" stop-color=\"#ffcd6e\"/><stop offset=\".3\" stop-color=\"#ffcd6e\" stop-opacity=\".33\"/><stop offset=\"1\" stop-color=\"#ffcd6e\" stop-opacity=\"0\"/></radialGradient><circle cx=\"12\" cy=\"12\" r=\"7\" fill=\"url(#k7)\" opacity=\"1\"/></svg>", "", ["500 kişi", "500 people"]],
+    ["<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#17213c\"/><radialGradient id=\"k15\"><stop offset=\"0\" stop-color=\"#fff\"/><stop offset=\".12\" stop-color=\"#ffcd6e\"/><stop offset=\".3\" stop-color=\"#ffcd6e\" stop-opacity=\".33\"/><stop offset=\"1\" stop-color=\"#ffcd6e\" stop-opacity=\"0\"/></radialGradient><circle cx=\"12\" cy=\"12\" r=\"15\" fill=\"url(#k15)\" opacity=\"1\"/></svg>", "", ["5.000 kişi", "5,000 people"]]
+  ]},
+  {"b": ["Bir nokta, bir köy", "One dot, one village"], "ne": "#kip [data-v=\"degis\"][aria-pressed=true]", "o": [
+    ["yok", "", ["İki yıldan birinde sayısı yoksa çizilmez", "Not drawn if either year has no count"]]
+  ]},
+  {"b": ["Bir nokta, bir köy", "One dot, one village"], "ne": "#kip [data-v=\"bos\"][aria-pressed=true]", "o": [
+    ["yok", "", ["O yılki nüfusuna göre", "By population that year"]]
+  ]},
+  {"ne": "#kip [data-v=\"zor\"][aria-pressed=true]", "o": [
+    ["kare", "#17213c", ["Raporda kayıt yok", "Not in the report"]]
+  ]}
+ ]
+}

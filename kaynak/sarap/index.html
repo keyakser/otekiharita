@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Şarabın tarihi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Overpass:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/harita.css">
+<style>
+:root{--panel:#35131f;--zemin:#1f0a13;--ton:#2a0e1a;--yazi:#fbeef0;--ikincil:#d3adb7;--cizgi:#5c2738;--vurgu:#ff97a8;--vurguYazi:#2a0a14;--deniz:#15060d;--baslik:"Abril Fatface",serif;--baslikKalin:400}
+
+</style></head>
+<body><main>
+<section class="sahne">
+ <div class="kimlik"><h1>Şarabın tarihi</h1><p>Bu topraklarda şarap nerede, ne zaman yapıldı? Kazılardan Tekel fabrikalarına. Bir noktaya basın, bilgisi açılsın.</p><div id="ara"></div>
+  <div class="sec" id="grup" role="group" aria-label="Tür"></div></div>
+ <div class="harita" id="h"><div class="yuk">Harita açılıyor…</div><div class="altlik"></div></div>
+ <div class="ayrinti" id="a" aria-live="polite"></div>
+</section>
+<section class="alt" id="iller"><h2>Hangi ilde kaç belgeli işletme var?</h2><p id="roAlt"></p><div id="ro"></div></section>
+<section class="alt ton" id="uretim"><h2>Yıldan yıla üretim</h2><p id="urAlt"></p><div id="ur"></div></section>
+<section class="alt" id="hep"><h2>Bütün kayıtlar</h2><p id="tAlt"></p><div id="t"></div></section>
+<section class="alt ton"><h2>Okurken</h2><div class="not" id="n"></div></section>
+<section class="alt"><h2>Kaynaklar</h2><ul class="kaynaklar" id="k"></ul></section>
+</main><script type="module" src="sarap.js"></script></body></html>
