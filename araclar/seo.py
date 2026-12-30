@@ -17,6 +17,14 @@ def ekle(s,b,ad):
     raise ValueError(ad)
 def ilgi(L,en): # L: [(adres, ad)…]
     return f'<nav class="hs-ilgi" aria-label="{"Related maps" if en else "İlgili haritalar"}"><b>{"Related maps" if en else "İlgili haritalar"}</b>{"".join(f"""<a href="{y}">{a}</a>""" for y,a in L)}</nav>' if L else ''
+def kucult(f,o,p):
+    """macOS'te sips, yoksa Pillow; ikisi de yoksa resim küçültülmeden kopyalanır (site yine çalışır, resimler büyük kalır)."""
+    if shutil.which('sips'): subprocess.run(['sips','-s','format','jpeg','-s','formatOptions','80' if p else '70',*([] if p else ['-Z','800']),str(f),'--out',str(o)],check=True,capture_output=True);return
+    try: from PIL import Image
+    except ImportError: shutil.copy(f,o);return
+    r=Image.open(f).convert('RGB')
+    if not p: r.thumbnail((800,800))
+    r.save(o,'JPEG',quality=80 if p else 70)
 def kucuk(K,S):
     """Ana sayfa kartları için 800 piksellik kopyalar (gorsel/<harita>-800.jpg) ve 300 KB altı paylaşım görseli. Asıllar durur."""
     O=K/'araclar/kucuk-gorsel';O.mkdir(exist_ok=True);G=S/'gorsel';tut=set()
@@ -26,5 +34,5 @@ def kucuk(K,S):
         if p and f.suffix=='.jpg': continue
         if f.suffix=='.png' and not p: continue
         o=O/f'{f.stem}.{hashlib.md5(f.read_bytes()).hexdigest()[:10]}.jpg';tut.add(o.name)
-        if not o.is_file(): subprocess.run(['sips','-s','format','jpeg','-s','formatOptions','80' if p else '70',*([] if p else ['-Z','800']),str(f),'--out',str(o)],check=True,capture_output=True)
+        if not o.is_file(): kucult(f,o,p)
         shutil.copy(o,G/('paylas.jpg' if p else f'{f.stem}-800.jpg'))

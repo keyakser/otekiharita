@@ -36,7 +36,7 @@ Haritalar çerçeve ya da derleme aracı kullanmaz: düz HTML, CSS ve JavaScript
 
 ## Çalıştırmak
 
-Python 3.9 ve üstü yeter.
+Python 3.9 ve üstü yeter. macOS dışında küçük resimlerin de üretilmesi için `pip install pillow` önerilir; şart değildir.
 
 ```bash
 python3 kur.py yayin
